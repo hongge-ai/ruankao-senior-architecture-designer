@@ -1021,7 +1021,7 @@
       "year": 2025,
       "session": "上半年",
       "subject": "综合知识",
-      "item_count": 75,
+      "item_count": 73,
       "item_unit": "题",
       "preferred": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-综合知识.md",
       "alternatives": [
@@ -1049,7 +1049,7 @@
           "item_unit": "题"
         }
       ],
-      "notes": "75 题结构齐。"
+      "notes": "收录 73 题；两组近似题已去重，距 75 题尚缺 2 道。"
     },
     {
       "id": "2025-h2-case-analysis",
@@ -1084,7 +1084,7 @@
           "item_unit": "大题"
         }
       ],
-      "notes": "5 题结构齐。"
+      "notes": "收录 5 个主试题；Petri 网题有公开考生回忆版可对应，第 3 问残缺。"
     },
     {
       "id": "2025-h2-essay",
