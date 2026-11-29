@@ -435,13 +435,13 @@
       "exam_id": "2025-h1-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "cc1810427f28cfbfa334eb4767ec40f56d642b1c14fb7b9e8484daa80f367964",
+      "sha256": "d420ba898e207d99365dacad8115497d616426571b3ac345b67bfc35506a3c4d",
       "groups": {
         "01": [
-          2
+          1
         ],
         "05": [
-          1
+          2
         ],
         "08": [
           3,
