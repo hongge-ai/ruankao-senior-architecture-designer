@@ -1021,7 +1021,7 @@
       "year": 2025,
       "session": "上半年",
       "subject": "综合知识",
-      "item_count": 74,
+      "item_count": 76,
       "item_unit": "题",
       "preferred": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-综合知识.md",
       "alternatives": [
@@ -1033,7 +1033,7 @@
         {
           "source_id": "cleaned_crosschecked",
           "path": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-综合知识.md",
-          "item_count": 75,
+          "item_count": 76,
           "item_unit": "题"
         },
         {
@@ -1049,7 +1049,7 @@
           "item_unit": "题"
         }
       ],
-      "notes": "收录 74 个题位；数据流图两种问法均保留，实考题位关系待核。"
+      "notes": "收录 76 个题位，其中 DDD、WSDL 两题为据原始稿补录；数据流图两种问法均保留，实考题位关系待核。"
     },
     {
       "id": "2025-h2-case-analysis",
