@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-09-21",
+  "updated_at": "2026-11-29",
   "source_catalog": {
     "local_original": {
       "label": "本地原始版",
@@ -1021,7 +1021,7 @@
       "year": 2025,
       "session": "上半年",
       "subject": "综合知识",
-      "item_count": 75,
+      "item_count": 76,
       "item_unit": "题",
       "preferred": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-综合知识.md",
       "alternatives": [
@@ -1033,7 +1033,7 @@
         {
           "source_id": "cleaned_crosschecked",
           "path": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-综合知识.md",
-          "item_count": 75,
+          "item_count": 76,
           "item_unit": "题"
         },
         {
@@ -1049,7 +1049,7 @@
           "item_unit": "题"
         }
       ],
-      "notes": "75 题结构齐。"
+      "notes": "收录 76 个题位，其中 DDD、WSDL 两题为据原始稿补录；数据流图两种问法均保留，实考题位关系待核。"
     },
     {
       "id": "2025-h2-case-analysis",
@@ -1084,7 +1084,7 @@
           "item_unit": "大题"
         }
       ],
-      "notes": "5 题结构齐。"
+      "notes": "收录 5 个主试题；充电案例固定为试题一，Petri 网题第 3 问残缺。"
     },
     {
       "id": "2025-h2-essay",
@@ -1115,11 +1115,11 @@
         {
           "source_id": "local_supplement",
           "path": "sources/02-历年真题(补充)/2025年下半年-系统架构设计师-论文.md",
-          "item_count": 1,
+          "item_count": 4,
           "item_unit": "论题"
         }
       ],
-      "notes": "4 个论题结构齐；附整理者补充的写作提纲。"
+      "notes": "四个论题的 12 条写作要求已逐条核对；附整理者参考提纲。"
     },
     {
       "id": "2025-h2-comprehensive",
@@ -1154,7 +1154,7 @@
           "item_unit": "题"
         }
       ],
-      "notes": "75 题结构齐。"
+      "notes": "逐题对照两份回忆稿，保留 75 个题位；异文及未收入题目见核查记录。"
     }
   ]
 }
