@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="810" height="468" viewBox="0 0 810 468" role="img" aria-labelledby="title"><title id="title">高可用典型组网架构</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="468" viewBox="0 0 810 468" role="img" aria-labelledby="title desc"><title id="title">高可用典型组网架构</title>
+<desc id="desc">双核心连接服务区 X 的双汇聚设备与服务区 Y。服务区 X 内的接入设备连接网卡绑定集群及刀片服务器。最右刀片服务器加交换机接到右侧汇聚设备和右侧接入设备。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="810" height="468" fill="white"/>
 <rect x="12" y="96" width="643" height="360" fill="#eff8fa" stroke="#477786" stroke-width="1.5"/>
@@ -18,16 +19,16 @@
 <line x1="229" y1="176" x2="135" y2="270" stroke="#477786" stroke-width="1.6"/>
 <line x1="229" y1="176" x2="295" y2="270" stroke="#477786" stroke-width="1.6"/>
 <line x1="229" y1="176" x2="436" y2="270" stroke="#477786" stroke-width="1.6"/>
-<path d="M229 176 L497 252 L552 370" fill="none" stroke="#477786" stroke-width="1.6"/>
 <line x1="461" y1="176" x2="135" y2="270" stroke="#477786" stroke-width="1.6"/>
 <line x1="461" y1="176" x2="295" y2="270" stroke="#477786" stroke-width="1.6"/>
 <line x1="461" y1="176" x2="436" y2="270" stroke="#477786" stroke-width="1.6"/>
-<path d="M461 176 L535 252 L552 370" fill="none" stroke="#477786" stroke-width="1.6"/>
+<line x1="461" y1="176" x2="552" y2="366" stroke="#477786" stroke-width="1.6"/>
 <line x1="123" y1="299" x2="98" y2="370" stroke="#477786" stroke-width="1.6"/>
 <line x1="135" y1="299" x2="110" y2="370" stroke="#477786" stroke-width="1.6"/>
 <line x1="147" y1="299" x2="122" y2="370" stroke="#477786" stroke-width="1.6"/>
 <line x1="295" y1="299" x2="330" y2="370" stroke="#477786" stroke-width="1.6"/>
 <line x1="436" y1="299" x2="330" y2="370" stroke="#477786" stroke-width="1.6"/>
+<line x1="484" y1="288" x2="552" y2="366" stroke="#477786" stroke-width="1.6"/>
 <rect x="207" y="15" width="138" height="39" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <text x="276.0" y="39.6" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="15" fill="#173c48">交换／路由设备</text>
 <rect x="413" y="15" width="138" height="39" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>

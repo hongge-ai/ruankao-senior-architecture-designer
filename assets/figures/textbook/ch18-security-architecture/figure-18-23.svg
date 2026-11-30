@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="945" height="810" viewBox="0 0 945 810" role="img" aria-labelledby="title"><title id="title">IBM的软件缺陷分类法</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="945" height="810" viewBox="0 0 945 810" role="img" aria-labelledby="title desc"><title id="title">IBM的软件缺陷分类法</title>
+<desc id="desc">软件缺陷按有意与无意两类分支。有意缺陷再分恶意与非恶意，无意缺陷按验证、抽象、异步、子组件误用或失败及功能性错误展开。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="945" height="810" fill="white"/>
 <line x1="101" y1="394.0" x2="113.0" y2="394.0" stroke="#477786" stroke-width="1.6"/>

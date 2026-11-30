@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="287" viewBox="0 0 880 287" role="img" aria-labelledby="title"><title id="title">某嵌入式系统可用性质量属性的一般场景</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="287" viewBox="0 0 880 287" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">某嵌入式系统可用性质量属性的一般场景</title><desc id="desc">教材表 16-4。两列按场景要素列出刺激源、刺激、制品、响应和响应度量的可能取值。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="880" height="287" fill="white"/>
 <rect x="7" y="7" width="115" height="43" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>

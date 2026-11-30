@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="930" height="475" viewBox="0 0 930 475" role="img" aria-labelledby="title"><title id="title">信息系统受到的安全威胁</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="475" viewBox="0 0 930 475" role="img" aria-labelledby="title desc"><title id="title">信息系统受到的安全威胁</title>
+<desc id="desc">网络与信息安全风险分四支。人为蓄意破坏分主动攻击和被动攻击，另三支是灾害性攻击、系统故障及人员无意识行为。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="930" height="475" fill="white"/>
 <path d="M420 60 L420 83 L166 83 L166 109" fill="none" stroke="#477786" stroke-width="1.6"/>

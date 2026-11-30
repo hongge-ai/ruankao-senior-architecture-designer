@@ -29,7 +29,7 @@
 <text x="317.0" y="496.5">MEP</text>
 <text x="317.0" y="515.5">Mobile Edge Platform</text>
 <path class="link" d="M318 175 V206 M318 538 V568 M42 218 H340 L397 248 L550 398 L665 398 H964 M40 577 H429 L666 398 M490 267 V290 H861 M608 267 V290 M724 267 V290 M848 267 V290 M670 290 V398"/>
-<path class="link" d="M42 230 H266 V179 H187 V98 H229 M42 587 H350 L678 411 H957" stroke-dasharray="5 4"/>
+<path class="link" d="M42 230 H234 V186 H184 V98 H250 V91 M42 587 H350 L678 411 H957" stroke-dasharray="5 4"/>
 <rect class="node" x="8" y="196" width="84" height="46"/>
 <text x="50.0" y="209.5">UE</text>
 <text x="50.0" y="228.5">（用户设备）</text>

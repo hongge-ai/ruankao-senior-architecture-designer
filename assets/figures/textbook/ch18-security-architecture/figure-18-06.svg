@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="261" viewBox="0 0 500 261" role="img" aria-labelledby="title"><title id="title">Biba 模型基本原理</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="261" viewBox="0 0 500 261" role="img" aria-labelledby="title desc"><title id="title">Biba 模型基本原理</title>
+<desc id="desc">从中完整性级别出发，向高完整性一侧的箭头标只读，向低完整性一侧的箭头标只写。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="500" height="261" fill="white"/>
 <line x1="58" y1="45" x2="310" y2="45" stroke="#477786" stroke-width="1.6"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="566" viewBox="0 0 1220 566" role="img" aria-labelledby="title"><title id="title">鸿蒙操作系统的层次化架构</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="566" viewBox="0 0 1220 566" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">鸿蒙操作系统的层次化架构</title><desc id="desc">教材图 16-27。自上而下为应用层、应用框架层、系统服务层和内核层。中间列出四组子系统集，内核层包含内核子系统与驱动子系统。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="1220" height="566" fill="white"/>
 <rect x="8" y="10" width="52" height="70" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>

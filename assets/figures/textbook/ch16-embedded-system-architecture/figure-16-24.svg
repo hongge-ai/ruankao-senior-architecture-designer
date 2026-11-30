@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="595" viewBox="0 0 880 595" role="img" aria-labelledby="title"><title id="title">ADD架构开发过程</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="595" viewBox="0 0 880 595" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">ADD架构开发过程</title><desc id="desc">教材图 16-24。设计目的、需求、质量属性场景、约束条件和架构关注点作为驱动因子，经过七步迭代形成细化的软件架构设计。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="880" height="595" fill="white"/>
 <path d="M12 12 h157 v37 q-39.25 -8 -78.5 0 t-78.5 0 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>

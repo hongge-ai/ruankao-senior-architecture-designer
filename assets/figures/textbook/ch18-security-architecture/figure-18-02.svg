@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="525" viewBox="0 0 1000 525" role="img" aria-labelledby="title"><title id="title">系统安全性评估方法的相关标准的发展历程</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="525" viewBox="0 0 1000 525" role="img" aria-labelledby="title desc"><title id="title">系统安全性评估方法的相关标准的发展历程</title>
+<desc id="desc">从 TCSEC 出发的评估标准发展关系图，列出 ITSEC、CTCPEC、FC、CC、ISO 15408，以及中国国家标准与军用标准分支。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="1000" height="525" fill="white"/>
 <path d="M89 256 L89 97 L185 50" fill="none" stroke="#477786" stroke-width="1.6" marker-end="url(#a)"/>

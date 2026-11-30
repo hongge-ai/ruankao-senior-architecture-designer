@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="595" height="198" viewBox="0 0 595 198" role="img" aria-labelledby="title"><title id="title">读写分离技术架构</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="595" height="198" viewBox="0 0 595 198" role="img" aria-labelledby="title desc"><title id="title">读写分离技术架构</title>
+<desc id="desc">服务器经工作处理层分别连接主机和从机，主机与从机之间用双向箭头连接。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="595" height="198" fill="white"/>
 <rect x="19" y="78" width="114" height="44" fill="#eff8fa" stroke="#477786" stroke-width="1.5"/>

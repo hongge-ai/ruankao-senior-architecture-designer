@@ -2,8 +2,8 @@
 <title id="title">图 18-16 安全服务和安全机制的对应关系</title><desc id="desc">五类安全服务连至对应机制，依页图保留八条具体对应连线。</desc>
 <defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#3f7586"/></marker></defs>
 <style>text{font-family:"Noto Sans CJK SC",sans-serif;fill:#153744;text-anchor:middle;dominant-baseline:central}.line{stroke:#3f7586;stroke-width:1.5;fill:none}</style>
-<path class="line" d="M225 28 L225 326"/>
-<path class="line" d="M358 28 L358 326"/>
+<path class="line" d="M225 325 V28" marker-end="url(#arr)"/>
+<path class="line" d="M358 325 V28" marker-end="url(#arr)"/>
 <path class="line" d="M20 325 L571 325"/>
 <path class="line" d="M225 47 L358 47"/>
 <path class="line" d="M225 47 L358 79"/>

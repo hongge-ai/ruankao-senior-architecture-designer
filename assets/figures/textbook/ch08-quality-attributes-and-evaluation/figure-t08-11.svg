@@ -66,8 +66,9 @@
 <text x="807" y="340" font-family="serif" font-size="15" fill="#000000" text-anchor="middle">Modifiability</text>
 <text x="807" y="362" font-family="serif" font-size="15" fill="#000000" text-anchor="middle">可修改性</text>
 <text x="932" y="351" font-family="serif" font-size="13" fill="#000000" text-anchor="middle">5</text>
-<text x="172" y="398" font-family="serif" font-size="15" fill="#000000" text-anchor="start">Major parts of the framework should be reusable for future architectures</text>
-<text x="172" y="420" font-family="serif" font-size="15" fill="#000000" text-anchor="start">未来的体系结构可重用框架的主体部分</text>
+<text x="172" y="390" font-family="serif" font-size="15" fill="#000000" text-anchor="start">Major parts of the framework should be reusable</text>
+<text x="172" y="407" font-family="serif" font-size="15" fill="#000000" text-anchor="start">for future architectures</text>
+<text x="172" y="424" font-family="serif" font-size="15" fill="#000000" text-anchor="start">未来的体系结构可重用框架的主体部分</text>
 <text x="807" y="398" font-family="serif" font-size="15" fill="#000000" text-anchor="middle">Variability</text>
 <text x="807" y="420" font-family="serif" font-size="15" fill="#000000" text-anchor="middle">可变性</text>
 <text x="932" y="409" font-family="serif" font-size="13" fill="#000000" text-anchor="middle">6</text>

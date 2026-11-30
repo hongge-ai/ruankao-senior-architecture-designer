@@ -19,9 +19,9 @@
   </g>
   <g font-family="serif" fill="#000" text-anchor="middle">
     <text x="516" y="70" font-size="17">行动计划</text>
-    <text x="390" y="162" font-size="15">1.收集场景</text>
-    <text x="390" y="186" font-size="15">2.收集需求/约</text>
-    <text x="390" y="210" font-size="15">束/环境</text>
+    <text x="369" y="162" font-size="15">1.收集场景</text>
+    <text x="369" y="186" font-size="15">2.收集需求</text>
+    <text x="369" y="210" font-size="15">/约束/环境</text>
     <text x="385" y="272" font-size="15">3.描述体系结</text>
     <text x="385" y="296" font-size="15">构视图</text>
     <text x="385" y="320" font-size="15">4.实现场景</text>

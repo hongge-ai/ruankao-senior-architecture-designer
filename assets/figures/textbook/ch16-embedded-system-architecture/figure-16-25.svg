@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350" role="img" aria-labelledby="title"><title id="title">软件质量理想模型结构图</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">软件质量理想模型结构图</title><desc id="desc">教材图 16-25。同心圆由内向外为定义模型、评估模型和预测模型。图中另标有理想模型、ISO 9126 和两个按底本字形转录的缩写。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="500" height="350" fill="white"/>
 <ellipse cx="181" cy="171" rx="149" ry="149" fill="#a5d4df" stroke="#477786" stroke-width="1.6"/>

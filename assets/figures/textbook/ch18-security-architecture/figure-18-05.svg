@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="690" height="297" viewBox="0 0 690 297" role="img" aria-labelledby="title"><title id="title">Bell-LaPadula 模型基本原理图</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="297" viewBox="0 0 690 297" role="img" aria-labelledby="title desc"><title id="title">Bell-LaPadula 模型基本原理图</title>
+<desc id="desc">机密级主体的三个箭头分别指向绝密级、机密级和秘密级客体。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="690" height="297" fill="white"/>
 <text x="162" y="34" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">Subject（主体）</text>

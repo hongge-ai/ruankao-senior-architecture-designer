@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1095 451" role="img" aria-labelledby="title desc">
 <title id="title">图 14-10 基于云原生中间件的技术架构示意图</title>
-<desc id="desc">应用六项，第二层两排四格，右下格不辨正文；中间件说明向左指向六项产品，底部 IaaS 与后台系统分列。</desc>
+<desc id="desc">应用六项，第二层两排四格，右下格为省略标记；中间件说明向左指向六项产品，底部 IaaS 与后台系统分列。</desc>
 <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#446c78"/></marker></defs>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#19333d">
 <text x="42" y="47.9" font-size="18">应</text>
@@ -36,7 +36,7 @@
 <rect x="588.0" y="186" width="235.5" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="705.75" y="214.4" font-size="18">营销中心</text>
 <rect x="833.5" y="186" width="235.5" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="951.25" y="214.4" font-size="18"></text>
+<text x="951.25" y="214.4" font-size="18">……</text>
 <rect x="86" y="261" width="994" height="75" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <rect x="99.0" y="276" width="97.17" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="147.585" y="304.4" font-size="18">K8S</text>
@@ -53,10 +53,10 @@
 <polyline points="790,299 741,299" fill="none" stroke="#446c78" stroke-width="1.7" marker-end="url(#arrow)"/>
 <rect x="797" y="276" width="270" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="932.0" y="304.4" font-size="18">阿里云原生中间件产品</text>
-<text x="41" y="325.9" font-size="18">基</text>
-<text x="41" y="347.9" font-size="18">础</text>
-<text x="41" y="369.9" font-size="18">设</text>
-<text x="41" y="391.9" font-size="18">施</text>
+<text x="41" y="366.3" font-size="16">基</text>
+<text x="41" y="386.3" font-size="16">础</text>
+<text x="41" y="406.3" font-size="16">设</text>
+<text x="41" y="426.3" font-size="16">施</text>
 <rect x="86" y="352" width="415" height="80" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <rect x="109" y="368" width="369" height="48" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="293.5" y="397.9" font-size="18">阿里云 IaaS 服务</text>

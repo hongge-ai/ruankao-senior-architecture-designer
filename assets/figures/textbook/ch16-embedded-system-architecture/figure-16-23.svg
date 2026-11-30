@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="394" viewBox="0 0 640 394" role="img" aria-labelledby="title"><title id="title">提取质量场景的模型示意图</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="394" viewBox="0 0 640 394" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">提取质量场景的模型示意图</title><desc id="desc">教材图 16-23。三维网格以场景、质量属性和利益相关者为三个维度。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="640" height="394" fill="white"/>
 <rect x="18" y="147" width="517" height="228" fill="white" stroke="#477786" stroke-width="1.5"/>

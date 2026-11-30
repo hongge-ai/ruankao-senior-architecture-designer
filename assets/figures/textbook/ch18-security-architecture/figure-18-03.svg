@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="420" viewBox="0 0 850 420" role="img" aria-labelledby="title"><title id="title">安全模型的分类方法</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="420" viewBox="0 0 850 420" role="img" aria-labelledby="title desc"><title id="title">安全模型的分类方法</title>
+<desc id="desc">基本模型 HRU。机密性分为访问控制和信息流，访问控制细分为 MAC、DAC 和 RBAC。完整性分支包括 Biba 和 Clark-Wilson。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="850" height="420" fill="white"/>
 <text x="129" y="41" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="21" fill="#173c48">基本模型：HRU</text>
 <text x="85" y="153" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">机密性</text>
 <text x="280" y="122" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">访问控制</text>
-<text x="280" y="199" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">信息流</text>
+<text x="251" y="199" text-anchor="start" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">信息流<tspan font-size="17">（非干扰性、非观察性）</tspan></text>
 <text x="502" y="70" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">MAC 强制</text>
 <text x="502" y="121" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">DAC 自主</text>
 <text x="502" y="171" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="19" fill="#173c48">RBAC 角色</text>
@@ -30,5 +31,4 @@
 <line x1="188" y1="291" x2="188" y2="350" stroke="#477786" stroke-width="1.6"/>
 <line x1="188" y1="291" x2="208" y2="291" stroke="#477786" stroke-width="1.6"/>
 <line x1="188" y1="350" x2="208" y2="350" stroke="#477786" stroke-width="1.6"/>
-<text x="495" y="222" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="17" fill="#173c48">（非干扰性、非观察性）</text>
 </svg>
