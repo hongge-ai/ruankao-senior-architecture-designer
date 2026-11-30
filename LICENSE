@@ -13,6 +13,7 @@ repository. GitHub reports it as "Other", which is the accurate signal.
 适用范围仅限：
 
 - `scripts/` 下由本项目贡献者原创的校验与审计脚本；
+- `site/` 下由本项目贡献者原创的站点构建脚本与主题资源；
 - `.github/workflows/` 下的 GitHub Actions 工作流。
 
 许可证全文见 [LICENSE-CODE](LICENSE-CODE)（MIT）。可自由复用这部分代码。

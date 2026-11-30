@@ -84,8 +84,12 @@ uv run python scripts/validate_knowledge_base.py
 uv lock --check   # 断言 uv.lock 与 pyproject.toml 一致（CI 必跑）
 uv lock           # 改了 pyproject.toml 后重新锁定，并提交 uv.lock
 # 代码风格（CI 必跑；ruff 固定在 lint 组，默认不装）
-uv run --group lint ruff check scripts/
-uv run --group lint ruff format scripts/          # CI 用 ruff format --check
+uv run --group lint ruff check scripts/ site/
+uv run --group lint ruff format scripts/ site/    # CI 用 ruff format --check
+# 站点（GitHub Pages；依赖独立锁在 site/requirements.txt，不进 pyproject.toml）
+uv run --with-requirements site/requirements.txt python site/build_site.py
+uv run --with-requirements site/requirements.txt python -m mkdocs build --strict -f tmp/site/mkdocs.yml
+uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/site/mkdocs.yml  # 本地预览
 ```
 
 - 工具链文件：`pyproject.toml`（`requires-python = ">=3.13"`、`[tool.uv] package = false` + `required-version = ">=0.10"`、`[dependency-groups]` 仅 `lint = ["ruff==0.16.4"]`、`[tool.ruff]` 行宽 120）、`uv.lock`（必须入库）。本仓库不是可安装的包，uv 只负责按 `requires-python` 准备解释器与按需依赖。
@@ -93,6 +97,8 @@ uv run --group lint ruff format scripts/          # CI 用 ruff format --check
 - ruff 配置刻意不启用 `E501`（中文字符串无法拆行）和 `RUF001/002/003`（全角标点对中文项目是纯误报，会触发 305 次）。
 - CI（`.github/workflows/knowledge-base-quality.yml`）检出后用 `astral-sh/setup-uv`（按 SHA 固定）装 uv，再跑 `uv lock --check` + 主门禁 + `py_compile` + `ruff check` + `ruff format --check`；`uv run --locked` 保证 CI 不会偷偷改锁文件。
 - 无测试框架：`validate_knowledge_base.py` 是单文件顺序执行的 `Validator` 类，校验器本身即“测试”。改脚本后整跑即可，没有单测可单独运行。
+- 站点构建：`site/build_site.py` 只读 `content/` 与 `assets/`，把正文映射为 `tmp/site/docs/` 下按 frontmatter `slug` 路由的 MkDocs 源树，并生成 `tmp/site/mkdocs.yml`；`tmp/` 已被忽略，产物不提交。`site/requirements.in` 是直接依赖，`site/requirements.txt` 由 `uv pip compile site/requirements.in --universal -o site/requirements.txt` 生成，改依赖后必须重新生成并提交。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时构建并部署；首次发布需在仓库 **Settings → Pages** 把 Source 设为 **GitHub Actions**。
+- 站点只做展示层改写：站内链接转相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接转 GitHub 地址，综合知识答案折叠，页首插入非官方提示。这些改写**不得写回** `content/`。
 
 ### 关键不变量（改内容必须同步更新）
 
@@ -110,6 +116,7 @@ uv run --group lint ruff format scripts/          # CI 用 ruff format --check
 - 工具链：`pyproject.toml` 的 `requires-python` = `>=3.13`、`project.dependencies` 必须为空、`tool.uv.package` = `false`、`dependency-groups` 必须恰好是 `lint` 一组且只含一条 `==` 精确 pin（ruff）；`uv.lock` 的 `requires-python` 也须为 `>=3.13`。改任一处都要跑 `uv lock` 并提交锁文件。
 - 全部 Markdown 必须是**标准 UTF-8（无 BOM）+ CRLF**，不得含裸 CR；校验器逐字节检查。每个存放正文的目录（含教材的每个章目录）都要有 `INDEX.md`，不得超过 200 行，且必须收录本目录下全部 Markdown 与各子目录的 `INDEX.md`；清洗目录与核心考点精要内标题不得跳级；三个清洗目录**递归**扫描 `兰亭图书阁`、`Outer Jion` 等高风险 OCR 残留词。
 - **路径命名不得含小数点**：文件名与目录名中除扩展名分隔符外不得出现 `.`，序号与标题一律用 `-` 连接（`02-历年真题-清洗版/`，不是 `02.历年真题-清洗版/`）。只有 `.github/`、`.gitignore`、`.gitattributes` 这类以点开头的约定名例外。校验器逐条扫描已跟踪路径。
+- 站点：`tmp/site/` 是生成物，不得提交；`site/requirements.txt` 必须与 `site/requirements.in` 经 `uv pip compile` 保持一致；站点生成不得回写正文层或改变清单计数。
 
 ### 懒加载与阅读约定
 
@@ -429,7 +436,7 @@ uv run --group lint ruff format scripts/          # CI 用 ruff format --check
 
 ##### 2.2 项目自有代码
 
-只有由本项目贡献者原创并提交在 `scripts/` 和 `.github/workflows/` 中的脚本、检查器及 GitHub Actions 工作流，适用 [LICENSE-CODE](LICENSE-CODE) 所载 MIT License。
+只有由本项目贡献者原创并提交在 `scripts/`、`site/` 和 `.github/workflows/` 中的脚本、检查器、站点构建代码及 GitHub Actions 工作流，适用 [LICENSE-CODE](LICENSE-CODE) 所载 MIT License。
 
 该代码许可明确不覆盖 AI 辅助学习手册、教材、大纲、试题、答案、解析、OCR/清洗文本、图片、表格、出版物版式、来源网站内容或其他第三方素材。文件与代码位于同一仓库，不表示它们采用相同许可。
 

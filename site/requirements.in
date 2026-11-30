@@ -1,0 +1,9 @@
+# Site build dependencies. Kept out of pyproject.toml on purpose: the main
+# knowledge-base gate must stay standard-library-only. `requirements.txt` is the
+# compiled lock file; edit this file and re-run:
+#   uv pip compile site/requirements.in --universal -o site/requirements.txt
+mkdocs==1.6.1
+mkdocs-material==9.8.2
+pymdown-extensions==13.1.2
+# Chinese word segmentation for the Material search plugin.
+jieba==0.42.1
