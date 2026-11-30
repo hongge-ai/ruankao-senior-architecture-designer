@@ -4,7 +4,7 @@
 <defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M0 0L7 3.5L0 7Z" fill="#40708a"/></marker></defs>
 <g font-family="Noto Sans CJK SC, Noto Sans, sans-serif" fill="#152838">
 <text x="685" y="46" font-size="30" text-anchor="middle">The HL7 Message Development Framework</text>
-<text x="685" y="83.2" font-size="30" text-anchor="middle">Phrases, activies, and models</text>
+<text x="685" y="83.2" font-size="30" text-anchor="middle">Phrases, activities, and models</text>
 <rect x="70" y="118" width="470" height="66" rx="12" fill="white" stroke="#7898a3" stroke-width="2"/>
 <text x="305.0" y="160" font-size="29" text-anchor="middle">Requirements Analysis</text>
 <rect x="578" y="118" width="730" height="66" rx="12" fill="white" stroke="#7898a3" stroke-width="2"/>
@@ -38,7 +38,7 @@
 <path d="M1104 218h205v626h25l-128 135-128-135h26Z" fill="#fff" stroke="#527989" stroke-width="2"/>
 <text x="1206" y="263" font-size="29" text-anchor="middle">Message</text>
 <text x="1206" y="304" font-size="29" text-anchor="middle">Specification</text>
-<text x="1206" y="792" font-size="27" text-anchor="middle">Implementation</text>
+<text x="1206" y="792" font-size="24" text-anchor="middle">Implementation</text>
 <text x="1206" y="829" font-size="27" text-anchor="middle">Technology</text>
 <text x="1206" y="866" font-size="27" text-anchor="middle">Specification</text>
 <text x="1206" y="903" font-size="27" text-anchor="middle">(ITS)</text>

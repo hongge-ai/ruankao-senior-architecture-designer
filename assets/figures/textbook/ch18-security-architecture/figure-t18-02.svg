@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="440" viewBox="0 0 1020 440" role="img" aria-labelledby="title"><title id="title">Oracle支持的基于DBMS的完整性约束</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="440" viewBox="0 0 1020 440" role="img" aria-labelledby="title desc"><title id="title">Oracle支持的基于DBMS的完整性约束</title>
+<desc id="desc">按约束、类型和备注三列对照非空、唯一、主键、引用完整性、检查和触发器实现的约束。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="1020" height="440" fill="white"/>
 <rect x="8" y="7" width="267" height="46" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>

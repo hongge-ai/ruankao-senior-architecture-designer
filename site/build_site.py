@@ -4,8 +4,8 @@
 `content/` stays the single source of truth. This script only copies it into a
 throw-away tree under `tmp/site/`, rewrites repository-relative links for the
 web (site pages stay on the site, sources/verification/catalog open on GitHub),
-folds comprehensive-exam answers behind a details block, and emits the MkDocs
-configuration plus navigation.
+folds comprehensive-exam answers behind a details block, attaches SVG descriptions
+to their images, and emits the MkDocs configuration plus navigation.
 
 The output is never committed; CI builds it and hands the HTML to GitHub Pages.
 """
@@ -19,8 +19,10 @@ import re
 import shutil
 import subprocess
 from dataclasses import dataclass
+from html import escape
 from pathlib import Path
 from urllib.parse import quote, unquote
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT_ROOT = ROOT / "content"
@@ -231,6 +233,7 @@ def github_link(repo: str, path: Path, is_dir: bool) -> str | None:
 
 def rewrite_links(body: str, page: Page, mapping: dict[Path, str], repo: str) -> str:
     assets_root = ASSETS_ROOT.resolve()
+    descriptions: dict[Path, tuple[str, str]] = {}
 
     def replace(match: re.Match[str]) -> str:
         bang, label, angle, plain, title = match.groups()
@@ -256,7 +259,17 @@ def rewrite_links(body: str, page: Page, mapping: dict[Path, str], repo: str) ->
         if resolved == assets_root or assets_root in resolved.parents:
             if resolved.is_file():
                 dest = "assets/" + resolved.relative_to(assets_root).as_posix()
-                return f"{bang}[{label}]({relative_docs(page.target, dest)}{anchor}{title_part})"
+                link = f"{bang}[{label}]({relative_docs(page.target, dest)}{anchor}{title_part})"
+                if bang and resolved.suffix.lower() == ".svg":
+                    if resolved not in descriptions:
+                        desc = ElementTree.parse(resolved).find("{http://www.w3.org/2000/svg}desc")
+                        description = " ".join("".join(desc.itertext()).split()) if desc is not None else ""
+                        desc_id = f"kb-figure-description-{len(descriptions) + 1}"
+                        descriptions[resolved] = (desc_id, description)
+                    desc_id, description = descriptions[resolved]
+                    if description:
+                        return f'{link}{{aria-describedby="{desc_id}"}}'
+                return link
 
         link = github_link(repo, resolved, resolved.is_dir())
         if link is not None:
@@ -265,7 +278,14 @@ def rewrite_links(body: str, page: Page, mapping: dict[Path, str], repo: str) ->
         WARNINGS.append(f"{page.source.relative_to(ROOT)}: unresolved link {raw}")
         return match.group(0)
 
-    return LINK_RE.sub(replace, body)
+    rewritten = LINK_RE.sub(replace, body)
+    # A referenced hidden element supplies the description without adding a second caption.
+    description_blocks = [
+        f'<div id="{desc_id}" hidden data-search-exclude="true">{escape(description)}</div>'
+        for desc_id, description in descriptions.values()
+        if description
+    ]
+    return "\n\n".join([rewritten, *description_blocks])
 
 
 def insert_after_h1(body: str, snippet: str) -> str:

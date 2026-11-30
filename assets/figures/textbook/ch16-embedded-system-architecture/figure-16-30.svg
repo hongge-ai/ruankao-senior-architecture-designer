@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="274" viewBox="0 0 700 274" role="img" aria-labelledby="title"><title id="title">构件的四类基于消息接口</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="274" viewBox="0 0 700 274" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">构件的四类基于消息接口</title><desc id="desc">教材图 16-30。中央构件左接局部接口，右接连接接口，上接技术相关接口，下接技术无关接口。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="700" height="274" fill="white"/>
 <rect x="239" y="104" width="219" height="63" fill="#eff8fa" stroke="#477786" stroke-width="1.5"/>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title"><title id="title">HarmonyOS架构的设备证书认证流程</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">HarmonyOS架构的设备证书认证流程</title><desc id="desc">教材图 16-28。左侧从证书中心经颁发证书和发放设备证书到设备，右侧画出两台设备和对应证书，并标注可信环境证明与敏感数据传输。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="800" height="400" fill="white"/>
 <text x="176" y="25" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#173c48">证书中心</text>

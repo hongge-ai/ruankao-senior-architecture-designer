@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="962" height="500" viewBox="0 0 962 500" role="img" aria-labelledby="title"><title id="title">RADIUS软件架构核心逻辑性</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="962" height="500" viewBox="0 0 962 500" role="img" aria-labelledby="title desc"><title id="title">RADIUS软件架构核心逻辑性</title>
+<desc id="desc">三层逻辑中，一条转发进程通向三条协议进程，继而连接认证逻辑。数据库代理连接两个数据库服务，右侧列计费引擎和网管信息。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="962" height="500" fill="white"/>
 <line x1="163" y1="52" x2="162" y2="137" stroke="#477786" stroke-width="1.6" marker-end="url(#a)"/>

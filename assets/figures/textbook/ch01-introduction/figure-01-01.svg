@@ -2,6 +2,11 @@
   <title>图 1-1 传统MIS系统软件架构</title>
   <desc>复原自《系统架构设计师教程（第2版）》印刷页 7（物理页 16）插图。MIS系统含四个子系统列（OCRM系统、资金管理系统、资产风险系统、……系统），各列自上而下为业务流程、业务构件、EOS 系中间件与平台层；四列经 ESB-WebSphere Message Broker（传输服务、事件服务、中转服务、服务路由目录库）连接主机、交易系统与服务注册管理中心，连线均为双向箭头。列中复原业务流程、分支和业务构件示意块。</desc>
   <rect width="1180" height="780" fill="#ffffff"/>
+  <defs>
+    <marker id="flow-arrow" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#567689"/>
+    </marker>
+  </defs>
 
   <!-- MIS 系统总框 -->
   <rect x="85" y="15" width="1010" height="405" rx="14" fill="#f6f9fd" stroke="#7d8da5" stroke-width="2"/>
@@ -77,7 +82,7 @@
   <!-- ESB ↔ 主机、交易系统 的 2 组双向箭头；ESB ↔ 服务注册管理中心 -->
   <path d="M250 576 L250 589 M242 576 L250 564 L258 576 Z M242 589 L250 601 L258 589 Z" fill="#4a5568" stroke="#4a5568" stroke-width="5"/>
   <path d="M705 576 L705 589 M697 576 L705 564 L713 576 Z M697 589 L705 601 L713 589 Z" fill="#4a5568" stroke="#4a5568" stroke-width="5"/>
-  <path d="M965 587 L965 600 M957 587 L965 575 L973 587 Z M957 600 L965 612 L973 600 Z" fill="#4a5568" stroke="#4a5568" stroke-width="5"/>
+  <path d="M965 574 V611 M957 574 L965 562 L973 574 Z M957 611 L965 623 L973 611 Z" fill="#4a5568" stroke="#4a5568" stroke-width="5"/>
 
   <!-- 主机、交易系统（虚线框） -->
   <rect x="85" y="605" width="780" height="140" rx="12" fill="none" stroke="#7d8da5" stroke-width="2" stroke-dasharray="8 6"/>
@@ -105,12 +110,19 @@
   <path d="M190 167l4 3 -4 3" fill="none" stroke="#567689"/>
   <rect x="162" y="163" width="12" height="14" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="194" y="163" width="12" height="14" rx="2" fill="#dceaf4" stroke="#638398"/>
-  <path d="M245 144h19 l16 -12h36l14 12h30 M264 144l16 12h36l14 -12" fill="none" stroke="#567689"/>
+  <g fill="none" stroke="#567689" marker-end="url(#flow-arrow)">
+    <path d="M255 144H263"/>
+    <path d="M274 141L282 132H289"/>
+    <path d="M274 147L282 156H289"/>
+    <path d="M299 132H316L326 141"/>
+    <path d="M299 156H316L326 147"/>
+    <path d="M337 144H358"/>
+  </g>
   <rect x="245" y="139" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="289" y="127" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="289" y="151" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="358" y="139" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
-  <path d="M264 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
+  <path d="M270 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
   <path d="M330 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
   <rect x="124" y="251" width="79" height="33" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="124" y="254" width="26" height="7" rx="2" fill="#dceaf4" stroke="#638398"/>
@@ -128,12 +140,19 @@
   <path d="M515 167l4 3 -4 3" fill="none" stroke="#567689"/>
   <rect x="487" y="163" width="12" height="14" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="519" y="163" width="12" height="14" rx="2" fill="#dceaf4" stroke="#638398"/>
-  <path d="M547 144h19 l16 -12h36l14 12h30 M566 144l16 12h36l14 -12" fill="none" stroke="#567689"/>
+  <g fill="none" stroke="#567689" marker-end="url(#flow-arrow)">
+    <path d="M557 144H565"/>
+    <path d="M576 141L584 132H591"/>
+    <path d="M576 147L584 156H591"/>
+    <path d="M601 132H618L628 141"/>
+    <path d="M601 156H618L628 147"/>
+    <path d="M639 144H660"/>
+  </g>
   <rect x="547" y="139" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="591" y="127" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="591" y="151" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="660" y="139" width="10" height="10" rx="2" fill="#dceaf4" stroke="#638398"/>
-  <path d="M566 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
+  <path d="M572 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
   <path d="M632 137l7 7 -7 7 -7 -7Z" fill="none" stroke="#567689"/>
   <rect x="449" y="251" width="72" height="33" rx="2" fill="#dceaf4" stroke="#638398"/>
   <rect x="449" y="254" width="24" height="7" rx="2" fill="#dceaf4" stroke="#638398"/>

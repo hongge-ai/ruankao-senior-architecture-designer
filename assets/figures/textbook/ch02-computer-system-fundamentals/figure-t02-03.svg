@@ -2,17 +2,17 @@
   <title>表 2-3 通用应用软件的主要类别和功能</title>
   <desc>复原自《系统架构设计师教程（第2版）》印刷页 46（物理页 55）表格。三列：类别、功能、流行软件举例；九行通用软件类别。单元格内容经电子重建页逐格核对。</desc>
   <rect width="900" height="620" fill="#ffffff"/>
-  <rect x="40" y="30" width="780" height="468" fill="#f6f9fd" stroke="#556070" stroke-width="1.5"/>
-  <rect x="40" y="30" width="780" height="36" fill="#dce6f3" stroke="#556070" stroke-width="1.5"/>
-  <line x1="40" y1="66" x2="820" y2="66" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="114" x2="820" y2="114" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="162" x2="820" y2="162" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="210" x2="820" y2="210" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="258" x2="820" y2="258" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="306" x2="820" y2="306" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="354" x2="820" y2="354" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="402" x2="820" y2="402" stroke="#556070" stroke-width="1"/>
-  <line x1="40" y1="450" x2="820" y2="450" stroke="#556070" stroke-width="1"/>
+  <rect x="40" y="30" width="820" height="468" fill="#f6f9fd" stroke="#556070" stroke-width="1.5"/>
+  <rect x="40" y="30" width="820" height="36" fill="#dce6f3" stroke="#556070" stroke-width="1.5"/>
+  <line x1="40" y1="66" x2="860" y2="66" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="114" x2="860" y2="114" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="162" x2="860" y2="162" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="210" x2="860" y2="210" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="258" x2="860" y2="258" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="306" x2="860" y2="306" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="354" x2="860" y2="354" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="402" x2="860" y2="402" stroke="#556070" stroke-width="1"/>
+  <line x1="40" y1="450" x2="860" y2="450" stroke="#556070" stroke-width="1"/>
   <line x1="210" y1="30" x2="210" y2="498" stroke="#556070" stroke-width="1"/>
   <line x1="540" y1="30" x2="540" y2="498" stroke="#556070" stroke-width="1"/>
   <text x="125" y="53" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f2937">类别</text>

@@ -3,8 +3,8 @@
   <desc>复原自《系统架构设计师教程（第2版）》印刷页 82（物理页 91）插图。注解记法：右上角折角的矩形（便签形），主体内含原文标注 Return value。</desc>
   <rect width="380" height="300" fill="#ffffff"/>
   <g fill="#ffffff" stroke="#7d8da5" stroke-width="2.5">
-    <path d="M85 65 H255 V105 L285 135 V245 H85 Z"/>
-    <path d="M255 105 L285 135 H255 Z"/>
+    <path d="M85 65 H255 L285 95 V245 H85 Z"/>
+    <path d="M255 65 V95 H285" fill="none"/>
   </g>
   <text x="185" y="165" text-anchor="middle" font-size="26" fill="#1f2937">Return value</text>
 </svg>

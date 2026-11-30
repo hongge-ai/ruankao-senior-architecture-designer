@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="545" viewBox="0 0 1000 545" role="img" aria-labelledby="title"><title id="title">信息技术系统分析模型</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="545" viewBox="0 0 1000 545" role="img" aria-labelledby="title desc"><title id="title">信息技术系统分析模型</title>
+<desc id="desc">左右两侧的设施各有三组局域网和电话、移动终端。中央列出有密级的网络、专用网、公共数据网、Internet、公共电话网和无线接入网等。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="1000" height="545" fill="white"/>
 <text x="135" y="34" text-anchor="middle" font-family="Noto Sans CJK SC, sans-serif" font-size="16" fill="#173c48">设施（包括局域网）</text>
@@ -9,7 +10,7 @@
 <rect x="61" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="131" y1="100" x2="131" y2="124" stroke="#477786" stroke-width="1.6"/>
 <rect x="117" y="84" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="117" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="131.5" cy="132.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="187" y1="100" x2="187" y2="124" stroke="#477786" stroke-width="1.6"/>
 <rect x="173" y="84" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="173" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -19,7 +20,7 @@
 <rect x="61" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="131" y1="194" x2="131" y2="218" stroke="#477786" stroke-width="1.6"/>
 <rect x="117" y="178" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="117" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="131.5" cy="226.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="187" y1="194" x2="187" y2="218" stroke="#477786" stroke-width="1.6"/>
 <rect x="173" y="178" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="173" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -29,7 +30,7 @@
 <rect x="61" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="131" y1="288" x2="131" y2="312" stroke="#477786" stroke-width="1.6"/>
 <rect x="117" y="272" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="117" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="131.5" cy="320.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="187" y1="288" x2="187" y2="312" stroke="#477786" stroke-width="1.6"/>
 <rect x="173" y="272" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="173" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -48,7 +49,7 @@
 <rect x="784" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="854" y1="100" x2="854" y2="124" stroke="#477786" stroke-width="1.6"/>
 <rect x="840" y="84" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="840" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="854.5" cy="132.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="910" y1="100" x2="910" y2="124" stroke="#477786" stroke-width="1.6"/>
 <rect x="896" y="84" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="896" y="124" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -58,7 +59,7 @@
 <rect x="784" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="854" y1="194" x2="854" y2="218" stroke="#477786" stroke-width="1.6"/>
 <rect x="840" y="178" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="840" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="854.5" cy="226.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="910" y1="194" x2="910" y2="218" stroke="#477786" stroke-width="1.6"/>
 <rect x="896" y="178" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="896" y="218" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -68,7 +69,7 @@
 <rect x="784" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="854" y1="288" x2="854" y2="312" stroke="#477786" stroke-width="1.6"/>
 <rect x="840" y="272" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
-<rect x="840" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
+<ellipse cx="854.5" cy="320.5" rx="14.5" ry="8.5" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <line x1="910" y1="288" x2="910" y2="312" stroke="#477786" stroke-width="1.6"/>
 <rect x="896" y="272" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
 <rect x="896" y="312" width="29" height="17" fill="#cbe8ef" stroke="#477786" stroke-width="1.5"/>
@@ -102,7 +103,7 @@
 <path d="M215 297 L303 297 L303 325 L356 325" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M187 329 C192 377 263 389 338 389 H346 V424 H356" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M127 400 L322 400 L356 444" fill="none" stroke="#477786" stroke-width="1.6"/>
-<path d="M225 464 L326 464 L326 489 L356 489" fill="none" stroke="#477786" stroke-width="1.6"/>
+<path d="M225 464 H263 L268 471 L276 455 L283 464 H326 V489 H356" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M314 491 L318 472 L322 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>
 <path d="M322 491 L326 472 L330 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>
 <path d="M330 491 L334 472 L338 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>
@@ -112,7 +113,7 @@
 <path d="M784 297 L697 297 L697 325 L644 325" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M798 329 C793 377 738 389 661 389 H654 V424 H644" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M775 400 L678 400 L644 444" fill="none" stroke="#477786" stroke-width="1.6"/>
-<path d="M846 464 L674 464 L674 489 L644 489" fill="none" stroke="#477786" stroke-width="1.6"/>
+<path d="M846 464 H737 L731 471 L723 455 L716 464 H674 V489 H644" fill="none" stroke="#477786" stroke-width="1.6"/>
 <path d="M662 491 L666 472 L670 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>
 <path d="M670 491 L674 472 L678 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>
 <path d="M678 491 L682 472 L686 491 Z" fill="#cbe8ef" stroke="#477786" stroke-width="1.6"/>

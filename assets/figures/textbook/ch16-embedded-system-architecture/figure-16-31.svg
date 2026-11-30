@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="812" height="397" viewBox="0 0 812 397" role="img" aria-labelledby="title"><title id="title">FreeRTOS软件架构</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="812" height="397" viewBox="0 0 812 397" role="img" aria-labelledby="title" aria-describedby="desc"><title id="title">FreeRTOS软件架构</title><desc id="desc">教材图 16-31。自上而下为嵌入式应用程序、通信及设备服务、更新和安全组件、连接与系统接口、FreeRTOS 内核和内部库、供应商驱动程序、硬件。</desc>
 <defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#477786"/></marker></defs>
 <rect width="812" height="397" fill="white"/>
 <rect x="8.0" y="7" width="794.0" height="48" fill="#eff8fa" stroke="#477786" stroke-width="1.5"/>
