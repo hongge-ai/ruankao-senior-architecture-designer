@@ -1,0 +1,118 @@
+/* Reading styles for the knowledge-base site. Material keeps its own layout;
+   this file only adjusts Chinese typography, figures and exam answer blocks. */
+
+:root {
+  --md-text-font: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Hiragino Sans GB", system-ui, sans-serif;
+  --md-code-font: "JetBrains Mono", "Cascadia Code", "SFMono-Regular", Consolas,
+    "Liberation Mono", monospace;
+}
+
+.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.md-typeset h2 {
+  margin-top: 1.9em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset h3 {
+  margin-top: 1.5em;
+}
+
+.md-typeset table:not([class]) {
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.md-typeset img {
+  display: block;
+  max-width: 100%;
+  margin: 1.1rem auto;
+}
+
+/* Restored SVGs are white-background line art: keep them readable in the
+   dark palette instead of letting the page background show through. */
+.md-typeset img[src$=".svg"] {
+  padding: 0.6rem;
+  background: #fff;
+  border-radius: 0.3rem;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.07);
+}
+
+/* Printed-page hint inserted by build_site.py on textbook pages. */
+.md-typeset .kb-meta {
+  margin: -0.3rem 0 1.1rem;
+  padding-bottom: 0.55rem;
+  font-size: 0.68rem;
+  color: var(--md-default-fg-color--light);
+  border-bottom: 1px dashed var(--md-default-fg-color--lightest);
+}
+
+/* Folded exam answers. */
+.md-typeset details {
+  margin: 0.9rem 0;
+  padding: 0.15rem 0.9rem;
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.3rem;
+}
+
+.md-typeset details > summary {
+  padding: 0.35rem 0;
+  font-weight: 600;
+  color: var(--md-primary-fg-color);
+  cursor: pointer;
+}
+
+.md-typeset details[open] > summary {
+  margin-bottom: 0.4rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset details > summary::marker {
+  color: var(--md-primary-fg-color);
+}
+
+/* Home page cards: a little more breathing room than the default. */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  padding: 1rem 1.1rem;
+}
+
+.md-typeset .grid.cards hr {
+  margin: 0.5rem 0;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset {
+    font-size: 0.78rem;
+    line-height: 1.8;
+  }
+
+  .md-typeset h2 {
+    margin-top: 1.4em;
+  }
+}
+
+@media print {
+  .md-typeset details {
+    display: block;
+    padding: 0;
+    border: 0;
+    background: transparent;
+  }
+
+  .md-typeset details > summary {
+    color: inherit;
+  }
+}

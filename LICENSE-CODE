@@ -20,8 +20,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Scope notice: this license applies only to original project code in `scripts/`
-and `.github/workflows/`. It does not apply to third-party publications, exam
+Scope notice: this license applies only to original project code in `scripts/`,
+`site/` and `.github/workflows/`. It does not apply to third-party publications, exam
 materials, answers, explanations, OCR/cleaned text, images, tables, or other
 content stored in this repository. See the "内容与权利政策" (Content and
 Rights Policy) section of `AGENTS.md`.

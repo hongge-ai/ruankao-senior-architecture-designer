@@ -4,11 +4,13 @@
 
 [![Knowledge Base Quality](https://github.com/hongge-ai/ruankao-senior-architecture-designer/actions/workflows/knowledge-base-quality.yml/badge.svg)](https://github.com/hongge-ai/ruankao-senior-architecture-designer/actions/workflows/knowledge-base-quality.yml)
 
-本仓库把考试大纲、教材和历年试题整理为可检索的 Markdown，并独立维护 AI 辅助编写的核心考点精要，采用 **INDEX 索引 + 按需加载** 的方式，便于个人复习及 AI 辅助检索。正文、来源、机器清单与核查记录分层存放，每篇正文都带机器可读的文件头标签，便于将来做网页展示和知识库索引。
+本仓库把考试大纲、教材和历年试题整理为可检索的 Markdown，并独立维护 AI 辅助编写的核心考点精要，采用 **INDEX 索引 + 按需加载** 的方式，便于个人复习及 AI 辅助检索。正文、来源、机器清单与核查记录分层存放，每篇正文都带机器可读的文件头标签，仓库据此生成 GitHub Pages 在线学习站点。
 
 本项目是非官方学习资料库，与考试主管机构、原作者及出版社不存在隶属或授权关系。仓库内容可能含 OCR 错误、回忆版差异和缺失图表。
 
 ## 快速开始
+
+**只想在线阅读**：站点由 GitHub Actions 从 `content/` 自动构建，地址形如 `https://<owner>.github.io/ruankao-senior-architecture-designer/`。站点按 `slug` 路由，支持中文全文搜索和暗色模式，综合知识答案默认折叠。首次发布需在仓库 **Settings → Pages** 把 Source 设为 **GitHub Actions**，之后推送 `main` 即自动更新。
 
 **只想看资料**（无需安装任何东西）：直接在 GitHub 上浏览，或 `git clone` 后用任意 Markdown 阅读器打开。入口是 [content/INDEX.md](content/INDEX.md)，再往下是各套语料的 `INDEX.md` 和 [content/02-历年真题总索引.md](content/02-历年真题总索引.md)——先读索引，再按需打开单章，详见[使用方式](#使用方式)。
 
@@ -78,10 +80,15 @@ catalog/                             # 清单层：结构与数量的唯一真�
   figures.json                       # 图表登记簿，按图关联正文、SVG 与核查记录
 assets/                              # 资产层：存放根据现有底本整理的 SVG 图表
 verification/                        # 核查记录旁路目录（与正文隔离，不纳入内容门禁）
+site/                                # 站点层：Pages 构建脚本、依赖锁与主题资源（不纳入内容门禁）
+  build_site.py                      # 生成 tmp/site/ 下的 MkDocs 源树与配置
+  requirements.in / requirements.txt # 独立锁定的站点构建依赖，不进 pyproject.toml
+  assets/                            # 站点 CSS 与 KaTeX 渲染脚本
 scripts/validate_knowledge_base.py   # 知识库质量检查入口
 pyproject.toml                       # uv 工具链声明：Python 3.13 与 lint 依赖组
 uv.lock                              # 锁定依赖版本
 .github/workflows/knowledge-base-quality.yml # 持续集成质量门禁
+.github/workflows/pages.yml          # 构建站点并部署到 GitHub Pages
 AGENTS.md                            # 唯一治理文件：项目规范 + RULES 规则章节（清洗标准、图表处理、权利边界、贡献流程）
 DATA_SOURCES.md                      # 出版信息、来源链与可追溯性限制
 SECURITY.md                          # 脚本安全问题与敏感材料的私密上报渠道
@@ -93,7 +100,7 @@ LICENSE-CODE                         # 仅适用于项目自有脚本和工作�
 
 ### 文件头标签
 
-`content/` 下每个 Markdown 都以一段扁平的 YAML 标签开头，供将来的网页路由和知识库索引使用：
+`content/` 下每个 Markdown 都以一段扁平的 YAML 标签开头，供网页路由和知识库索引使用：
 
 ```yaml
 ---
@@ -147,7 +154,7 @@ source_pages: "248-254"
 
 - 教材、大纲、试题、答案及其 OCR/清洗派生文本仍可能受第三方著作权或其他权利保护；本仓库不主张拥有这些第三方内容的版权。
 - 仓库内试题包括公开回忆版和解析资料的汇编，并非全部来自官方发布，答案也并非官方标准答案。
-- 只有项目原创的脚本和 GitHub Actions 工作流适用 [LICENSE-CODE](LICENSE-CODE) 中的 MIT 许可证；该许可不覆盖核心考点精要或任何第三方内容、OCR 文本、试题、答案、图片或出版物版式。
+- 只有项目原创的脚本（`scripts/`、`site/`）和 GitHub Actions 工作流适用 [LICENSE-CODE](LICENSE-CODE) 中的 MIT 许可证；该许可不覆盖核心考点精要或任何第三方内容、OCR 文本、试题、答案、图片或出版物版式。
 - 详细边界、贡献要求、勘误和权利人下架流程见 [AGENTS.md 的「内容与权利政策」](AGENTS.md#内容与权利政策)。
 
 ## 质量检查
@@ -177,6 +184,18 @@ uv run --group lint ruff format scripts/                # 脚本格式化（CI �
 ```
 
 通过时主门禁输出 `PASSED: 0 errors`。脚本不联网、不修改正文，只读取仓库文件并打印结论；`validate_knowledge_base.py` 仅用标准库。
+
+### 构建站点
+
+站点构建依赖单独锁在 `site/requirements.txt`，不进入 `pyproject.toml`，主门禁仍保持零第三方依赖。生成物在 `tmp/site/`，不提交：
+
+```bash
+uv run --with-requirements site/requirements.txt python site/build_site.py
+uv run --with-requirements site/requirements.txt python -m mkdocs build --strict -f tmp/site/mkdocs.yml
+uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/site/mkdocs.yml  # 本地预览
+```
+
+`build_site.py` 读取 frontmatter，把正文映射为按 `slug` 路由的 MkDocs 源树；站内链接改写为相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接改为 GitHub 地址；综合知识的答案与解析折叠为可展开块。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时执行同一组命令并部署。
 
 `validate_knowledge_base.py` 检查四层目录是否齐备、正文文件头标签是否完整且唯一、各语料文档数是否与 `catalog/corpora.json` 一致、索引与本地链接、章节文件名、题量元数据、标题层级、高风险 OCR 词、真题 manifest 与两份索引的一致性、UTF-8/CRLF 字节规范，以及 uv 工具链各处版本固定值是否互相一致。`.github/workflows/knowledge-base-quality.yml` 用同一套 uv 命令执行质量门禁；检查通过不等同于内容已获考试主管机构或出版社认证。
 

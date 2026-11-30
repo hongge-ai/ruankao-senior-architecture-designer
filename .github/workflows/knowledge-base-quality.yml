@@ -51,7 +51,7 @@ jobs:
 
       # ruff 固定在 lint 依赖组中，与本地同一版本。
       - name: Lint scripts
-        run: uv run --locked --group lint ruff check scripts/
+        run: uv run --locked --group lint ruff check scripts/ site/
 
       - name: Check script formatting
-        run: uv run --locked --group lint ruff format --check scripts/
+        run: uv run --locked --group lint ruff format --check scripts/ site/
