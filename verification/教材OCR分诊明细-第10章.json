@@ -1,24 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-26",
   "chapter": "第10章-软件架构的演化和维护",
-  "note": "第 10 章 OCR 纠错试点的分诊明细（一条一行），由试点期五批文字分诊及图表分诊合并归档；口径见 verification/教材OCR纠错作业规程.md。final 为 null 表示不改；class 取 N/K/R/C1/C2/C3，confidence 为 K 档 A/B 置信。 本文件累计收录试点与后续独立核查。source_reports、per_file 记录试点阶段；第二轮范围、计数与现存待核编号见 round_2。",
-  "source_reports": [
-    "triage-a.json",
-    "triage-b.json",
-    "triage-c.json",
-    "triage-d.json",
-    "triage-e.json",
-    "triage-figures.json"
-  ],
-  "per_file": {
-    "triage-a.json": 17,
-    "triage-b.json": 29,
-    "triage-c.json": 60,
-    "triage-d.json": 26,
-    "triage-e.json": 20,
-    "triage-figures.json": 19
-  },
+  "note": "本章按入库 PDF 物理页 339–377 记录 OCR、图表及扫描区域的核查依据。",
   "counts": {
     "K": 40,
     "R": 55,
@@ -144,7 +127,7 @@
       "evidence": "s02 §6.1 曾无法判定 O/0；2026-10-23 高分辨率 4194×5289 渲染复核：A/B 字形与同页已知 O 的 NCC ≥ 0.974、与数字 0 为 0.757–0.761，判为字母 O；OCR 文本层亦为 O；任务确认按 K 记，无需改。",
       "sources": [
         "入库教材 PDF 物理页 340 的历史页面渲染 y1272-1360",
-        "verification/教材内证一致性核查-第10章.md §3",
+        "物理页 340／印刷页 331，10.2.1 的 AO、DO 字母比对",
         "入库教材 PDF 物理页 340 OCR 文本（当时提取第 30,32 行）"
       ]
     },
@@ -4536,7 +4519,6 @@
     }
   ],
   "round_2": {
-    "baseline": "821bc03df3a66a1a85cd8c6cd4ddecf0b16a7575",
     "record": "verification/教材第二轮独立盲核记录-第10章.md",
     "counts": {
       "C1": 144,
@@ -4568,7 +4550,5 @@
       "F-16",
       "F-17"
     ]
-  },
-  "omitted_formatting_entries": 5,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC10%E7%AB%A0.json"
+  }
 }

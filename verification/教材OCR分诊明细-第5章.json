@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第05章-软件工程基础知识",
   "scope": "章导语及各节全文",
-  "base_commit": "7e8648013469cf839ebe5ffab9bdcfa9453d5302",
   "entries": [
     {
       "id": "ch5a-001",
@@ -5130,7 +5128,6 @@
     "N": 54
   },
   "round_2": {
-    "baseline": "81cac07e6edf372d840706e97947bb7bc8a8a369",
     "record": "verification/教材新版第二轮独立盲核记录-第05章.md",
     "counts": {
       "C1": 91,
@@ -5138,7 +5135,5 @@
       "R": 3
     },
     "resolved": []
-  },
-  "omitted_formatting_entries": 48,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC5%E7%AB%A0.json"
+  }
 }

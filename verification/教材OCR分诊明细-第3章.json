@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第03章-信息系统基础知识",
   "scope": "章导语及各节全文",
-  "base_commit": "2af35300776c9aa809ed21a766baab54e7932130",
   "entries": [
     {
       "id": "ch3a-001",
@@ -4139,7 +4137,6 @@
     "K": 2
   },
   "round_2": {
-    "baseline": "96ab49588dce375684174c8defc11d955e899529",
     "record": "verification/教材新版第二轮独立盲核记录-第03章.md",
     "counts": {
       "C1": 71,
@@ -4150,7 +4147,5 @@
     "resolved": [
       "ch3a-040"
     ]
-  },
-  "omitted_formatting_entries": 26,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC3%E7%AB%A0.json"
+  }
 }

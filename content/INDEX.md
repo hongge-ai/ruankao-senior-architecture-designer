@@ -8,7 +8,7 @@ kind: "root-index"
 
 # 知识库正文总索引
 
-本目录是**正文层**：第三方清洗稿与独立标识的 AI 辅助学习手册都在这里，也是将来网页展示与
+本目录是**正文层**：第三方清洗稿与独立标识的 AI 辅助学习手册都在这里，也是网页展示与
 AI 知识库索引的唯一取数根目录。原始材料在 [`sources/`](../sources/README.md)，
 机器清单在 [`catalog/`](../catalog/README.md)，核查记录在 [`verification/`](../verification/README.md)。
 
@@ -40,7 +40,7 @@ AI 知识库索引的唯一取数根目录。原始材料在 [`sources/`](../sou
 |---|---|---|
 | `id` | 全仓库唯一标识；真题的 `id` 与 [catalog/exams.json](../catalog/exams.json) 一致 | 全部 |
 | `corpus` | 所属语料：`outline` / `textbook` / `exams` / `study` / `root` | 全部 |
-| `slug` | ASCII 短名，用于将来生成网址，避免中文路径被百分号编码 | 全部 |
+| `slug` | ASCII 短名，用于生成网址，避免中文路径被百分号编码 | 全部 |
 | `title` | 中文标题 | 全部 |
 | `kind` | `root-index` / `index` / `master-index` / `preface` / `chapter` / `section` / `exam` / `exam-variant` / `guide` | 全部 |
 | `order` | 章节序号，前言为 0；节为章内序号；学习手册为建议学习顺序 | 大纲、教材、学习手册 |

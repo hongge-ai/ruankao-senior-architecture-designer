@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第12章-信息系统架构设计理论与实践",
   "scope": "章导语、12.1–12.4",
-  "base_commit": "6fed2c76b9371d6463080b22cbb2c501d8996936",
   "counts": {
     "R": 31,
     "C3": 17,
@@ -1771,8 +1769,5 @@
         "入库教材 PDF 物理页 448 渲染图"
       ]
     }
-  ],
-  "additional_baseline": "cccd661f57b697f1682c9be56b85490d803c7b76",
-  "omitted_formatting_entries": 21,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC12%E7%AB%A0.json"
+  ]
 }

@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第06章-数据库设计基础知识",
   "scope": "章导语及各节全文",
-  "base_commit": "3ffc917d182b0b9df16fd85067b1157dd3a196f2",
   "entries": [
     {
       "id": "ch6a-001",
@@ -4298,7 +4296,6 @@
     "R": 4
   },
   "round_2": {
-    "baseline": "1f0717dfacd95edd48d95d2a42227451f023276f",
     "record": "verification/教材新版第二轮独立盲核记录-第06章.md",
     "counts": {
       "C1": 66,
@@ -4308,7 +4305,5 @@
     "resolved": [
       "ch6c-051"
     ]
-  },
-  "omitted_formatting_entries": 39,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC6%E7%AB%A0.json"
+  }
 }

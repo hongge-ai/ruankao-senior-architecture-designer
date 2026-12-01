@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第14章-云原生架构设计理论与实践",
   "scope": "章导语及各节全文",
-  "base_commit": "967a517b1f60e3e46370fb24475468897f7384b7",
   "entries": [
     {
       "id": "ch14a-02",
@@ -2045,7 +2043,6 @@
     "R": 26
   },
   "round_2": {
-    "baseline": "5eb9936ac977a9267546428d1603e741723f3e2c",
     "record": "verification/教材第二轮独立盲核记录-第14章.md",
     "counts": {
       "C1": 8,
@@ -2057,7 +2054,5 @@
       "ch14b-13",
       "ch14c-68"
     ]
-  },
-  "omitted_formatting_entries": 60,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC14%E7%AB%A0.json"
+  }
 }

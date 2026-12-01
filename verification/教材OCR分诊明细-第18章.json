@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第18章-安全架构设计理论与实践",
   "scope": "章导语及各节全文",
-  "base_commit": "fe27d6e7b8c2fe5a0f064442dc9d9522008deb17",
   "entries": [
     {
       "id": "ch18a-01",
@@ -4275,7 +4273,6 @@
     "K": 2
   },
   "round_2": {
-    "baseline": "130662c55a42bc5fb554168d908ca97d74a74343",
     "record": "verification/教材第二轮独立盲核记录-第18章.md",
     "counts": {
       "N": 11,
@@ -4290,7 +4287,5 @@
       "ch18c-86",
       "ch18c-87"
     ]
-  },
-  "omitted_formatting_entries": 15,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC18%E7%AB%A0.json"
+  }
 }

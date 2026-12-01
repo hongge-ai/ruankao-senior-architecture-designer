@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第02章-计算机系统基础知识",
   "scope": "章导语及各节全文",
-  "base_commit": "e1d2d3b543e2bb882ea582259ebac8677db30014",
   "entries": [
     {
       "id": "ch2a-001",
@@ -6933,7 +6931,6 @@
     "K": 2
   },
   "round_2": {
-    "baseline": "bd348fab046a3d10de06dcfcea49d6d96fca0ac4",
     "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
     "counts": {
       "C1": 98,
@@ -6942,7 +6939,5 @@
       "C2": 6
     },
     "resolved": []
-  },
-  "omitted_formatting_entries": 21,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC2%E7%AB%A0.json"
+  }
 }

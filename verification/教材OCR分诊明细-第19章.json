@@ -1,9 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27",
   "chapter": "第19章-大数据架构设计理论与实践",
   "scope": "章导语及各节全文",
-  "base_commit": "99203a3797f387f1b53824bfec102a3d79390c6d",
   "entries": [
     {
       "id": "ch19a-01",
@@ -3467,7 +3465,6 @@
     "C2": 19
   },
   "round_2": {
-    "baseline": "d69f337fcc201f188c400d5448e1da0e08eaed8e",
     "record": "verification/教材第二轮独立盲核记录-第19章.md",
     "counts": {
       "C1": 54,
@@ -3476,7 +3473,5 @@
       "C2": 2
     },
     "resolved": []
-  },
-  "omitted_formatting_entries": 27,
-  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC19%E7%AB%A0.json"
+  }
 }
