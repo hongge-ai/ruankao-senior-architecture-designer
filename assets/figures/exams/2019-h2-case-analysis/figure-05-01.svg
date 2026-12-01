@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="653" height="653" viewBox="0 0 653 653" role="img" aria-labelledby="title desc">
+<title id="title">物流车辆管理系统架构设计图</title>
+<desc id="desc">四个层框从上到下为（1）、（3）、（4）、（7）。（1）含 HTML、CSS，经标记（2）的双向箭头连接（3）。（3）含 Spring容器、Spring MVC，经标记控制业务跳转的双向箭头连接（4）。（4）含（5）、（6）与数据处理，（6）和数据处理双向相连。（6）经数据操作、（5）经非实时请求分别双向连接最下层（7），该层有三个 MySQL。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="18" y="40" width="615" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="64" y="27" font-size="17" text-anchor="middle">（1）</text>
+  <rect x="175" y="54" width="183" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="266.5" y="76.0" font-size="17" text-anchor="middle">HTML</text>
+  <rect x="437" y="54" width="144" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="509.0" y="76.0" font-size="17" text-anchor="middle">CSS</text>
+  <path d="M333 114 V189" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="370" y="150" font-size="17" text-anchor="middle">（2）</text>
+  <rect x="18" y="189" width="615" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="64" y="176" font-size="17" text-anchor="middle">（3）</text>
+  <text x="94" y="228" font-size="17" text-anchor="middle">Spring容器</text>
+  <rect x="175" y="202" width="406" height="47" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="378.0" y="225.5" font-size="17" text-anchor="middle">Spring MVC</text>
+  <path d="M333 263 V341" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="420" y="303" font-size="17" text-anchor="middle">控制业务跳转</text>
+  <rect x="18" y="341" width="615" height="128" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="64" y="326" font-size="17" text-anchor="middle">（4）</text>
+  <rect x="175" y="354" width="406" height="47" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="378.0" y="377.5" font-size="17" text-anchor="middle">（5）</text>
+  <rect x="175" y="411" width="127" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="238.5" y="433.5" font-size="17" text-anchor="middle">（6）</text>
+  <rect x="342" y="411" width="132" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="408.0" y="433.5" font-size="17" text-anchor="middle">数据处理</text>
+  <path d="M302 435 H342" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M230 456 V548" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="290" y="505" font-size="17" text-anchor="middle">数据操作</text>
+  <path d="M537 401 V548" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="583" y="438" font-size="15" text-anchor="middle"><tspan x="583" dy="0">非实时</tspan><tspan x="583" dy="20">请求</tspan></text>
+  <rect x="18" y="548" width="615" height="85" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="64" y="532" font-size="17" text-anchor="middle">（7）</text>
+  <path d="M63 575 V607 C63 618 191 618 191 607 V575 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="127.0" cy="575" rx="64.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="127.0" y="575" font-size="16" text-anchor="middle"></text>
+  <text x="127.0" y="596.0" font-size="17" text-anchor="middle">MySQL</text>
+  <path d="M266 575 V607 C266 618 394 618 394 607 V575 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="330.0" cy="575" rx="64.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="330.0" y="575" font-size="16" text-anchor="middle"></text>
+  <text x="330.0" y="596.0" font-size="17" text-anchor="middle">MySQL</text>
+  <path d="M469 575 V607 C469 618 597 618 597 607 V575 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="533.0" cy="575" rx="64.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="533.0" y="575" font-size="16" text-anchor="middle"></text>
+  <text x="533.0" y="596.0" font-size="17" text-anchor="middle">MySQL</text>
+</g>
+</svg>

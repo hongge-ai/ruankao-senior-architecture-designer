@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="839" height="485" viewBox="0 0 839 485" role="img" aria-labelledby="title desc">
+<title id="title">煤矿建设项目安全预警系统总体 E-R 图</title>
+<desc id="desc">安全员与（3）通过填报关联，基数为 1 对 n。（3）分别与安全副经理通过审核、与（2）通过确认关联，两组基数均为 n 对 1。（3）、（4）、（5）、（6）各通过分析关联指标预警分析，四组均为 1 对 1。顶层（1）通过创建连接（4）、（5）、（6），分别为 1 对 n。指标预警分析通过计算连接预警结果，基数为 1 对 1。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="28" y="20" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="86" y="41" font-size="17" text-anchor="middle">安全员</text>
+  <rect x="428" y="20" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="486" y="41" font-size="17" text-anchor="middle">（1）</text>
+  <rect x="28" y="172" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="86" y="193" font-size="17" text-anchor="middle">（3）</text>
+  <rect x="252" y="172" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="310.0" y="193.0" font-size="17" text-anchor="middle">（4）</text>
+  <rect x="428" y="172" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="486.0" y="193.0" font-size="17" text-anchor="middle">（5）</text>
+  <rect x="604" y="172" width="116" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="662.0" y="193.0" font-size="17" text-anchor="middle">（6）</text>
+  <rect x="23" y="419" width="125" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="85.5" y="441.5" font-size="17" text-anchor="middle">安全副经理</text>
+  <rect x="170" y="419" width="116" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="228.0" y="441.5" font-size="17" text-anchor="middle">（2）</text>
+  <rect x="421" y="419" width="130" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="486.0" y="441.5" font-size="16" text-anchor="middle">指标预警分析</text>
+  <rect x="700" y="419" width="118" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="759.0" y="441.5" font-size="17" text-anchor="middle">预警结果</text>
+  <path d="M86 62 V89 M86 141 V172 M486 62 V89 M486 141 V172 M450 115 L310 172 M522 115 L662 172" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M86 214 V284 M86 338 V419 M99 214 L227 284 M227 338 V419 M144 211 L334 284 M334 338 L440 419" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M310 214 L409 284 M409 338 L464 419 M486 214 V284 M486 338 V419 M662 214 L593 284 M593 338 L520 419" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M551 442 H586 M668 442 H700" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="86,88 120.0,115 86,142 52.0,115" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="86" y="115" font-size="15" text-anchor="middle">填报</text>
+  <polygon points="486,88 522.0,115 486,142 450.0,115" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="486" y="115" font-size="15" text-anchor="middle">创建</text>
+  <polygon points="86,284 130.0,311 86,338 42.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="86" y="311" font-size="15" text-anchor="middle">审核</text>
+  <polygon points="227,284 271.0,311 227,338 183.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="227" y="311" font-size="15" text-anchor="middle">确认</text>
+  <polygon points="334,284 370.0,311 334,338 298.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="334" y="311" font-size="15" text-anchor="middle">分析</text>
+  <polygon points="409,284 445.0,311 409,338 373.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="409" y="311" font-size="15" text-anchor="middle">分析</text>
+  <polygon points="486,284 522.0,311 486,338 450.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="486" y="311" font-size="15" text-anchor="middle">分析</text>
+  <polygon points="593,284 629.0,311 593,338 557.0,311" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="593" y="311" font-size="15" text-anchor="middle">分析</text>
+  <polygon points="627,415 668.0,442 627,469 586.0,442" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="627" y="442" font-size="15" text-anchor="middle">计算</text>
+  <text x="77" y="73" font-size="13" text-anchor="middle">1</text>
+  <text x="76" y="156" font-size="13" text-anchor="middle">n</text>
+  <text x="477" y="75" font-size="13" text-anchor="middle">1</text>
+  <text x="477" y="155" font-size="13" text-anchor="middle">n</text>
+  <text x="379" y="137" font-size="13" text-anchor="middle">n</text>
+  <text x="598" y="138" font-size="13" text-anchor="middle">n</text>
+  <text x="76" y="263" font-size="13" text-anchor="middle">n</text>
+  <text x="76" y="388" font-size="13" text-anchor="middle">1</text>
+  <text x="166" y="247" font-size="13" text-anchor="middle">n</text>
+  <text x="216" y="386" font-size="13" text-anchor="middle">1</text>
+  <text x="245" y="240" font-size="13" text-anchor="middle">1</text>
+  <text x="398" y="381" font-size="13" text-anchor="middle">1</text>
+  <text x="353" y="244" font-size="13" text-anchor="middle">1</text>
+  <text x="435" y="380" font-size="13" text-anchor="middle">1</text>
+  <text x="476" y="247" font-size="13" text-anchor="middle">1</text>
+  <text x="476" y="389" font-size="13" text-anchor="middle">1</text>
+  <text x="636" y="245" font-size="13" text-anchor="middle">1</text>
+  <text x="569" y="371" font-size="13" text-anchor="middle">1</text>
+  <text x="563" y="431" font-size="13" text-anchor="middle">1</text>
+  <text x="683" y="431" font-size="13" text-anchor="middle">1</text>
+</g>
+</svg>

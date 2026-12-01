@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="395" viewBox="0 0 652 395" role="img" aria-labelledby="title desc">
+<title id="title">订餐管理系统未完成的 0 层数据流图</title>
+<desc id="desc">有四个外部实体 E1 至 E4、四个加工 P1 至 P4。P1 经订单费用到 E1，经订单信息到 D1 订单信息表。P2 经餐品列表到 E2，经所需食材列表到 D2 食材库存表。D2 经食材汇总到 P3，经采购信息到 P4。P4 经已采购食材到 D2，经采购信息到 E4。E3 为独立节点。图中的其余数据流由小问补全。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="25" y="29" width="84" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="67.0" y="51.0" font-size="17" text-anchor="middle">E1</text>
+  <rect x="545" y="29" width="84" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="587.0" y="51.0" font-size="17" text-anchor="middle">E2</text>
+  <rect x="25" y="331" width="84" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="67.0" y="353.0" font-size="17" text-anchor="middle">E3</text>
+  <rect x="545" y="331" width="84" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="587.0" y="353.0" font-size="17" text-anchor="middle">E4</text>
+  <rect x="172" y="84" width="95" height="44" rx="10" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="219.5" y="106.0" font-size="17" text-anchor="middle">P1</text>
+  <rect x="410" y="84" width="95" height="44" rx="10" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="457.5" y="106.0" font-size="17" text-anchor="middle">P2</text>
+  <rect x="218" y="258" width="95" height="44" rx="10" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="265.5" y="280.0" font-size="17" text-anchor="middle">P3</text>
+  <rect x="410" y="258" width="95" height="44" rx="10" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="457.5" y="280.0" font-size="17" text-anchor="middle">P4</text>
+  <path d="M172 107 H67 V73" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="109" y="122" font-size="17" text-anchor="middle">订单费用</text>
+  <path d="M218 128 V172" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="260" y="151" font-size="15" text-anchor="middle">订单信息</text>
+  <path d="M454 84 V48 H545" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="503" y="34" font-size="15" text-anchor="middle">餐品列表</text>
+  <path d="M454 128 V172" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="518" y="152" font-size="15" text-anchor="middle">所需食材列表</text>
+  <path d="M372 197 H266 V258" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="235" y="230" font-size="15" text-anchor="middle">食材汇总</text>
+  <path d="M425 216 V258" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="391" y="239" font-size="15" text-anchor="middle">采购信息</text>
+  <path d="M489 258 V216" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="535" y="239" font-size="15" text-anchor="middle">已采购食材</text>
+  <path d="M457 302 V351 H545" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="496" y="368" font-size="15" text-anchor="middle">采购信息</text>
+  <path d="M255 172 H62 V216 H255" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="158" y="194" font-size="17" text-anchor="middle">D1：订单信息表</text>
+  <path d="M565 172 H372 V216 H565" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="468" y="194" font-size="17" text-anchor="middle">D2：食材库存表</text>
+</g>
+</svg>

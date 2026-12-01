@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="557" height="374" viewBox="0 0 557 374" role="img" aria-labelledby="title desc">
+<title id="title">房屋租赁服务系统 ERD</title>
+<desc id="desc">（1）与（2）通过拥有相连，数目分别为 1、*；（2）与（3）通过属于相连，数目分别为 *、1；（2）与（5）通过被约看相连，数目分别为 1、*；（4）与租赁者看房通过参与相连，数目分别为 1、*；（5）与租赁者看房通过包含相连，数目分别为 1、*。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="48" y="20" width="72" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="84.0" y="39.5" font-size="17" text-anchor="middle">（1）</text>
+  <rect x="48" y="165" width="72" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="84.0" y="184.5" font-size="17" text-anchor="middle">（2）</text>
+  <rect x="48" y="313" width="72" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="84.0" y="332.5" font-size="17" text-anchor="middle">（3）</text>
+  <rect x="234" y="20" width="72" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="270.0" y="39.5" font-size="17" text-anchor="middle">（4）</text>
+  <rect x="234" y="165" width="72" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="270.0" y="184.5" font-size="17" text-anchor="middle">（5）</text>
+  <rect x="425" y="20" width="109" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="479.5" y="39.5" font-size="16" text-anchor="middle">租赁者看房</text>
+  <path d="M84 59 V89 M84 135 V165 M84 204 V234 M84 280 V313" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M120 184 H145 M209 184 H234 M306 39 H330 M401 39 H425 M480 59 V161 M306 184 H442" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="84,89 117.0,112 84,135 51.0,112" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="84" y="112" font-size="15" text-anchor="middle">拥有</text>
+  <polygon points="84,234 117.0,257 84,280 51.0,257" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="84" y="257" font-size="15" text-anchor="middle">属于</text>
+  <polygon points="177,161 209.0,184 177,207 145.0,184" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="177" y="184" font-size="15" text-anchor="middle">被约看</text>
+  <polygon points="365.5,16 401.0,39 365.5,62 330.0,39" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="365.5" y="39" font-size="15" text-anchor="middle">参与</text>
+  <polygon points="480,161 518.0,184 480,207 442.0,184" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="480" y="184" font-size="15" text-anchor="middle">包含</text>
+  <text x="72" y="72" font-size="15" text-anchor="middle">1</text>
+  <text x="72" y="153" font-size="15" text-anchor="middle">*</text>
+  <text x="72" y="217" font-size="15" text-anchor="middle">*</text>
+  <text x="72" y="302" font-size="15" text-anchor="middle">1</text>
+  <text x="130" y="171" font-size="15" text-anchor="middle">1</text>
+  <text x="220" y="171" font-size="15" text-anchor="middle">*</text>
+  <text x="316" y="26" font-size="15" text-anchor="middle">1</text>
+  <text x="416" y="26" font-size="15" text-anchor="middle">*</text>
+  <text x="317" y="196" font-size="15" text-anchor="middle">1</text>
+  <text x="468" y="74" font-size="15" text-anchor="middle">*</text>
+</g>
+</svg>

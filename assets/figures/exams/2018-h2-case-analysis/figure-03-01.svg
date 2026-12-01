@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="287" viewBox="0 0 544 287" role="img" aria-labelledby="title desc">
+<title id="title">“腰”型通信模式架构风格</title>
+<desc id="desc">示意图呈腰形。上宽层是不同高层协议，如请求-应答或文件传输；中央窄层是基本消息通信；下宽层是不同的执行机制，如线缆或无线。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <polygon points="28,23 516,23 409,112 135,112" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="135" y="112" width="274" height="65" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="135,177 409,177 516,266 28,266" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="272" y="55" font-size="21" text-anchor="middle">不同高层协议</text>
+  <text x="272" y="84" font-size="17" text-anchor="middle">如：请求-应答或文件传输</text>
+  <text x="272" y="145" font-size="21" text-anchor="middle">基本消息通信</text>
+  <text x="272" y="209" font-size="21" text-anchor="middle">不同的执行机制</text>
+  <text x="272" y="237" font-size="17" text-anchor="middle">如：线缆或无线</text>
+</g>
+</svg>

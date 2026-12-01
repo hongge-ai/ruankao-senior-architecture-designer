@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="629" height="310" viewBox="0 0 629 310" role="img" aria-labelledby="title desc">
+<title id="title">八进程前趋图</title>
+<desc id="desc">P1 指向 P2、P3；P2 指向 P3、P5；P3 指向 P4、P6；P4 指向 P7；P5 指向 P6；P6 指向 P7、P8；P7 指向 P8。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <path d="M72.3 142.2 L204.7 58.8" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M76.0 155.0 L201.0 155.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M225.0 70.0 L225.0 131.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M249.0 46.0 L383.0 46.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M225.0 179.0 L225.0 240.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M249.0 155.0 L383.0 155.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M249.0 264.0 L383.0 264.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M407.0 70.0 L407.0 131.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M407.0 179.0 L407.0 240.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M431.0 155.0 L557.0 155.0" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M427.3 251.3 L560.7 167.7" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <circle cx="52" cy="155" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="52" y="155" font-size="21" text-anchor="middle">P₁</text>
+  <circle cx="225" cy="46" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="225" y="46" font-size="21" text-anchor="middle">P₂</text>
+  <circle cx="225" cy="155" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="225" y="155" font-size="21" text-anchor="middle">P₃</text>
+  <circle cx="225" cy="264" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="225" y="264" font-size="21" text-anchor="middle">P₄</text>
+  <circle cx="407" cy="46" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="407" y="46" font-size="21" text-anchor="middle">P₅</text>
+  <circle cx="407" cy="155" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="407" y="155" font-size="21" text-anchor="middle">P₆</text>
+  <circle cx="407" cy="264" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="407" y="264" font-size="21" text-anchor="middle">P₇</text>
+  <circle cx="581" cy="155" r="24" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="581" y="155" font-size="21" text-anchor="middle">P₈</text>
+</g>
+</svg>
