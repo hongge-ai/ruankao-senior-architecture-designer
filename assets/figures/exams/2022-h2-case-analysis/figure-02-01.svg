@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="531" viewBox="0 0 968 531" role="img" aria-labelledby="title desc">
+<title id="title">煤矿建设项目安全预警系统数据流图</title>
+<desc id="desc">项目管理员向项目信息维护发送项目信息，从该加工接收信息反馈。项目信息维护指向项目信息表、关联事故录入和（5）；关联事故录入指向指标参数表和（6）；（5）指向事故及影响因素参数表和（6）；（6）指向指标预警分析表和（4），（4）指回项目信息维护。安全员以指标数据指向（1），（1）指向项目指标数据表和（2）；安全副经理以审核信息指向（2），（2）指向（3）；项目经理以确认信息指向（3），（3）指向（6）。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="15" y="143" width="122" height="50" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="76.0" y="168.0" font-size="17" text-anchor="middle">项目管理员</text>
+  <rect x="824" y="113" width="118" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="883.0" y="137.0" font-size="17" text-anchor="middle">安全员</text>
+  <rect x="824" y="252" width="118" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="883.0" y="276.0" font-size="17" text-anchor="middle">安全副经理</text>
+  <rect x="824" y="392" width="118" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="883.0" y="416.0" font-size="17" text-anchor="middle">项目经理</text>
+  <path d="M137 158 H225" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M225 178 H137" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="182" y="147" font-size="13" text-anchor="middle">项目信息</text>
+  <text x="182" y="192" font-size="13" text-anchor="middle">信息反馈</text>
+  <path d="M274 116 V63" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M274 217 V301" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M274 402 V466" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M324 164 H464" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M515 116 V63" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M515 217 V301" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M325 352 H464" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M515 402 V466" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M477 318 L438 279" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M354 221 L319 193" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M823 137 H744" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="779" y="124" font-size="13" text-anchor="middle">指标数据</text>
+  <path d="M823 276 H744" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="779" y="262" font-size="13" text-anchor="middle">审核信息</text>
+  <path d="M823 416 H744" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="779" y="402" font-size="13" text-anchor="middle">确认信息</text>
+  <path d="M693 86 V63" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M693 186 V226" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M693 326 V366" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M646 412 L563 355" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <ellipse cx="274" cy="166" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="274" y="166" font-size="14" text-anchor="middle">项目信息维护</text>
+  <ellipse cx="274" cy="351" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="274" y="351" font-size="14" text-anchor="middle">关联事故录入</text>
+  <ellipse cx="515" cy="166" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="515" y="166" font-size="14" text-anchor="middle">（5）</text>
+  <ellipse cx="515" cy="351" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="515" y="351" font-size="14" text-anchor="middle">（6）</text>
+  <ellipse cx="396" cy="249" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="396" y="249" font-size="14" text-anchor="middle">（4）</text>
+  <ellipse cx="693" cy="136" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="693" y="136" font-size="14" text-anchor="middle">（1）</text>
+  <ellipse cx="693" cy="276" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="693" y="276" font-size="14" text-anchor="middle">（2）</text>
+  <ellipse cx="693" cy="416" rx="50" ry="50" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="693" y="416" font-size="14" text-anchor="middle">（3）</text>
+  <path d="M357 19 H202 V63 H357" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="278" y="41" font-size="14" text-anchor="middle">项目信息表</text>
+  <path d="M595 19 H440 V63 H595" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="516" y="41" font-size="14" text-anchor="middle">事故及影响因素参数表</text>
+  <path d="M775 19 H620 V63 H775" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="696" y="41" font-size="14" text-anchor="middle">项目指标数据表</text>
+  <path d="M357 466 H202 V510 H357" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="278" y="488" font-size="14" text-anchor="middle">指标参数表</text>
+  <path d="M595 466 H440 V510 H595" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="516" y="488" font-size="14" text-anchor="middle">指标预警分析表</text>
+</g>
+</svg>
