@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1087" height="310" viewBox="0 0 1087 310" role="img" aria-labelledby="title desc">
+<title id="title">货物接运子过程 Petri 网模型</title>
+<desc id="desc">图中库所画为圆，变迁画为窄矩形，九个空位仅显示编号。左起 P0 指向 T0，T0 分两支：P1→（1）→P2→（2）→（5）→T4，以及（3）→（4）→P5→T4。T4 指向 P6，随后分两支：T5→（6）→（7）→（8），以及 T6→（9）→T7→P6。T7 回到 P6 的连线从下方折回。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <circle cx="54" cy="137" r="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="54" y="100" font-size="19" text-anchor="middle">P0</text>
+  <circle cx="198" cy="86" r="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="198" y="49" font-size="19" text-anchor="middle">P1</text>
+  <circle cx="431" cy="86" r="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="431" y="49" font-size="19" text-anchor="middle">P2</text>
+  <circle cx="548" cy="163" r="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="548" y="202" font-size="19" text-anchor="middle">P5</text>
+  <circle cx="734" cy="108" r="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="734" y="71" font-size="19" text-anchor="middle">P6</text>
+  <rect x="123" y="113" width="10" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="128" y="99" font-size="19" text-anchor="middle">T0</text>
+  <rect x="640" y="84" width="10" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="645" y="70" font-size="19" text-anchor="middle">T4</text>
+  <rect x="809" y="41" width="10" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="814" y="27" font-size="19" text-anchor="middle">T5</text>
+  <rect x="809" y="127" width="10" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="814" y="191" font-size="19" text-anchor="middle">T6</text>
+  <rect x="809" y="216" width="10" height="48" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="814" y="280" font-size="19" text-anchor="middle">T7</text>
+  <text x="319" y="86" font-size="20" text-anchor="middle">（1）</text>
+  <text x="510" y="86" font-size="20" text-anchor="middle">（2）</text>
+  <text x="193" y="163" font-size="20" text-anchor="middle">（3）</text>
+  <text x="325" y="163" font-size="20" text-anchor="middle">（4）</text>
+  <text x="581" y="86" font-size="20" text-anchor="middle">（5）</text>
+  <text x="881" y="65" font-size="20" text-anchor="middle">（6）</text>
+  <text x="963" y="65" font-size="20" text-anchor="middle">（7）</text>
+  <text x="1037" y="65" font-size="20" text-anchor="middle">（8）</text>
+  <text x="881" y="151" font-size="20" text-anchor="middle">（9）</text>
+  <path d="M77 137 H123" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M133 137 L175 91" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M221 86 H300" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M338 86 H408" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M454 86 H490" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M528 86 H560" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M602 87 L640 106" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M133 137 L171 163" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M215 163 H304" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M347 163 H525" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M571 163 L640 112" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M650 108 H711" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M757 108 L809 87" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M757 108 L809 151" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M819 65 H858" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M904 65 H941" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M985 65 H1014" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M819 151 H858" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M881 174 V240 H819" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M809 240 H734 V131" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+</svg>

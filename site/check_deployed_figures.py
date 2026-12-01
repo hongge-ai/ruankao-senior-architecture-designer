@@ -1,4 +1,4 @@
-"""Check that published textbook figures expose their SVG descriptions to assistive technology."""
+"""Check that published figures expose their SVG descriptions to assistive technology."""
 
 from __future__ import annotations
 
@@ -55,8 +55,6 @@ def figure_pages(site_url: str) -> dict[str, list[Figure]]:
     entries = json.loads(FIGURES_PATH.read_text(encoding="utf-8"))["entries"]
     by_page: dict[str, list[Figure]] = defaultdict(list)
     for entry in entries:
-        if entry["corpus"] != "textbook":
-            continue
         target = targets[(ROOT / entry["file"]).resolve()]
         route = target.removesuffix("index.md") if target.endswith("/index.md") else target.removesuffix(".md") + "/"
         svg = (ROOT / entry["asset"]).read_bytes()
@@ -176,12 +174,12 @@ def report(pages: dict[str, list[Figure]], failures: dict[str, dict[str, list[st
     total = sum(map(len, pages.values()))
     failed = sum(map(len, failures.values()))
     lines = [
-        "## 教材图表读屏描述回归检查",
+        "## 图表读屏描述回归检查",
         "",
-        f"共检查 **{len(pages)}** 个线上页面、**{total}** 张图表。通过 **{total - failed}** 张，失败 **{failed}** 张。",
+        f"共检查 **{len(pages)}** 个页面、**{total}** 张图表。通过 **{total - failed}** 张，失败 **{failed}** 张。",
     ]
     if failed:
-        lines += ["", "| 图表编号与标题 | 线上页面 | 失败原因 |", "| --- | --- | --- |"]
+        lines += ["", "| 图表编号与标题 | 页面 | 失败原因 |", "| --- | --- | --- |"]
         for url, figures in pages.items():
             for figure in figures:
                 if reasons := failures.get(url, {}).get(figure.id):
@@ -200,8 +198,8 @@ def main() -> int:
         parser.error("site_url must be an HTTP(S) site URL without a query or fragment")
     pages = figure_pages(args.site_url.rstrip("/") + "/")
     if not pages:
-        raise SystemExit("图表登记簿未提供可检查的教材图表。")
-    print(f"开始检查 {len(pages)} 个线上教材页面。", flush=True)
+        raise SystemExit("图表登记簿未提供可检查的图表。")
+    print(f"开始检查 {len(pages)} 个线上图表页面。", flush=True)
     failures = asyncio.run(audit(pages))
     summary = report(pages, failures)
     print(summary, end="")

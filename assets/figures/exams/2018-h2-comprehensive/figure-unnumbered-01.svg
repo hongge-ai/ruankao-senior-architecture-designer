@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="427" viewBox="0 0 729 427" role="img" aria-labelledby="title desc">
+<title id="title">三态进程的 PCB 组织图</title>
+<desc id="desc">左侧为运行指针、就绪表指针和阻塞表指针，分别指向中间的运行、就绪、阻塞进程索引表。右侧从上至下是 PCB 1 至 PCB 9。运行进程索引表的行依次指向 PCB 1、PCB 3，末行留空；就绪进程索引表的行依次指向 PCB 4、PCB 5、PCB 2，末行留空；阻塞进程索引表的行依次指向 PCB 8、PCB 7、PCB 6、PCB 9。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="21" y="63" width="143" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="92.5" y="85.0" font-size="17" text-anchor="middle">运行指针</text>
+  <circle cx="154" cy="85" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M157 85 L266 85" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="341" y="38" font-size="17" text-anchor="middle">运行进程索引表</text>
+  <rect x="266" y="54" width="150" height="66" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="65" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 65 L602 57" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 76 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="87" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 87 L602 139" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 98 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="21" y="170" width="143" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="92.5" y="192.0" font-size="17" text-anchor="middle">就绪表指针</text>
+  <circle cx="154" cy="192" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M157 192 L266 164" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="341" y="145" font-size="17" text-anchor="middle">就绪进程索引表</text>
+  <rect x="266" y="161" width="150" height="88" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="172" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 172 L602 180" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 183 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="194" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 194 L602 221" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 205 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="216" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 216 L602 98" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 227 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="21" y="294" width="143" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="92.5" y="316.0" font-size="17" text-anchor="middle">阻塞表指针</text>
+  <circle cx="154" cy="316" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M157 316 L266 288" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="341" y="269" font-size="17" text-anchor="middle">阻塞进程索引表</text>
+  <rect x="266" y="285" width="150" height="88" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="296" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 296 L602 344" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 307 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="318" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 318 L602 303" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 329 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="340" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 340 L602 262" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M266 351 H416" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="403" cy="362" r="3" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <path d="M406 362 L602 385" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="602" y="36" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="56.5" font-size="17" text-anchor="middle">PCB 1</text>
+  <rect x="602" y="77" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="97.5" font-size="17" text-anchor="middle">PCB 2</text>
+  <rect x="602" y="118" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="138.5" font-size="17" text-anchor="middle">PCB 3</text>
+  <rect x="602" y="159" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="179.5" font-size="17" text-anchor="middle">PCB 4</text>
+  <rect x="602" y="200" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="220.5" font-size="17" text-anchor="middle">PCB 5</text>
+  <rect x="602" y="241" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="261.5" font-size="17" text-anchor="middle">PCB 6</text>
+  <rect x="602" y="282" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="302.5" font-size="17" text-anchor="middle">PCB 7</text>
+  <rect x="602" y="323" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="343.5" font-size="17" text-anchor="middle">PCB 8</text>
+  <rect x="602" y="364" width="103" height="41" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="653.5" y="384.5" font-size="17" text-anchor="middle">PCB 9</text>
+</g>
+</svg>

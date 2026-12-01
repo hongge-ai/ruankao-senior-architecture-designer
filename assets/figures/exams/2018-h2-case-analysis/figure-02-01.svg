@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="448" viewBox="0 0 729 448" role="img" aria-labelledby="title desc">
+<title id="title">房屋租赁服务系统顶层 DFD</title>
+<desc id="desc">E1 通过房主信息流指向 P1，P1 指向 D1。E1 通过房屋信息指向 P2，P2 通过费用单返回 E1，另指向 D3。E1 通过房屋状态指向 P6，P6 指向 D3。D3 指向 P4，P4 将待租赁房屋列表送给 E2，E2 将查询房屋请求送给 P4。E2 将租赁者信息送给 P3，P3 指向 D2。E1 和 P5 之间有看房安排确认（E1 到 P5）和看房安排（P5 到 E1）。E2 通过看房请求指向 P5，P5 通过看房通知返回 E2，另指向 D4。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="226" y="26" width="65" height="56" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="258.5" y="54.0" font-size="17" text-anchor="middle">E1</text>
+  <rect x="551" y="329" width="65" height="57" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="583.5" y="357.5" font-size="17" text-anchor="middle">E2</text>
+  <rect x="29" y="160" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="69.0" y="183.0" font-size="17" text-anchor="middle">P1</text>
+  <rect x="165" y="160" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="205.0" y="183.0" font-size="17" text-anchor="middle">P2</text>
+  <rect x="352" y="160" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="392.0" y="183.0" font-size="17" text-anchor="middle">P6</text>
+  <rect x="487" y="160" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="183.0" font-size="17" text-anchor="middle">P5</text>
+  <rect x="153" y="346" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="193.0" y="369.0" font-size="17" text-anchor="middle">P3</text>
+  <rect x="336" y="346" width="80" height="46" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="376.0" y="369.0" font-size="17" text-anchor="middle">P4</text>
+  <path d="M226 55 H69 V160" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="106" y="44" font-size="14" text-anchor="middle">房主信息</text>
+  <path d="M255 82 V124 H205 V160" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="234" y="116" font-size="14" text-anchor="middle">房屋信息</text>
+  <path d="M245 197 H285 V82" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="314" y="163" font-size="14" text-anchor="middle">费用单</text>
+  <path d="M291 66 H392 V160" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="365" y="56" font-size="14" text-anchor="middle">房屋状态</text>
+  <path d="M291 33 H544 V160" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="457" y="23" font-size="14" text-anchor="middle">看房安排确认</text>
+  <path d="M506 160 V49 H291" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="446" y="44" font-size="14" text-anchor="middle">看房安排</text>
+  <path d="M69 206 V259" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M205 206 V228 H351 V259" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M375 206 V259" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M507 206 V259" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M193 346 V295" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M356 295 V346" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M588 329 V237 H552 V206" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="619" y="266" font-size="14" text-anchor="middle">看房请求</text>
+  <path d="M567 183 H651 V347 H616" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="657" y="279" font-size="14" text-anchor="start">看房通知</text>
+  <path d="M416 358 H551" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="482" y="348" font-size="14" text-anchor="middle">待租赁房屋列表</text>
+  <path d="M551 376 H416" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="482" y="389" font-size="14" text-anchor="middle">查询房屋请求</text>
+  <path d="M583 386 V425 H193 V392" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="395" y="415" font-size="14" text-anchor="middle">租赁者信息</text>
+  <path d="M126 259 H17 V295 H126" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="71" y="277" font-size="17" text-anchor="middle">D1</text>
+  <path d="M262 259 H153 V295 H262" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="207" y="277" font-size="17" text-anchor="middle">D2</text>
+  <path d="M432 259 H323 V295 H432" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="377" y="277" font-size="17" text-anchor="middle">D3</text>
+  <path d="M578 259 H469 V295 H578" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="523" y="277" font-size="17" text-anchor="middle">D4</text>
+</g>
+</svg>

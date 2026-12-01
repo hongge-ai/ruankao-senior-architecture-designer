@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="809" height="256" viewBox="0 0 809 256" role="img" aria-labelledby="title desc">
+<title id="title">需求变更管理过程</title>
+<desc id="desc">识别出问题后进入第一个框（①），随后流向第二个框（②），再流向第三个框（③），右侧输出修改后的需求。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="93" y="60" width="150" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="168.0" y="83.0" font-size="25" text-anchor="middle">①</text>
+  <rect x="275" y="125" width="150" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="350.0" y="148.0" font-size="25" text-anchor="middle">②</text>
+  <rect x="457" y="190" width="150" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="532.0" y="213.0" font-size="25" text-anchor="middle">③</text>
+  <text x="68" y="29" font-size="17" text-anchor="start">识别出问题</text>
+  <path d="M69 43 H155 V60" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M243 83 H336 V125" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M425 148 H518 V190" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M607 213 H787" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="698" y="196" font-size="17" text-anchor="middle">修改后的需求</text>
+</g>
+</svg>

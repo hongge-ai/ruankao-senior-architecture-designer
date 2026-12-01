@@ -21,6 +21,10 @@
 4. 改动语料规模（新增一年真题、补一章正文）时，**先改这里，再改正文和索引**，最后跑
    `uv run python scripts/validate_knowledge_base.py`。
 
+## 图表来源定位
+
+PDF 底本用 `physical_page` 记录从 1 起算的物理页，可同时记录 `printed_page`。真题使用无页码的公开题页时，以 `source_url` 登记 HTTPS 题页地址，具体题号、图号及核对范围写入 `record`。
+
 ## 学习手册语料
 
 `study` 使用 `derivation: ai-assisted`，文档类型为 `index` 和 `guide`；文档数量仍只由 `corpora.json` 的 `expected_documents` 约束。`source_roots` 为空表示没有新增原始来源文件，手册通过具体正文链接复用已有语料，不复制 `sources/`。`source.kind: markdown` 描述其文字来源形态，`source.committed: true` 表示随仓库维护。
