@@ -197,6 +197,8 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 
 `build_site.py` 读取 frontmatter，把正文映射为按 `slug` 路由的 MkDocs 源树；站内链接改写为相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接改为 GitHub 地址；综合知识的答案与解析折叠为可展开块。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时执行同一组命令并部署。
 
+每次 Pages 部署成功后，`verify figure descriptions` 任务根据图表登记簿逐张核对线上教材。任务检查页面描述的关联、Chromium 无障碍树中的描述，以及线上 SVG 是否与部署提交一致。失败时，Actions 运行摘要列出图表编号、线上页面链接和失败原因。
+
 `validate_knowledge_base.py` 检查四层目录是否齐备、正文文件头标签是否完整且唯一、各语料文档数是否与 `catalog/corpora.json` 一致、索引与本地链接、章节文件名、题量元数据、标题层级、高风险 OCR 词、真题 manifest 与两份索引的一致性、UTF-8/CRLF 字节规范，以及 uv 工具链各处版本固定值是否互相一致。`.github/workflows/knowledge-base-quality.yml` 用同一套 uv 命令执行质量门禁；检查通过不等同于内容已获考试主管机构或出版社认证。
 
 ## 勘误与反馈

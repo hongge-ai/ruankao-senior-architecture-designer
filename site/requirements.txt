@@ -16,6 +16,8 @@ colorama==0.4.6
     #   mkdocs-material
 ghp-import==2.1.0
     # via mkdocs
+greenlet==3.5.6
+    # via playwright
 idna==3.20
     # via requests
 jieba==0.42.1
@@ -55,6 +57,8 @@ pathspec==1.1.1
     # via mkdocs
 platformdirs==4.14.9
     # via mkdocs-get-deps
+playwright==1.65.2
+    # via -r site/requirements.in
 pygments==2.21.0
     # via mkdocs-material
 pymdown-extensions==13.1.2

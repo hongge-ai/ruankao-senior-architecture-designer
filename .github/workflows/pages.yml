@@ -76,6 +76,8 @@ jobs:
     name: deploy
     needs: build
     runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -83,3 +85,36 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  verify-figure-descriptions:
+    name: verify figure descriptions
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - name: Check out deployed revision
+        uses: actions/checkout@3d3c42e5aac5ba805da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        with:
+          python-version: "3.13"
+          enable-cache: true
+          cache-python: true
+          ignore-nothing-to-cache: true
+
+      - name: Install headless Chromium
+        run: >-
+          uv run --locked --with-requirements site/requirements.txt
+          python -m playwright install --with-deps --only-shell chromium
+
+      - name: Check published textbook figures
+        env:
+          PAGES_URL: ${{ needs.deploy.outputs.page_url }}
+        run: >-
+          uv run --locked --with-requirements site/requirements.txt
+          python site/check_deployed_figures.py "$PAGES_URL"
