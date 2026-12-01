@@ -30,7 +30,7 @@ jobs:
       # 门禁只用标准库，uv 缓存常为空，因此允许 nothing-to-cache；
       # 缓存 3.13 解释器本身，避免每次运行重新下载。
       - name: Install uv
-        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           python-version: "3.13"
           enable-cache: true
