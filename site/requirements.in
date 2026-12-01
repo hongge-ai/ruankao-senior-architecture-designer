@@ -1,4 +1,4 @@
-# Site build dependencies. Kept out of pyproject.toml on purpose: the main
+# Site build and deployment check dependencies. Kept out of pyproject.toml: the main
 # knowledge-base gate must stay standard-library-only. `requirements.txt` is the
 # compiled lock file; edit this file and re-run:
 #   uv pip compile site/requirements.in --universal -o site/requirements.txt
@@ -7,3 +7,5 @@ mkdocs-material==9.8.2
 pymdown-extensions==13.1.2
 # Chinese word segmentation for the Material search plugin.
 jieba==0.42.1
+# Chromium accessibility-tree checks after a Pages deployment.
+playwright==1.65.2
