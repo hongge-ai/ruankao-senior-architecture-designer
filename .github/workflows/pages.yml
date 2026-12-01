@@ -51,16 +51,12 @@ jobs:
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
       - name: Generate site source
-        run: >-
-          uv run --locked --with-requirements site/requirements.txt
-          python site/build_site.py
+        run: uv run --locked python site/build_site.py
 
       - name: Build site
-        env:
-          NO_MKDOCS_2_WARNING: "1"
         run: >-
           uv run --locked --with-requirements site/requirements.txt
-          python -m mkdocs build --strict -f tmp/site/mkdocs.yml
+          zensical build --strict -f tmp/site/mkdocs.yml
 
       # GitHub Pages serves the artifact directly; skip Jekyll so files are
       # served byte-for-byte.

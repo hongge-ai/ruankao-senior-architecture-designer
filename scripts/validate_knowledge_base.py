@@ -106,13 +106,14 @@ EXAM_NAME_RE = re.compile(
     r"(?P<subject>综合知识|案例分析|论文)\.md$"
 )
 EXAM_COUNT_RE = re.compile(r"(?:题目数量|主试题数量|主试题数)(?:\*\*)?[：:](?:\*\*)?\s*(\d+)")
-ANSWER_RE = re.compile(r"\*\*正确答案[：:]")
-QUESTION_HEADING_RE = re.compile(r"^#{2,3}\s+第(\d+)题\s*$", re.MULTILINE)
+ANSWER_RE = re.compile(r"^\*\*正确答案[：:].*$", re.MULTILINE)
+ANSWER_VALUE_RE = re.compile(r"\*\*正确答案[：:][ \t]*([A-Z]|待核)\*\*[ \t]*")
+QUESTION_HEADING_RE = re.compile(r"^#{2,3}[ \t]+第(\d+)题[ \t]*$", re.MULTILINE)
 MAIN_QUESTION_HEADING_RE = re.compile(
     r"^##\s+试题\s*([一二三四五六七八九十]+|\d+)(?=[（(:：\s]|$)",
     re.MULTILINE,
 )
-OPTION_RE = re.compile(r"^-\s+\*\*[A-D]\.\*\*", re.MULTILINE)
+OPTION_RE = re.compile(r"^-[ \t]+\*\*([A-Z])\.\*\*", re.MULTILINE)
 CHINESE_NUMERALS = {
     "一": 1,
     "二": 2,
@@ -1529,9 +1530,6 @@ class Validator:
                 self.error(path, "missing 题目数量 metadata")
                 continue
             declared = int(total_match.group(1))
-            answers = len(ANSWER_RE.findall(text))
-            if declared != answers:
-                self.error(path, f"declares {declared} questions but has {answers} answers")
             question_matches = list(QUESTION_HEADING_RE.finditer(text))
             numbers = [int(match.group(1)) for match in question_matches]
             expected = list(range(1, declared + 1))
@@ -1540,12 +1538,36 @@ class Validator:
                     path,
                     f"question headings must be continuous {expected}, found {numbers}",
                 )
-            options = len(OPTION_RE.findall(text))
-            if options != declared * 4:
-                self.error(
-                    path,
-                    f"expected {declared * 4} A-D options, found {options}",
-                )
+            if not question_matches:
+                continue
+            fields = self.parse_front_matter(path) or {}
+            extra_options = set()
+            if "five_option_questions" in fields:
+                value = self.front_matter_value(fields["five_option_questions"])
+                if isinstance(value, str) and re.fullmatch(r"[1-9]\d*(?:, ?[1-9]\d*)*", value):
+                    listed = [int(number) for number in value.split(",")]
+                    extra_options = set(listed)
+                    if len(extra_options) != len(listed) or not extra_options.issubset(numbers):
+                        self.error(path, "five_option_questions must list unique existing question numbers")
+                else:
+                    self.error(path, "five_option_questions must be a quoted comma-separated list of question numbers")
+            leading = text[: question_matches[0].start()]
+            if ANSWER_RE.search(leading) or OPTION_RE.search(leading):
+                self.error(path, "contains options or an answer before the first question")
+            ends = [heading.start() for heading in question_matches[1:]] + [len(text)]
+            for heading, end in zip(question_matches, ends, strict=True):
+                number = int(heading.group(1))
+                block = text[heading.end() : end]
+                options = OPTION_RE.findall(block)
+                labels = "ABCDE" if number in extra_options else "ABCD"
+                if sorted(options) != list(labels):
+                    self.error(path, f"question {number}: expected {', '.join(labels)} once each, found {options}")
+                answers = ANSWER_RE.findall(block)
+                answer = ANSWER_VALUE_RE.fullmatch(answers[0]) if len(answers) == 1 else None
+                if answer is None or (answer[1] != "待核" and answer[1] not in labels):
+                    self.error(
+                        path, f"question {number}: expected one answer ({', '.join(labels)} or 待核), found {answers}"
+                    )
 
     def check_python_toolchain(self) -> None:
         """Assert the uv toolchain pins agree across all files that repeat them."""

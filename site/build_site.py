@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generate the MkDocs source tree for the GitHub Pages site.
+"""Generate the Markdown source tree for the Zensical GitHub Pages site.
 
 `content/` stays the single source of truth. This script only copies it into a
 throw-away tree under `tmp/site/`, rewrites repository-relative links for the
 web (site pages stay on the site, sources/verification/catalog open on GitHub),
 folds comprehensive-exam answers behind a details block, attaches SVG descriptions
-to their images, and emits the MkDocs configuration plus navigation.
+to their images, and emits the MkDocs-compatible configuration plus navigation.
 
 The output is never committed; CI builds it and hands the HTML to GitHub Pages.
 """
@@ -46,6 +46,10 @@ KIND_RANK = {"exam": 0, "exam-variant": 1}
 
 LINK_RE = re.compile(r'(!?)\[([^\]]*)\]\(\s*(?:<([^>]+)>|([^()]*(?:\([^()]*\)[^()]*)*))\s*(?:"([^"]*)")?\s*\)')
 ANSWER_RE = re.compile(r"^\*\*正确答案[：:]")
+ANSWER_BOUNDARY_RE = re.compile(r"^(?:##[ \t]|###[ \t]+第\d+题[ \t]*$)")
+
+EXAM_NOTICE_URL = "https://www.ruankao.org.cn/"
+EXAM_SIMULATION_URL = "https://www.miiteec.org.cn/news_details?code=17900922GJ1X1C00"
 
 WARNINGS: list[str] = []
 
@@ -298,7 +302,7 @@ def insert_after_h1(body: str, snippet: str) -> str:
 
 
 def fold_answers(body: str) -> str:
-    """Hide each answer/analysis block behind a Material details block."""
+    """Fold one answer and its analysis, leaving the next question visible."""
     lines = body.splitlines()
     output: list[str] = []
     index = 0
@@ -311,12 +315,14 @@ def fold_answers(body: str) -> str:
         cursor = index
         while cursor < len(lines):
             current = lines[cursor]
-            if current.strip() == "---" or current.startswith("## "):
+            if current.strip() == "---" or ANSWER_BOUNDARY_RE.match(current):
                 break
             block.append(current)
             cursor += 1
         while block and not block[-1].strip():
             block.pop()
+        if re.fullmatch(r"\*\*正确答案[：:][ \t]*待核\*\*[ \t]*", block[0]):
+            output.extend(['!!! warning "答案待核"', "", "    本题可练习辨析，自测计分时请跳过。", ""])
         output.append('??? success "查看答案与解析"')
         output.append("")
         for item in block:
@@ -327,6 +333,13 @@ def fold_answers(body: str) -> str:
 
 
 def page_notice(page: Page) -> str | None:
+    if page.corpus == "outline":
+        return (
+            '!!! info "2022 年版大纲清洗稿"\n\n'
+            "    本页保留原书内容。2026 年下半年采用机考，综合知识与案例分析连考，共 240 分钟。"
+            f"当期批次、时长及作答规则请查[中国计算机技术职业资格网]({EXAM_NOTICE_URL})，"
+            f"机考界面可参考[官方模拟练习公告]({EXAM_SIMULATION_URL})。"
+        )
     if page.corpus == "textbook" and page.meta.get("source_pages"):
         return (
             f'<p class="kb-meta">教材印刷页 {page.meta["source_pages"]} · 非官方清洗稿，OCR 与人工整理可能留有错漏</p>'
@@ -410,45 +423,45 @@ hide:
 
 # 系统架构设计师备考知识库
 
-非官方、可检索的学习资料站。教材、大纲与真题来自 OCR 清洗稿，精要为 AI 辅助整理；
-所有内容都可回查到仓库中的原始文件与核查记录。
+教材和大纲按入库底本整理，真题来自各版本回忆资料，核心考点精要由 AI 辅助编写。
+现有底本、缺失的原始出处与复核范围见[来源说明]({repo_url()}/blob/{BRANCH}/DATA_SOURCES.md)。
 
 <div class="grid cards" markdown>
 
--   :material-book-open-page-variant:{{ .lg .middle }} __教材__
+-   __教材__
 
     ---
 
     《系统架构设计师教程》2022 年第 2 版，{info.chapters} 章 {info.sections} 节，
     含 {info.figures} 幅复原 SVG 图表。每节标注教材印刷页，便于回查。
 
-    [:octicons-arrow-right-24: 从第 1 章开始](textbook/ch01-introduction/index.md)
+    [从第 1 章开始](textbook/ch01-introduction/index.md)
 
--   :material-clipboard-text-outline:{{ .lg .middle }} __历年真题__
+-   __历年真题__
 
     ---
 
     {info.exams} 份首选试卷，覆盖 {year_span}；另有 {info.exam_variants} 份独立备选。
     综合知识答案默认折叠，便于先自测再核对。
 
-    [:octicons-arrow-right-24: 打开真题总索引](exams/master-index.md)
+    [打开真题总索引](exams/master-index.md)
 
--   :material-lightbulb-on-outline:{{ .lg .middle }} __核心考点精要__
+-   __核心考点精要__
 
     ---
 
     {info.guides} 篇 AI 辅助学习手册，按知识依赖组织，附教材回查入口，
     示例与口诀均标为教学归纳。
 
-    [:octicons-arrow-right-24: 开始复习](study/index.md)
+    [开始复习](study/index.md)
 
--   :material-file-document-outline:{{ .lg .middle }} __考试大纲__
+-   __考试大纲__
 
     ---
 
     考试说明、三个科目的考试范围与题型举例，共 {info.outline_parts} 个部分。
 
-    [:octicons-arrow-right-24: 查看大纲](outline/index.md)
+    [查看大纲](outline/index.md) · [查看当期考务]({EXAM_NOTICE_URL})
 
 </div>
 
@@ -598,7 +611,7 @@ def build_config(pages: list[Page], repo: str) -> dict[str, object]:
         "site_dir": "site",
         "use_directory_urls": True,
         "theme": {
-            "name": "material",
+            "variant": "classic",
             "language": "zh",
             "font": False,
             "icon": {"repo": "fontawesome/brands/github"},
@@ -661,13 +674,6 @@ def build_config(pages: list[Page], repo: str) -> dict[str, object]:
             {"pymdownx.arithmatex": {"generic": True}},
             "pymdownx.details",
             {"pymdownx.tasklist": {"custom_checkbox": True}},
-        ],
-        "plugins": [
-            {
-                "search": {
-                    "lang": ["zh", "en"],
-                },
-            },
         ],
         "nav": build_nav(pages),
         "copyright": "非官方学习资料站 · 第三方内容权利归原权利人所有 · 站点代码采用 MIT 许可",

@@ -26,6 +26,8 @@ uv run python scripts/validate_knowledge_base.py   # 应输出 PASSED: 0 errors
 
 **用 AI 辅助检索**：先让工具读 [AGENTS.md](AGENTS.md)（Claude Code 等各家 AI 编码工具通用），里面写明了必须遵守的内容红线、索引优先的读取方式和不得自动合并的同名冲突。
 
+参加当期考试前，请看[机考考务与官方模拟入口](content/00-系统架构设计师考试大纲-清洗版/INDEX.md#当期考试与机考练习)。[真题练习状态](content/02-历年真题总索引.md#练习状态与-2026-年资料入口)列出待核题的使用方式和 2026 年的站外回忆版入口。
+
 ## 当前内容与完成度
 
 语料规模与真题数量以[语料总清单](catalog/corpora.json)为准。教材核查进度按章记录，图表与勘误按条登记。
@@ -81,7 +83,7 @@ catalog/                             # 清单层：结构与数量的唯一真�
 assets/                              # 资产层：存放根据现有底本整理的 SVG 图表
 verification/                        # 核查记录旁路目录（与正文隔离，不纳入内容门禁）
 site/                                # 站点层：Pages 构建脚本、依赖锁与主题资源（不纳入内容门禁）
-  build_site.py                      # 生成 tmp/site/ 下的 MkDocs 源树与配置
+  build_site.py                      # 生成 Zensical 使用的 Markdown 源树与配置
   requirements.in / requirements.txt # 独立锁定的站点构建依赖，不进 pyproject.toml
   assets/                            # 站点 CSS 与 KaTeX 渲染脚本
 scripts/validate_knowledge_base.py   # 知识库质量检查入口
@@ -179,8 +181,8 @@ pipx install uv    # 亦可 pip install uv
 ```bash
 uv run python scripts/validate_knowledge_base.py        # 主质量门禁
 uv lock --check                                         # 验证 uv.lock 与 pyproject.toml 一致
-uv run --group lint ruff check scripts/                 # 脚本 lint
-uv run --group lint ruff format scripts/                # 脚本格式化（CI 用 --check）
+uv run --group lint ruff check scripts/ site/           # 脚本 lint
+uv run --group lint ruff format --check scripts/ site/  # 核对脚本格式
 ```
 
 通过时主门禁输出 `PASSED: 0 errors`。脚本不联网、不修改正文，只读取仓库文件并打印结论；`validate_knowledge_base.py` 仅用标准库。
@@ -190,12 +192,14 @@ uv run --group lint ruff format scripts/                # 脚本格式化（CI �
 站点构建依赖单独锁在 `site/requirements.txt`，不进入 `pyproject.toml`，主门禁仍保持零第三方依赖。生成物在 `tmp/site/`，不提交：
 
 ```bash
-uv run --with-requirements site/requirements.txt python site/build_site.py
-uv run --with-requirements site/requirements.txt python -m mkdocs build --strict -f tmp/site/mkdocs.yml
-uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/site/mkdocs.yml  # 本地预览
+uv run --locked python site/build_site.py
+uv run --locked --with-requirements site/requirements.txt zensical build --strict -f tmp/site/mkdocs.yml
+uv run --locked --with-requirements site/requirements.txt zensical serve -f tmp/site/mkdocs.yml  # 本地预览
 ```
 
-`build_site.py` 读取 frontmatter，把正文映射为按 `slug` 路由的 MkDocs 源树；站内链接改写为相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接改为 GitHub 地址；综合知识的答案与解析折叠为可展开块。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时执行同一组命令并部署。
+`build_site.py` 读取 frontmatter，把正文映射为按 `slug` 路由的 Markdown 源树；站内链接改写为相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接改为 GitHub 地址；综合知识的答案与解析折叠为可展开块。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时执行同一组命令并部署。
+
+PR 质量门禁严格构建 Zensical 站点，在 Chromium 中检查首页、中文搜索、考试提示、每道综合知识题的独立折叠及教材图表的辅助描述。
 
 每次 Pages 部署成功后，`verify figure descriptions` 任务根据图表登记簿逐张核对线上教材。任务检查页面描述的关联、Chromium 无障碍树中的描述，以及线上 SVG 是否与部署提交一致。失败时，Actions 运行摘要列出图表编号、线上页面链接和失败原因。
 

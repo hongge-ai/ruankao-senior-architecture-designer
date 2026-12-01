@@ -44,6 +44,10 @@
 
 - “清洗版”是基于 OCR 文本的派生版本，不是出版社修订版或官方电子版。
 
+### 公布的源 PDF 与许可依据
+
+两份 PDF 的登记记录支持文件身份和完整性核对。当前公开仓库未记录可核验的权利人授权，亦未记录其他允许公开再分发整份 PDF 的具体依据。出版社的书目页面可用来核对书名、版次与 ISBN。查阅出版信息见[考试大纲](https://www.tup.tsinghua.edu.cn/booksCenter/book_09190401.html)和[教材第 2 版](https://www.tup.com.cn/booksCenter/book_09190101.html)。权利人联系与处理流程见 [AGENTS.md](AGENTS.md#内容与权利政策)。
+
 ### 源 PDF 私有归档清单
 
 当前入库的两份 PDF 可按以下文件名和校验值回查维护者的[私有归档](https://github.com/hongge-ai/ruankao-senior-architecture-designer-sources/tree/ec48c6382ae94d41969905ab4f5c9191e9bafd7c)。
@@ -70,6 +74,8 @@
 2016—2024 年首选整理卷按同一流程逐年编排，逐项对应登记来源。现有来源缺口、公开同场旁证和编排前后题号见[真题逐年清洗记录](verification/README.md#真题逐年清洗记录)。
 
 2025 年六份首选整理卷沿用 manifest 登记的本地原始版与补充版作为底本。公开考生回忆、题库及技术资料用于核对题目归属、版本差异或答案依据，网页出处、核查日期及具体用途见[2025 年真题编排与核查记录](verification/2025年真题编排与核查记录.md)。
+
+2026 年上下半年回忆版网页和当前入库状态见[2026 年真题来源核查](verification/2026年真题来源核查.md)。
 
 ## 4. AI 辅助学习手册
 
