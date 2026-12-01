@@ -818,20 +818,6 @@
       ]
     },
     {
-      "id": "ch6b-003",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 236 / 印刷 227",
-      "ocr": "### 1. 并(Union)",
-      "current": "### 1. 并(Union)",
-      "final": "### 1. 并（Union）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 236 / 印刷 227 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-004",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 236 / 印刷 227",
@@ -846,20 +832,6 @@
       ]
     },
     {
-      "id": "ch6b-005",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 237 / 印刷 228",
-      "ocr": "### 2. 差 (Difference)",
-      "current": "### 2. 差 (Difference)",
-      "final": "### 2. 差（Difference）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-006",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 237 / 印刷 228",
@@ -869,20 +841,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "对照同页上下文、属性清单和紧邻公式，统一术语、编号或补全给定条件。",
-      "sources": [
-        "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
-      "id": "ch6b-007",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 237 / 印刷 228",
-      "ocr": "### 3. 广义笛卡尔积 (Extended Cartesian Product)",
-      "current": "### 3. 广义笛卡尔积 (Extended Cartesian Product)",
-      "final": "### 3. 广义笛卡尔积（Extended Cartesian Product）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
       "sources": [
         "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
       ]
@@ -916,20 +874,6 @@
       ]
     },
     {
-      "id": "ch6b-010",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 237 / 印刷 228",
-      "ocr": "### 4. 投影 (Projection)",
-      "current": "### 4. 投影 (Projection)",
-      "final": "### 4. 投影（Projection）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-011",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 237 / 印刷 228",
@@ -939,20 +883,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "由显示公式的属性下标和集合语义恢复。",
-      "sources": [
-        "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
-      "id": "ch6b-012",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 237 / 印刷 228",
-      "ocr": "### 5. 选择(Selection)",
-      "current": "### 5. 选择(Selection)",
-      "final": "### 5. 选择（Selection）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
       "sources": [
         "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
       ]
@@ -1014,20 +944,6 @@
       ]
     },
     {
-      "id": "ch6b-017",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 237 / 印刷 228",
-      "ocr": "### 6. 交 (Intersection)",
-      "current": "### 6. 交 (Intersection)",
-      "final": "### 6. 交（Intersection）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-018",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 237 / 印刷 228",
@@ -1039,20 +955,6 @@
       "evidence": "对照同页上下文、属性清单和紧邻公式，统一术语、编号或补全给定条件。",
       "sources": [
         "教材物理 237 / 印刷 228 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
-      "id": "ch6b-019",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 238 / 印刷 229",
-      "ocr": "### 7. 连接 (Join)",
-      "current": "### 7. 连接 (Join)",
-      "final": "### 7. 连接（Join）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 238 / 印刷 229 整页扫描对象2745。"
       ]
     },
     {
@@ -1196,20 +1098,6 @@
       ]
     },
     {
-      "id": "ch6b-030",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 239 / 印刷 230",
-      "ocr": "### 8. 除 (Division)",
-      "current": "### 8. 除 (Division)",
-      "final": "### 8. 除（Division）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 239 / 印刷 230 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-031",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 239 / 印刷 230",
@@ -1238,20 +1126,6 @@
       ]
     },
     {
-      "id": "ch6b-033",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 239 / 印刷 230",
-      "ocr": "### 9. 广义投影 (Generalized Projection)",
-      "current": "### 9. 广义投影 (Generalized Projection)",
-      "final": "### 9. 广义投影（Generalized Projection）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
-      "sources": [
-        "教材物理 239 / 印刷 230 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
       "id": "ch6b-034",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
       "loc": "物理 239 / 印刷 230",
@@ -1261,20 +1135,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "算术表达式序列是投影下标。",
-      "sources": [
-        "教材物理 239 / 印刷 230 逐页目读，按可见内容与本节相邻定义核对。"
-      ]
-    },
-    {
-      "id": "ch6b-035",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 239 / 印刷 230",
-      "ocr": "### 10. 外连接 (Outer Join)",
-      "current": "### 10. 外连接 (Outer Join)",
-      "final": "### 10. 外连接（Outer Join）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "同套小节的中英文双语标题统一使用全角括号。",
       "sources": [
         "教材物理 239 / 印刷 230 逐页目读，按可见内容与本节相邻定义核对。"
       ]
@@ -2022,20 +1882,6 @@
       ]
     },
     {
-      "id": "ch6c-002",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 244 / 印刷 235",
-      "ocr": "内容(数据)和功能(行为)",
-      "current": "内容(数据)和功能(行为)",
-      "final": "内容（数据）和功能（行为）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文句内括号。",
-      "sources": [
-        "教材物理 244 / 印刷 235 重建页直接目读。"
-      ]
-    },
-    {
       "id": "ch6c-003",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
       "loc": "物理 244 / 印刷 235",
@@ -2045,20 +1891,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "说明双方的互补职责，避免预设参与者均不具相应能力。",
-      "sources": [
-        "教材物理 244 / 印刷 235 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-004",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 244 / 印刷 235",
-      "ocr": " (Structured Analysis,SA) ",
-      "current": " (Structured Analysis,SA) ",
-      "final": "（Structured Analysis，SA）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "规整中文段落中的括注。",
       "sources": [
         "教材物理 244 / 印刷 235 重建页直接目读。"
       ]
@@ -2401,34 +2233,6 @@
       ]
     },
     {
-      "id": "ch6c-029",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "1)存储记录结构设计",
-      "current": "1)存储记录结构设计",
-      "final": "1）存储记录结构设计",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一同组中文编号。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-030",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "2)存储记录布局",
-      "current": "2)存储记录布局",
-      "final": "2）存储记录布局",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一同组中文编号。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
       "id": "ch6c-031",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
       "loc": "物理 249 / 印刷 240",
@@ -2438,20 +2242,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "区别访问次数和存储数据量，比例不作保证。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-032",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "I/O, 从而",
-      "current": "I/O, 从而",
-      "final": "I/O，从而",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文标点。",
       "sources": [
         "教材物理 249 / 印刷 240 重建页直接目读。"
       ]
@@ -2848,20 +2638,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "应用程序是访问方，不与关系数据和XML并列为数据类型。",
-      "sources": [
-        "教材物理 254 / 印刷 245 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-061",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 254 / 印刷 245",
-      "ocr": "Java API, 可以",
-      "current": "Java API, 可以",
-      "final": "Java API，可以",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "规范句内逗号。",
       "sources": [
         "教材物理 254 / 印刷 245 重建页直接目读。"
       ]
@@ -3292,76 +3068,6 @@
       ]
     },
     {
-      "id": "ch6c-091",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 244 / 印刷 235",
-      "ocr": "对象(组织、部门和企业等)",
-      "current": "对象(组织、部门和企业等)",
-      "final": "对象（组织、部门和企业等）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 244 / 印刷 235 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-092",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 248 / 印刷 239",
-      "ocr": "访问路径(存取方法)",
-      "current": "访问路径(存取方法)",
-      "final": "访问路径（存取方法）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 248 / 印刷 239 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-093",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "物理设备(通常是外存储器)",
-      "current": "物理设备(通常是外存储器)",
-      "final": "物理设备（通常是外存储器）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-094",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "按某属性(或属性组)",
-      "current": "按某属性(或属性组)",
-      "final": "按某属性（或属性组）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-095",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 249 / 印刷 240",
-      "ocr": "属性(大文本、多媒体数据)",
-      "current": "属性(大文本、多媒体数据)",
-      "final": "属性（大文本、多媒体数据）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 249 / 印刷 240 重建页直接目读。"
-      ]
-    },
-    {
       "id": "ch6c-096",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
       "loc": "物理 249 / 印刷 240",
@@ -3390,48 +3096,6 @@
       ]
     },
     {
-      "id": "ch6c-098",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 250 / 印刷 241",
-      "ocr": "数据定义语言 (DDL) 编写描述逻辑设计和物理设计结果的程序(一般称为数据库脚本程序),经",
-      "current": "数据定义语言 (DDL) 编写描述逻辑设计和物理设计结果的程序(一般称为数据库脚本程序),经",
-      "final": "数据定义语言（DDL）编写描述逻辑设计和物理设计结果的程序（一般称为数据库脚本程序），经",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 250 / 印刷 241 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-099",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第03节-数据库设计.md",
-      "loc": "物理 250 / 印刷 241",
-      "ocr": "页面大小(字节数或块数)",
-      "current": "页面大小(字节数或块数)",
-      "final": "页面大小（字节数或块数）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 250 / 印刷 241 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-100",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 252 / 印刷 243",
-      "ocr": "过程性SQL (如PL/SQL、T-SQL等)来",
-      "current": "过程性SQL (如PL/SQL、T-SQL等)来",
-      "final": "过程性 SQL（如 PL/SQL、T-SQL 等）来",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
       "id": "ch6c-101",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
       "loc": "物理 252 / 印刷 243",
@@ -3443,90 +3107,6 @@
       "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
       "sources": [
         "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-102",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 252 / 印刷 243",
-      "ocr": "Oracle Call Interface(OCI)",
-      "current": "Oracle Call Interface(OCI)",
-      "final": "Oracle Call Interface（OCI）",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-103",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 252 / 印刷 243",
-      "ocr": "开发接口 (API) 组成的",
-      "current": "开发接口 (API) 组成的",
-      "final": "开发接口（API）组成的",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-104",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 252 / 印刷 243",
-      "ocr": "结构化查询语言 (SQL) 和",
-      "current": "结构化查询语言 (SQL) 和",
-      "final": "结构化查询语言（SQL）和",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-105",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 252 / 印刷 243",
-      "ocr": "嵌入式SQL(Embedded SQL) 是",
-      "current": "嵌入式SQL(Embedded SQL) 是",
-      "final": "嵌入式 SQL（Embedded SQL）是",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 252 / 印刷 243 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-106",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第04节-应用程序与数据库的交互.md",
-      "loc": "物理 254 / 印刷 245",
-      "ocr": "Java数据库连接 (Java Database Connectivity,JDBC) 是Java语言",
-      "current": "Java数据库连接 (Java Database Connectivity,JDBC) 是Java语言",
-      "final": "Java 数据库连接（Java Database Connectivity，JDBC）是 Java 语言",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 254 / 印刷 245 重建页直接目读。"
-      ]
-    },
-    {
-      "id": "ch6c-107",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第05节-NoSQL数据库.md",
-      "loc": "物理 256 / 印刷 247",
-      "ocr": "数据持久层 (Data Persistence)、数据分布层(Data Distribution Model)、数据逻辑模型层 (Data Logical Model) 和接口层 (Interface), 层次",
-      "current": "数据持久层 (Data Persistence)、数据分布层(Data Distribution Model)、数据逻辑模型层 (Data Logical Model) 和接口层 (Interface), 层次",
-      "final": "数据持久层（Data Persistence）、数据分布层（Data Distribution Model）、数据逻辑模型层（Data Logical Model）和接口层（Interface），层次",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "统一中文行文中括号、逗号、简称或枚举的排版。",
-      "sources": [
-        "教材物理 256 / 印刷 247 重建页直接目读。"
       ]
     },
     {
@@ -3567,34 +3147,6 @@
       "class": "N",
       "confidence": "高",
       "evidence": "英文通用名与 DBMS 全称统一。",
-      "sources": [
-        "入库教材物理 227 / 印刷 218，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-004",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 227 / 印刷 218",
-      "ocr": "数据 (Data)",
-      "current": "数据 (Data)",
-      "final": "数据（Data）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一中英括注。",
-      "sources": [
-        "入库教材物理 227 / 印刷 218，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-005",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 227 / 印刷 218",
-      "ocr": "信息 (Information)",
-      "current": "信息 (Information)",
-      "final": "信息（Information）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一中英括注。",
       "sources": [
         "入库教材物理 227 / 印刷 218，独立目读。"
       ]
@@ -3651,48 +3203,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "前后句的不同文件格式与隔离现象相符。",
-      "sources": [
-        "入库教材物理 228 / 印刷 219，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-010",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 228 / 印刷 219",
-      "ocr": "数据孤立 (Data Isolation), ",
-      "current": "数据孤立 (Data Isolation), ",
-      "final": "数据孤立（Data Isolation），",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一术语括注及中文逗号。",
-      "sources": [
-        "入库教材物理 228 / 印刷 219，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-011",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 228 / 印刷 219",
-      "ocr": "数据冗余 (Data Redundancy)",
-      "current": "数据冗余 (Data Redundancy)",
-      "final": "数据冗余（Data Redundancy）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一括注。",
-      "sources": [
-        "入库教材物理 228 / 印刷 219，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-012",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 228 / 印刷 219",
-      "ocr": "数据不一致性 (Data Inconsistency)",
-      "current": "数据不一致性 (Data Inconsistency)",
-      "final": "数据不一致性（Data Inconsistency）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一括注。",
       "sources": [
         "入库教材物理 228 / 印刷 219，独立目读。"
       ]
@@ -3768,20 +3278,6 @@
       ]
     },
     {
-      "id": "ch6r2a-018",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 229 / 印刷 220",
-      "ocr": "关系模型（Relational Model） 是",
-      "current": "关系模型（Relational Model） 是",
-      "final": "关系模型（Relational Model）是",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "去除不当空格。",
-      "sources": [
-        "入库教材物理 229 / 印刷 220，独立目读。"
-      ]
-    },
-    {
       "id": "ch6r2a-019",
       "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
       "loc": "物理 230 / 印刷 221",
@@ -3805,20 +3301,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "区分模式定义、权限管理和用户认证，口令不应列为模式定义。",
-      "sources": [
-        "入库教材物理 230 / 印刷 221，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-021",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第01节-数据库基本概念.md",
-      "loc": "物理 230 / 印刷 221",
-      "ocr": "DBMS向用户提供数据操纵语言 (Data Manipulation Language,DML), ",
-      "current": "DBMS向用户提供数据操纵语言 (Data Manipulation Language,DML), ",
-      "final": "DBMS 向用户提供数据操纵语言（Data Manipulation Language，DML），",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "规范英文全称后的逗号。",
       "sources": [
         "入库教材物理 230 / 印刷 221，独立目读。"
       ]
@@ -3987,20 +3469,6 @@
       "class": "N",
       "confidence": "高",
       "evidence": "恢复第8项示例从属关系。",
-      "sources": [
-        "入库教材物理 234 / 印刷 225，独立目读。"
-      ]
-    },
-    {
-      "id": "ch6r2a-034",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 234 / 印刷 225",
-      "ocr": "假设一个教师可讲授多门课程",
-      "current": "假设一个教师可讲授多门课程",
-      "final": "   假设一个教师可讲授多门课程",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "保持全码示例同属第8项。",
       "sources": [
         "入库教材物理 234 / 印刷 225，独立目读。"
       ]
@@ -4381,20 +3849,6 @@
       "evidence": "删重复冒号并规整缩写。",
       "sources": [
         "教材物理 242 / 印刷 233 电子底本可见版面。"
-      ]
-    },
-    {
-      "id": "ch6r2b-020",
-      "file": "content/01-系统架构设计师教材-清洗版/第06章-数据库设计基础知识/第02节-关系数据库.md",
-      "loc": "物理 243 / 印刷 234",
-      "ocr": "例如，设R（Pno，Pname，Mname）的属性分别表示",
-      "current": "例如，设R(Pno,Pname,Mname) 的属性分别表示",
-      "final": "例如，设 R(Pno, Pname, Mname) 的属性分别表示",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "与同段关系统一间距。",
-      "sources": [
-        "教材物理 243 / 印刷 234 电子底本可见版面。"
       ]
     },
     {
@@ -4839,8 +4293,8 @@
     "C1": 263,
     "C2": 9,
     "C3": 2,
-    "N": 62,
     "K": 2,
+    "N": 23,
     "R": 4
   },
   "round_2": {
@@ -4854,5 +4308,7 @@
     "resolved": [
       "ch6c-051"
     ]
-  }
+  },
+  "omitted_formatting_entries": 39,
+  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC6%E7%AB%A0.json"
 }

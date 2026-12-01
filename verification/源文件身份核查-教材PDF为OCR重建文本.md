@@ -66,7 +66,7 @@
 ## 影响范围
 
 1. **教材文字核查结论**：第 1–9 章的首轮/第二轮记录与第 10 章首轮记录，凡以「对照扫描件图像」「回图」「印面」为证据的文字结论，实际证据都是 OCR 文本，不属于扫描件事实核查。记录本身不必删除，但需标记「待真实扫描件重核」，不能再作为「原书如此」的证明。
-2. **`catalog/errata.json`**：2026-10-26 复核后为 140 条（137 条第 1–9 章 + 第 10 章保留 3 条 `noted`；第 10 章另有 11 条已迁移/撤销，见迁移记录），全部是 `corpus: textbook` 条目、且全部依据该 PDF 的渲染页登记；其中 `kind: typo` 的条目多为 OCR 误识形态（如 `Recommand`、`梅降`、`Garland`、`OLIP`、`Inf`、`Jion`），不能继续表述为「原书排印错误」；当时保留的 3 条第 10 章条目有整页扫描证据。清单见[教材errata待重核清单.md](./教材errata待重核清单.md)。
+2. **`catalog/errata.json`**：2026-10-26 复核后为 140 条（137 条第 1–9 章 + 第 10 章保留 3 条 `noted`；第 10 章另有 11 条已迁移/撤销，见[第 10 章勘误处置](./教材勘误历史处置.md#第-10-章)），全部是 `corpus: textbook` 条目、且全部依据该 PDF 的渲染页登记；其中 `kind: typo` 的条目多为 OCR 误识形态（如 `Recommand`、`梅降`、`Garland`、`OLIP`、`Inf`、`Jion`），不能继续表述为「原书排印错误」；当时保留的 3 条第 10 章条目有整页扫描证据。清单见[当时的待重核快照](https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90errata%E5%BE%85%E9%87%8D%E6%A0%B8%E6%B8%85%E5%8D%95.md)。
 3. **图表登记**：`catalog/figures.json` 的图表 SVG 拓扑以背景栅格图的线条为据，这部分仍可用；但图内/表内标签文字来自 OCR 文本，须在 note 或记录中标注不确定，待真实扫描件重核。
 4. **`catalog/corpora.json` 的 `blind_checked_chapters`**：该字段驱动的「同父标题无重号」门禁仍是机器可判定的结构检查，可以保留；但不能再用它表述「教材已完成第二轮独立盲核」的扫描件含义。
 5. **教材清洗稿**：清洗稿是既有 OCR 文本的手工整理结果，仍可作为知识库可读正文使用，但不得再声称已还原原书，也不得据该 PDF 新增「原书勘误」。
@@ -74,7 +74,7 @@
 ## 处置决定（2026-10-23）
 
 - **暂停教材「扫描件事实核查」**：在取得真实整页扫描件（或纸书高清拍摄）之前，不再以该 PDF 的渲染页作为教材原书证据，不新增教材 errata，不把任何 OCR 形态判为原书排印错误。
-- **既有教材 errata 全部转为待重核**：逐条列入[教材errata待重核清单.md](./教材errata待重核清单.md)，不删除、不扩写；取得真实扫描件后逐条裁决（维持、改判为 OCR 工件、或删除）。
+- **既有教材 errata 全部转为待重核**：逐条列入[当时的待重核快照](https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90errata%E5%BE%85%E9%87%8D%E6%A0%B8%E6%B8%85%E5%8D%95.md)，不删除、不扩写；取得真实扫描件后逐条裁决（维持、改判为 OCR 工件、或删除）。
 - **第 10 章第二轮盲核转为「内证一致性核查」**：已完成批次只记录「清洗稿与入库 OCR 文本的差异」，不再按扫描件核查口径收口，见[教材内证一致性核查-第10章.md](./教材内证一致性核查-第10章.md)。
 - **大纲不受影响**：大纲 PDF 是整页扫描件，既有核查口径与记录继续有效。
 - **元数据更正**：`catalog/corpora.json`、`DATA_SOURCES.md`、`sources/01-系统架构设计师教材/README.md`、`AGENTS.md` 中把教材 PDF 描述为「整页扫描图像」的表述，已按本记录更正。
@@ -96,7 +96,9 @@ PY
 
 # 页面渲染（pypdfium2）：渲染出的文字与 extract_text 一致
 uv run --no-project --with pypdfium2 --with pillow python -c "
+from pathlib import Path
 import pypdfium2 as pdfium
+Path('tmp').mkdir(exist_ok=True)
 pdf = pdfium.PdfDocument('sources/01-系统架构设计师教材/系统架构设计师教程(第2版).pdf')
 pdf[360].render(scale=4800/595).to_pil().save('tmp/p361.png')"
 ```
@@ -114,5 +116,5 @@ pdf[360].render(scale=4800/595).to_pil().save('tmp/p361.png')"
 - [catalog/corpora.json](../catalog/corpora.json)
 - [AGENTS.md](../AGENTS.md)
 - [verification/README.md](./README.md)
-- [教材errata待重核清单.md](./教材errata待重核清单.md)
+- [旧勘误后续处置](./教材勘误历史处置.md)
 - [教材内证一致性核查-第10章.md](./教材内证一致性核查-第10章.md)

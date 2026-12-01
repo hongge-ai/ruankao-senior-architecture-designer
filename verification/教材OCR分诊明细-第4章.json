@@ -916,48 +916,6 @@
       ]
     },
     {
-      "id": "ch4a-064",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第04节-信息加解密技术.md",
-      "loc": "物理 161 / 印刷 152",
-      "ocr": "### 3. 高级加密标准 (Advanced Encryption Standard,AES)",
-      "current": "### 3. 高级加密标准 (Advanced Encryption Standard,AES)",
-      "final": "### 3. 高级加密标准（Advanced Encryption Standard，AES）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一章节标题的中英文分隔。",
-      "sources": [
-        "入库教材 PDF 物理 161 / 印刷 152，电子重建页目读。"
-      ]
-    },
-    {
-      "id": "ch4a-065",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第04节-信息加解密技术.md",
-      "loc": "物理 161 / 印刷 152",
-      "ocr": "### 2. IDEA(International Data Encryption Algorithm)",
-      "current": "### 2. IDEA(International Data Encryption Algorithm)",
-      "final": "### 2. IDEA（International Data Encryption Algorithm）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一小标题中英文括号。",
-      "sources": [
-        "入库教材 PDF 物理 161 / 印刷 152，电子重建页目读。"
-      ]
-    },
-    {
-      "id": "ch4a-066",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第04节-信息加解密技术.md",
-      "loc": "物理 160 / 印刷 151",
-      "ocr": "### 1. DES(Data Encryption Standard)",
-      "current": "### 1. DES(Data Encryption Standard)",
-      "final": "### 1. DES（Data Encryption Standard）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "统一小标题中英文括号。",
-      "sources": [
-        "入库教材 PDF 物理 160 / 印刷 151，电子重建页目读。"
-      ]
-    },
-    {
       "id": "ch4a-067",
       "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第04节-信息加解密技术.md",
       "loc": "物理 161 / 印刷 152",
@@ -984,34 +942,6 @@
       "evidence": "页文没有给出会议名、取消原因及当事方一手文件。正文只保留有争议这一背景。",
       "sources": [
         "入库教材 PDF 物理 160 / 印刷 151，电子重建页目读。"
-      ]
-    },
-    {
-      "id": "ch4b-001",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第05节-密钥管理技术.md",
-      "loc": "物理 162 / 印刷 153",
-      "ocr": "1)密钥标签",
-      "current": "1)密钥标签",
-      "final": "1）密钥标签",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "普通字号段首编号，统一使用中文括号。",
-      "sources": [
-        "物理 162 / 印刷 153，重建页，直接目读。"
-      ]
-    },
-    {
-      "id": "ch4b-002",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第05节-密钥管理技术.md",
-      "loc": "物理 162 / 印刷 153",
-      "ocr": "2)控制矢量",
-      "current": "2)控制矢量",
-      "final": "2）控制矢量",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "普通字号段首编号，统一使用中文括号。",
-      "sources": [
-        "物理 162 / 印刷 153，重建页，直接目读。"
       ]
     },
     {
@@ -1530,62 +1460,6 @@
       "evidence": "O是Own的首字母，并非汉字〇。",
       "sources": [
         "物理 166 / 印刷 157，重建页，直接目读。"
-      ]
-    },
-    {
-      "id": "ch4b-040",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第06节-访问控制及数字签名技术.md",
-      "loc": "物理 166 / 印刷 157",
-      "ocr": "1)访问控制矩阵",
-      "current": "1)访问控制矩阵",
-      "final": "1）访问控制矩阵",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "正文级编号格式一致。",
-      "sources": [
-        "物理 166 / 印刷 157，重建页，直接目读。"
-      ]
-    },
-    {
-      "id": "ch4b-041",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第06节-访问控制及数字签名技术.md",
-      "loc": "物理 167 / 印刷 158",
-      "ocr": "2)访问控制表",
-      "current": "2)访问控制表",
-      "final": "2）访问控制表",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "正文级编号格式一致。",
-      "sources": [
-        "物理 167 / 印刷 158，重建页，直接目读。"
-      ]
-    },
-    {
-      "id": "ch4b-042",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第06节-访问控制及数字签名技术.md",
-      "loc": "物理 167 / 印刷 158",
-      "ocr": "3)能力表",
-      "current": "3)能力表",
-      "final": "3）能力表",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "正文级编号格式一致。",
-      "sources": [
-        "物理 167 / 印刷 158，重建页，直接目读。"
-      ]
-    },
-    {
-      "id": "ch4b-043",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第06节-访问控制及数字签名技术.md",
-      "loc": "物理 167 / 印刷 158",
-      "ocr": "4)授权关系表",
-      "current": "4)授权关系表",
-      "final": "4）授权关系表",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "正文级编号格式一致。",
-      "sources": [
-        "物理 167 / 印刷 158，重建页，直接目读。"
       ]
     },
     {
@@ -2837,20 +2711,6 @@
       ]
     },
     {
-      "id": "ch4c-056",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第08节-信息安全的保障体系与评估方法.md",
-      "loc": "物理 179 / 印刷 170",
-      "ocr": "》(GB 17859—1999) 规定",
-      "current": "》(GB 17859—1999) 规定",
-      "final": "》（GB 17859—1999）规定",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "规范中文括号及间距。",
-      "sources": [
-        "入库教材 PDF 物理 179 / 印刷 170，重建文字或图表直接目读。"
-      ]
-    },
-    {
       "id": "ch4c-057",
       "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第08节-信息安全的保障体系与评估方法.md",
       "loc": "物理 179 / 印刷 170",
@@ -3075,48 +2935,6 @@
       ]
     },
     {
-      "id": "ch4c-073",
-      "file": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-01.svg",
-      "loc": "物理 176 / 印刷 167",
-      "ocr": ">5 0 0<",
-      "current": ">5 0 0<",
-      "final": ">500<",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "恢复单一数值和键名的连续排写。",
-      "sources": [
-        "入库教材 PDF 物理 176 / 印刷 167，重建文字或图表直接目读。"
-      ]
-    },
-    {
-      "id": "ch4c-074",
-      "file": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-01.svg",
-      "loc": "物理 176 / 印刷 167",
-      "ocr": ">4 0 0<",
-      "current": ">4 0 0<",
-      "final": ">400<",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "恢复单一数值和键名的连续排写。",
-      "sources": [
-        "入库教材 PDF 物理 176 / 印刷 167，重建文字或图表直接目读。"
-      ]
-    },
-    {
-      "id": "ch4c-075",
-      "file": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-01.svg",
-      "loc": "物理 176 / 印刷 167",
-      "ocr": ">Tcp Max ConnectResponseRetransmissions<",
-      "current": ">Tcp Max ConnectResponseRetransmissions<",
-      "final": ">TcpMaxConnectResponseRetransmissions<",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "恢复单一数值和键名的连续排写。",
-      "sources": [
-        "入库教材 PDF 物理 176 / 印刷 167，重建文字或图表直接目读。"
-      ]
-    },
-    {
       "id": "ch4c-076",
       "file": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-01.svg",
       "loc": "物理 176 / 印刷 167",
@@ -3315,20 +3133,6 @@
       ]
     },
     {
-      "id": "ch4r2a-009",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第01节-信息安全基础知识.md",
-      "loc": "物理 155 / 印刷 146",
-      "ocr": "信息使用的安全(如用户的标识与验证、用户存取权限限制、安全问题跟踪等)",
-      "current": "信息使用的安全(如用户的标识与验证、用户存取权限限制、安全问题跟踪等)",
-      "final": "信息使用的安全（如用户的标识与验证、用户存取权限限制、安全问题跟踪等）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "中文括号。",
-      "sources": [
-        "物理 155 / 印刷 146 页图直接目读。"
-      ]
-    },
-    {
       "id": "ch4r2a-010",
       "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第01节-信息安全基础知识.md",
       "loc": "物理 155 / 印刷 146",
@@ -3450,20 +3254,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "供电、抗干扰与防泄漏是不同的防护需求；原句将电磁泄漏本身当作可选择的防护性能。",
-      "sources": [
-        "物理 158 / 印刷 149 页图直接目读。"
-      ]
-    },
-    {
-      "id": "ch4r2a-019",
-      "file": "content/01-系统架构设计师教材-清洗版/第04章-信息安全技术基础知识/第03节-信息安全系统的组成框架.md",
-      "loc": "物理 158 / 印刷 149",
-      "ocr": "隧道及VPN技术",
-      "current": "隧道及VPN技术",
-      "final": "隧道及 VPN 技术",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "中英文间距。",
       "sources": [
         "物理 158 / 印刷 149 页图直接目读。"
       ]
@@ -4433,7 +4223,7 @@
   ],
   "counts": {
     "C1": 229,
-    "N": 31,
+    "N": 16,
     "C2": 22,
     "C3": 6,
     "R": 24
@@ -4450,5 +4240,7 @@
     "resolved": [
       "ch4c-069"
     ]
-  }
+  },
+  "omitted_formatting_entries": 15,
+  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC4%E7%AB%A0.json"
 }

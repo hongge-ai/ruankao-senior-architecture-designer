@@ -2,14 +2,14 @@
   "schema_version": 1,
   "generated_at": "2026-10-26",
   "chapter": "第10章-软件架构的演化和维护",
-  "note": "第 10 章 OCR 纠错试点的分诊明细（一条一行），由试点期 tmp/tb-r2/ch10/triage-a..e/figures.json 合并归档；口径见 verification/教材OCR纠错作业规程.md。final 为 null 表示不改；class 取 N/K/R/C1/C2/C3，confidence 为 K 档 A/B 置信。 本文件累计收录试点与后续独立核查。source_reports、per_file 记录试点阶段；第二轮范围、计数与现存待核编号见 round_2。",
+  "note": "第 10 章 OCR 纠错试点的分诊明细（一条一行），由试点期五批文字分诊及图表分诊合并归档；口径见 verification/教材OCR纠错作业规程.md。final 为 null 表示不改；class 取 N/K/R/C1/C2/C3，confidence 为 K 档 A/B 置信。 本文件累计收录试点与后续独立核查。source_reports、per_file 记录试点阶段；第二轮范围、计数与现存待核编号见 round_2。",
   "source_reports": [
-    "tmp/tb-r2/ch10/triage-a.json",
-    "tmp/tb-r2/ch10/triage-b.json",
-    "tmp/tb-r2/ch10/triage-c.json",
-    "tmp/tb-r2/ch10/triage-d.json",
-    "tmp/tb-r2/ch10/triage-e.json",
-    "tmp/tb-r2/ch10/triage-figures.json"
+    "triage-a.json",
+    "triage-b.json",
+    "triage-c.json",
+    "triage-d.json",
+    "triage-e.json",
+    "triage-figures.json"
   ],
   "per_file": {
     "triage-a.json": 17,
@@ -22,7 +22,7 @@
   "counts": {
     "K": 40,
     "R": 55,
-    "N": 55,
+    "N": 50,
     "C1": 154,
     "C3": 21,
     "C2": 3
@@ -39,9 +39,9 @@
       "confidence": "A",
       "evidence": "OCR 340 行末有句号；两名盲态判读复核句号墨迹 x217–226、y742–748；errata tb-0143 的「x227 起零墨迹」只能证明句号右缘止于 x226，推不出无句号；清洗稿属漏标点，按政策示例补回；errata tb-0143 建议撤销或移入待重核清单标注「登记不实」；不得再以「正文照录不加句号」保留缺句号。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:17-18",
-        "tmp/tb-r2/ch10/scan/340.jpg y727-748",
-        "tmp/tb-r2/ch10/blind-s01.md §4"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 17-18 行）",
+        "入库教材 PDF 物理页 340 的历史页面渲染 y727-748",
+        "第 10 章内证一致性核查历史批次 s01 §4"
       ]
     },
     {
@@ -55,8 +55,8 @@
       "confidence": "A",
       "evidence": "OCR 339 与页面渲染图均为「自身」（「自」「身」跨行，339 y965–1035）；同节 L16 亦作「软件架构自身的有用性」；「本身」是清洗换词，OCR 文本无工件，按 R 回退。盲核报告未列。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/339.txt:18-19",
-        "tmp/tb-r2/ch10/scan/339.jpg y965-1035",
+        "入库教材 PDF 物理页 339 OCR 文本（当时提取第 18-19 行）",
+        "入库教材 PDF 物理页 339 的历史页面渲染 y965-1035",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第01节-软件架构演化和定义的关系.md L16"
       ]
     },
@@ -71,8 +71,8 @@
       "confidence": "A",
       "evidence": "OCR 340 与页面渲染图均有「等」；清洗稿漏字（删词），非 OCR 工件；按 R 回退补「等」。盲核报告未列。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:9",
-        "tmp/tb-r2/ch10/scan/340.jpg y395-425"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 9 行）",
+        "入库教材 PDF 物理页 340 的历史页面渲染 y395-425"
       ]
     },
     {
@@ -86,8 +86,8 @@
       "confidence": "A",
       "evidence": "编号/章号与题名间空格归一，不改变文字；标题层级不变。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/339.txt:1,8,9",
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:2"
+        "入库教材 PDF 物理页 339 OCR 文本（当时提取第 1,8,9 行）",
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 2 行）"
       ]
     },
     {
@@ -101,7 +101,7 @@
       "confidence": "A",
       "evidence": "列表编号样式归一；政策明列 N。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/339.txt:26-29"
+        "入库教材 PDF 物理页 339 OCR 文本（当时提取第 26-29 行）"
       ]
     },
     {
@@ -115,7 +115,7 @@
       "confidence": "A",
       "evidence": "行内公式改独立代码块，并在「是」后加引出冒号、去掉公式后的逗号；无词句增删。若要求严格逐字，可回退行内并保留原逗号，但本轮按版式/结构归一记 N。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:7-9"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 7-9 行）"
       ]
     },
     {
@@ -129,36 +129,7 @@
       "confidence": "A",
       "evidence": "全角括号改半角、加代码标记、去多余空格；不改变字符。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:8"
-      ]
-    },
-    {
-      "id": "s01-N5",
-      "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第01节-软件架构演化和定义的关系.md",
-      "loc": "L24",
-      "ocr": "这里主要有3个原因。",
-      "current": "这里主要有 3 个原因。",
-      "final": null,
-      "class": "N",
-      "confidence": "A",
-      "evidence": "阿拉伯数字两侧补空格。",
-      "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/339.txt:25"
-      ]
-    },
-    {
-      "id": "s01-N6",
-      "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第01节-软件架构演化和定义的关系.md",
-      "loc": "L20",
-      "ocr": "为什么软件架构演化如此重要?",
-      "current": "为什么软件架构演化如此重要？",
-      "final": null,
-      "class": "N",
-      "confidence": "A",
-      "evidence": "半角 ? → 全角 ？，宽度归一；不涉及标点种类判定。",
-      "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/339.txt:15",
-        "tmp/tb-r2/ch10/scan/339.jpg y866-895"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 8 行）"
       ]
     },
     {
@@ -172,9 +143,9 @@
       "confidence": "A",
       "evidence": "s02 §6.1 曾无法判定 O/0；2026-10-23 高分辨率 4194×5289 渲染复核：A/B 字形与同页已知 O 的 NCC ≥ 0.974、与数字 0 为 0.757–0.761，判为字母 O；OCR 文本层亦为 O；任务确认按 K 记，无需改。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/340.jpg y1272-1360",
+        "入库教材 PDF 物理页 340 的历史页面渲染 y1272-1360",
         "verification/教材内证一致性核查-第10章.md §3",
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:30,32"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 30,32 行）"
       ]
     },
     {
@@ -188,8 +159,8 @@
       "confidence": "A",
       "evidence": "OCR 的「?」是数字 1 的误识；页面渲染 341 y1240–1300 为 m1、m2；s02 报告 §1#11 亦读作 m1；属 OCR 工件，保留清洗稿。报告未列为差异。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/341.txt:24",
-        "tmp/tb-r2/ch10/scan/341.jpg y1240-1300"
+        "入库教材 PDF 物理页 341 OCR 文本（当时提取第 24 行）",
+        "入库教材 PDF 物理页 341 的历史页面渲染 y1240-1300"
       ]
     },
     {
@@ -203,8 +174,8 @@
       "confidence": "A",
       "evidence": "同段 L46 定义 `FragmentConditionChange(FCC)`，L48 段首亦作「FCC 改变…」；FFC 为一字母换位，内部证据唯一指向 FCC。风险：页面渲染 343 也印 FFC，不能排除底本自身笔误（与 10.7 的扇入扇出度 FFC 无关）。本表建议保留清洗稿的 FCC（final=null）；若治理上要求严格照录底本字形，则应改回 FFC 并登记待重核，但不得据 OCR 断言原书对错。报告未列。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/343.txt:16,18,20",
-        "tmp/tb-r2/ch10/scan/343.jpg y744-838",
+        "入库教材 PDF 物理页 343 OCR 文本（当时提取第 16,18,20 行）",
+        "入库教材 PDF 物理页 343 的历史页面渲染 y744-838",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第02节-面向对象软件架构演化过程.md L46"
       ]
     },
@@ -219,10 +190,10 @@
       "confidence": "A",
       "evidence": "拉丁缩写内部字距归一为连写，并加代码标记；不改变字符。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/340.txt:26,30",
-        "tmp/tb-r2/ch10/ocr-pages/341.txt:20,24",
-        "tmp/tb-r2/ch10/ocr-pages/343.txt:15",
-        "tmp/tb-r2/ch10/ocr-pages/345.txt:3"
+        "入库教材 PDF 物理页 340 OCR 文本（当时提取第 26,30 行）",
+        "入库教材 PDF 物理页 341 OCR 文本（当时提取第 20,24 行）",
+        "入库教材 PDF 物理页 343 OCR 文本（当时提取第 15 行）",
+        "入库教材 PDF 物理页 345 OCR 文本（当时提取第 3 行）"
       ]
     },
     {
@@ -236,8 +207,8 @@
       "confidence": "A",
       "evidence": "编号与题名间距归一为单空格；标题层级与字号层级不变。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/341.jpg y918-942",
-        "tmp/tb-r2/ch10/ocr-pages/341.txt:15"
+        "入库教材 PDF 物理页 341 的历史页面渲染 y918-942",
+        "入库教材 PDF 物理页 341 OCR 文本（当时提取第 15 行）"
       ]
     },
     {
@@ -251,9 +222,9 @@
       "confidence": "A",
       "evidence": "图号与汉字/题名间宽间隔归一为单空格；图题、图号、版位、引用句均不变。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/341.txt:8",
-        "tmp/tb-r2/ch10/ocr-pages/342.txt:115",
-        "tmp/tb-r2/ch10/ocr-pages/344.txt:101"
+        "入库教材 PDF 物理页 341 OCR 文本（当时提取第 8 行）",
+        "入库教材 PDF 物理页 342 OCR 文本（当时提取第 115 行）",
+        "入库教材 PDF 物理页 344 OCR 文本（当时提取第 101 行）"
       ]
     },
     {
@@ -267,7 +238,7 @@
       "confidence": "A",
       "evidence": "OCR 文本中的半角逗号改全角；宽度归一，句读不变。报告未列，本轮补记。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/343.txt:13,16"
+        "入库教材 PDF 物理页 343 OCR 文本（当时提取第 13,16 行）"
       ]
     },
     {
@@ -281,9 +252,9 @@
       "confidence": "A",
       "evidence": "阿拉伯数字与量词/序数之间补空格；宽度归一，不改变词句。报告未列，本轮补记。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/341.txt:21",
-        "tmp/tb-r2/ch10/ocr-pages/342.txt:122",
-        "tmp/tb-r2/ch10/ocr-pages/343.txt:1,3"
+        "入库教材 PDF 物理页 341 OCR 文本（当时提取第 21 行）",
+        "入库教材 PDF 物理页 342 OCR 文本（当时提取第 122 行）",
+        "入库教材 PDF 物理页 343 OCR 文本（当时提取第 1,3 行）"
       ]
     },
     {
@@ -1172,7 +1143,7 @@
       "confidence": "A",
       "evidence": "底本 352 此位为 π（pypdf 直接抽取复核为 U+03C0）；渲染零墨来自 pdf-lib 重建文本的字体缺字形，不能反推原书空字格（原书若为空字格，OCR 不会产出 π）。回填属字符级回补",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/352.txt"
+        "入库教材 PDF 物理页 352 OCR 文本"
       ]
     },
     {
@@ -1203,7 +1174,7 @@
       "confidence": "A",
       "evidence": "底本 352 为 π（U+03C0）",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/352.txt"
+        "入库教材 PDF 物理页 352 OCR 文本"
       ]
     },
     {
@@ -1218,7 +1189,7 @@
       "confidence": "A",
       "evidence": "底本 352 为 π",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/352.txt"
+        "入库教材 PDF 物理页 352 OCR 文本"
       ]
     },
     {
@@ -1233,7 +1204,7 @@
       "confidence": "A",
       "evidence": "底本 352 为 π",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/352.txt"
+        "入库教材 PDF 物理页 352 OCR 文本"
       ]
     },
     {
@@ -1248,7 +1219,7 @@
       "confidence": "A",
       "evidence": "底本 353 为 π（U+03C0）",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/353.txt"
+        "入库教材 PDF 物理页 353 OCR 文本"
       ]
     },
     {
@@ -1263,7 +1234,7 @@
       "confidence": "A",
       "evidence": "底本 353 为 π",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/353.txt"
+        "入库教材 PDF 物理页 353 OCR 文本"
       ]
     },
     {
@@ -1278,7 +1249,7 @@
       "confidence": "A",
       "evidence": "底本 353 为 π",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/353.txt"
+        "入库教材 PDF 物理页 353 OCR 文本"
       ]
     },
     {
@@ -1293,22 +1264,7 @@
       "confidence": "A",
       "evidence": "底本 353 为 π",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/353.txt"
-      ]
-    },
-    {
-      "id": "s03b-G01",
-      "group": "G",
-      "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第03节-软件架构演化方式的分类.md",
-      "loc": "全节",
-      "ocr": "3种 / 4个 / 1对1 / 4.动态",
-      "current": "3 种 / 4 个 / 1 对 1 / 4. 动态",
-      "final": null,
-      "class": "N",
-      "confidence": "A",
-      "evidence": "中文与数字/拉丁之间加空格属清洗标准 4.8 版式归一，不改变词句",
-      "sources": [
-        "清洗标准 4.8"
+        "入库教材 PDF 物理页 353 OCR 文本"
       ]
     },
     {
@@ -1338,19 +1294,6 @@
       "sources": []
     },
     {
-      "id": "s03b-G04",
-      "group": "G",
-      "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第03节-软件架构演化方式的分类.md",
-      "loc": "L149 / L274",
-      "ocr": "图10-6 软件的三级动态性 / 图10-7 PuLSE 概览",
-      "current": "图 10-6 软件的三级动态性 / 图 10-7 PuLSE 概览",
-      "final": null,
-      "class": "N",
-      "confidence": "A",
-      "evidence": "图号空格归一；图号、图题文字与正文引用句本身相符",
-      "sources": []
-    },
-    {
       "id": "s03b-G05",
       "group": "G",
       "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第03节-软件架构演化方式的分类.md",
@@ -1375,8 +1318,8 @@
       "confidence": "A",
       "evidence": "字值成立（π，底本直证）；前提不实——零墨系 pdf-lib 重建文本的字体缺字形，不是「原书排版希腊字母未印出」。建议重核时改判并回填，条目不删（按待重核清单治理）",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/352.txt",
-        "tmp/tb-r2/ch10/ocr-pages/353.txt"
+        "入库教材 PDF 物理页 352 OCR 文本",
+        "入库教材 PDF 物理页 353 OCR 文本"
       ]
     },
     {
@@ -1439,7 +1382,7 @@
       "confidence": "A",
       "evidence": "登记不实：底本该句末有句号，errata 称「其后无句号」与底本不符，并直接导致正文漏标点（同 A04）。建议重核时删除/改判该条目；正文补句号",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/351.txt"
+        "入库教材 PDF 物理页 351 OCR 文本"
       ]
     },
     {
@@ -1801,9 +1744,9 @@
       "confidence": "A",
       "evidence": "OCR 365（印 356）引用句后紧接图与图题，段落位于 366（印 357）页首；清洗稿把段落提前。文字、图号、图题逐字一致，其余 9 幅图的引用句—图—图题顺序均与 OCR 相同。按政策“图表位置/调序”记 R，只调序不改字。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/365.txt:25-26",
-        "tmp/tb-r2/ch10/ocr-pages/366.txt:2-4",
-        "tmp/tb-r2/ch10/blind-s06a.md §6-D1"
+        "入库教材 PDF 物理页 365 OCR 文本（当时提取第 25-26 行）",
+        "入库教材 PDF 物理页 366 OCR 文本（当时提取第 2-4 行）",
+        "第 10 章内证一致性核查历史批次 s06a §6-D1"
       ]
     },
     {
@@ -1817,9 +1760,9 @@
       "confidence": "A",
       "evidence": "OCR 364 L6 作“米”；渲染页 364（该页文字由文本层绘出，见 triage-e.md §6）同作“米”，是已烘进底本的误识；“来”为正确修复，保留。blind-s06a R5 记“逐字相符”，未识别此字。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/364.txt:6",
-        "tmp/tb-r2/ch10/scan/364.jpg",
-        "tmp/tb-r2/ch10/ev/triage-e-364-render-lai.png"
+        "入库教材 PDF 物理页 364 OCR 文本（当时提取第 6 行）",
+        "入库教材 PDF 物理页 364 的历史页面渲染",
+        "入库教材 PDF 物理页 364 的页面渲染，定位相关「来」字"
       ]
     },
     {
@@ -1833,9 +1776,9 @@
       "confidence": "A",
       "evidence": "“Rcgion”非英文词，c/e 误识；Region 为正确修复，保留。物理 372 无整页图像，渲染页即文本层所绘，“Rcgion”不能证明原书如此；tb-0149 的“原书排印错误”表述失据。括号前空格与半角逗号属 N（见 s07-N1）。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/372.txt:21",
-        "tmp/tb-r2/ch10/scan/372.jpg",
-        "tmp/tb-r2/ch10/blind-s07.md §4.1"
+        "入库教材 PDF 物理页 372 OCR 文本（当时提取第 21 行）",
+        "入库教材 PDF 物理页 372 的历史页面渲染",
+        "第 10 章内证一致性核查历史批次 s07 §4.1"
       ]
     },
     {
@@ -1849,9 +1792,9 @@
       "confidence": "A",
       "evidence": "txt 的“totaIN”（大写 I）为 l/I 误识；渲染页 373/374 表头作 totalN，正文 L56 与 CCN 公式亦作 totalN。清洗稿已正确，不改。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/373.txt:41",
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:2",
-        "tmp/tb-r2/ch10/ev/triage-e-374-imx2-header-crop.png"
+        "入库教材 PDF 物理页 373 OCR 文本（当时提取第 41 行）",
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 2 行）",
+        "物理页 374 的 ImX2 扫描覆盖对象，表头区域"
       ]
     },
     {
@@ -1865,9 +1808,9 @@
       "confidence": "A",
       "evidence": "txt 作 subl（小写 l）；渲染页 373（内嵌整页图像）该处作 sub1，同页表 10-3 行名亦 sub1；清洗稿正确，不改。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/373.txt:38",
-        "tmp/tb-r2/ch10/ocr-pages/373.txt:45",
-        "tmp/tb-r2/ch10/scan/373.jpg"
+        "入库教材 PDF 物理页 373 OCR 文本（当时提取第 38 行）",
+        "入库教材 PDF 物理页 373 OCR 文本（当时提取第 45 行）",
+        "入库教材 PDF 物理页 373 的历史页面渲染"
       ]
     },
     {
@@ -1881,8 +1824,8 @@
       "confidence": "A",
       "evidence": "txt 以小写 l 代大写 I；同段前文、图 10-20 标签与表 10-3 行名均 MainInterface；l/I 在渲染页同形，故 blind-s07 §1.7 记“相符”未识别。清洗稿正确，不改。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/377.txt:2",
-        "tmp/tb-r2/ch10/blind-s07.md §1.7"
+        "入库教材 PDF 物理页 377 OCR 文本（当时提取第 2 行）",
+        "第 10 章内证一致性核查历史批次 s07 §1.7"
       ]
     },
     {
@@ -1896,9 +1839,9 @@
       "confidence": "A",
       "evidence": "txt 漏“I”（NIC→NC）；渲染页 374 公式明确作 NIC(S)（本次 3× 复核），清洗稿已正确。NIC 为“间接连接数”标准项；web_search 不可用，未取两外部源，故不主张 C2。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:27",
-        "tmp/tb-r2/ch10/scan/374.jpg",
-        "tmp/tb-r2/ch10/ev/triage-e-374-imx2-page.png"
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 27 行）",
+        "入库教材 PDF 物理页 374 的历史页面渲染",
+        "物理页 374 的 ImX2 整页扫描覆盖对象"
       ]
     },
     {
@@ -1912,9 +1855,9 @@
       "confidence": "A",
       "evidence": "txt 的两栏公式被拼成一行并混入“三/二/·”碎片；渲染页 374 公式完整（含 NIC(S)），清洗稿 KaTeX 与页面逐一对应（19/13/1/2/8/32/0.231/4/3），保留。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:18-28",
-        "tmp/tb-r2/ch10/scan/374.jpg",
-        "tmp/tb-r2/ch10/blind-s07.md §1.4"
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 18-28 行）",
+        "入库教材 PDF 物理页 374 的历史页面渲染",
+        "第 10 章内证一致性核查历史批次 s07 §1.4"
       ]
     },
     {
@@ -1928,10 +1871,10 @@
       "confidence": "A",
       "evidence": "唯一解：正文 L56 定义 totalE；CCN=(totalE−totalN)+2L=(19−13)+2=8 给出 totalE=19；表中第 2 列值 19、第 3 列 13（totalN），故第 2 列必为 totalE。“talalE”在渲染页 373/374（内嵌整页图像）上亦可见，不能判为 txt 抽取误识；按政策 C1（表内/正文互证、公式结构唯一）可修。建议改表头并同步 <desc>；是否登记 typo 取决于 373/374 页图像能否认定为原书页面。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/373.txt:34",
-        "tmp/tb-r2/ch10/ocr-pages/373.txt:41",
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:18",
-        "tmp/tb-r2/ch10/blind-s07.md §4.2"
+        "入库教材 PDF 物理页 373 OCR 文本（当时提取第 34 行）",
+        "入库教材 PDF 物理页 373 OCR 文本（当时提取第 41 行）",
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 18 行）",
+        "第 10 章内证一致性核查历史批次 s07 §4.2"
       ]
     },
     {
@@ -1945,10 +1888,10 @@
       "confidence": "A",
       "evidence": "同表下一行 RemoteDB 拼写正常；表 10-3 同组件两行作 RemoteApplication/RemoteInterface；图 10-20 标签同。e/c 误识/误植可判、唯一解。渲染页 375（内嵌整页图像）亦作 Rcmote…，同理不属 txt 抽取误识；建议改行名并同步 <desc>。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/375.txt:5-6",
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:4-5",
-        "tmp/tb-r2/ch10/ev/triage-e-375-imx2-page.png",
-        "tmp/tb-r2/ch10/blind-s07.md §4.3"
+        "入库教材 PDF 物理页 375 OCR 文本（当时提取第 5-6 行）",
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 4-5 行）",
+        "物理页 375 的 ImX2 整页扫描覆盖对象",
+        "第 10 章内证一致性核查历史批次 s07 §4.3"
       ]
     },
     {
@@ -1962,9 +1905,9 @@
       "confidence": null,
       "evidence": "无法判定：表 10-4 13 行 = 13 个最高层模块（表 10-3 的 13 行含 sub1/sub2，度量时按内部子模块排除，加入 DB/Browser 后仍 13），数值与正文“User、DB 等”“DB、RemoteDB、LocalDB”一致；可能图 10-20/表 10-3 漏绘，也可能表 10-4 多列。候选①维持现状（推荐）；②删两行（与正文引用、13 行口径冲突）。风险：两向均不能由现有证据证成，勿改。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/375.txt:39-53",
-        "tmp/tb-r2/ch10/ocr-pages/374.txt:4-11",
-        "tmp/tb-r2/ch10/blind-s07.md §4.4"
+        "入库教材 PDF 物理页 375 OCR 文本（当时提取第 39-53 行）",
+        "入库教材 PDF 物理页 374 OCR 文本（当时提取第 4-11 行）",
+        "第 10 章内证一致性核查历史批次 s07 §4.4"
       ]
     },
     {
@@ -1978,8 +1921,8 @@
       "confidence": "A",
       "evidence": "OCR 364 L19–21 有 3 个 ●；渲染页 364 未绘出该字符（字形缺失），只剩 3 字缩进，故 blind-s06a R9 判“无项目符号”。属列表标记归一（不改文字）；建议恢复为列表项。OCR 还把图内标签“文件服务器”混入第 3 条句首，清洗稿已正确剔除。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/364.txt:19-22",
-        "tmp/tb-r2/ch10/blind-s06a.md §2-R9"
+        "入库教材 PDF 物理页 364 OCR 文本（当时提取第 19-22 行）",
+        "第 10 章内证一致性核查历史批次 s06a §2-R9"
       ]
     },
     {
@@ -1993,8 +1936,8 @@
       "confidence": "A",
       "evidence": "OCR 364 L42、365 L2 各有 ●；同 s06a-N1，属列表标记归一。blind-s06a R14/R15 仅记“整块缩进 3 字”。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/364.txt:42",
-        "tmp/tb-r2/ch10/ocr-pages/365.txt:2"
+        "入库教材 PDF 物理页 364 OCR 文本（当时提取第 42 行）",
+        "入库教材 PDF 物理页 365 OCR 文本（当时提取第 2 行）"
       ]
     },
     {
@@ -2008,8 +1951,8 @@
       "confidence": "A",
       "evidence": "OCR 367 L7/L9 各以 ● 开头，是两条列表项；这正是 blind-s06b §6-U1“整块缩进/段界无法判定”的成因（首行 x=180/187 = 未绘出 ● 的占位 + 空格）。清洗稿两段切分与列表项一致，只需恢复标记。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/367.txt:7-11",
-        "tmp/tb-r2/ch10/blind-s06b.md §6-U1"
+        "入库教材 PDF 物理页 367 OCR 文本（当时提取第 7-11 行）",
+        "第 10 章内证一致性核查历史批次 s06b §6-U1"
       ]
     },
     {
@@ -2023,9 +1966,9 @@
       "confidence": "A",
       "evidence": "空格、行内代码标记、标题编号（10.6.1 后空格）、跨页断行合并、图内标签清除均属版式归一，字符未变；不逐个列举。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/364.txt",
-        "tmp/tb-r2/ch10/blind-s06a.md §6",
-        "tmp/tb-r2/ch10/blind-s06b.md §5.2"
+        "入库教材 PDF 物理页 364 OCR 文本",
+        "第 10 章内证一致性核查历史批次 s06a §6",
+        "第 10 章内证一致性核查历史批次 s06b §5.2"
       ]
     },
     {
@@ -2039,8 +1982,8 @@
       "confidence": "A",
       "evidence": "空格、全/半角宽度、行内代码标记、标题编号（1./1)）后空格为版式归一；政策把“全半角宽度”列 N，故半角逗号不作 C3 标点种类处理。若坚持严格复刻 OCR 可回退半角，但会破坏中文标点一致性，不建议。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
-        "tmp/tb-r2/ch10/blind-s07.md §1"
+        "入库教材 PDF 物理页 371 OCR 文本",
+        "第 10 章内证一致性核查历史批次 s07 §1"
       ]
     },
     {
@@ -2054,8 +1997,8 @@
       "confidence": "A",
       "evidence": "blind-s07 O1 属实（本次复核页面图像亦见表头三格与数据五列错位）。表内文字、数值一致，版式不复刻；但 <desc> 的几何描述与印面不符，建议改为“印面表头为三等分格，本图按语义对齐绘制”（并与 s07-C1a 的 totalE 修正同步）。",
       "sources": [
-        "tmp/tb-r2/ch10/blind-s07.md §5-O1",
-        "tmp/tb-r2/ch10/scan/373.jpg"
+        "第 10 章内证一致性核查历史批次 s07 §5-O1",
+        "入库教材 PDF 物理页 373 的历史页面渲染"
       ]
     },
     {
@@ -2069,7 +2012,7 @@
       "confidence": "A",
       "evidence": "blind-s07 O2。属全库统一体例（图表题注均置于资源之后），非本节文字差异；如严格复刻印面需改体例，不建议。",
       "sources": [
-        "tmp/tb-r2/ch10/blind-s07.md §5-O2"
+        "第 10 章内证一致性核查历史批次 s07 §5-O2"
       ]
     },
     {
@@ -2083,7 +2026,7 @@
       "confidence": "A",
       "evidence": "blind-s07 O3。DB/Browser 是集合不一致（s07-C3），Rcmote* 是字符误识/误植（s07-C1b），性质不同；建议拆分描述并删除“原书如此”的断言（入库 PDF 非原书扫描；triage-e.md §6 的页面图像定性待裁决）。",
       "sources": [
-        "tmp/tb-r2/ch10/blind-s07.md §5-O3"
+        "第 10 章内证一致性核查历史批次 s07 §5-O3"
       ]
     },
     {
@@ -2097,8 +2040,8 @@
       "confidence": "A",
       "evidence": "blind-s07 O4。若规范要求“登记页 = anchor 所在页”，应改 377/368；若按“证据（表）所在页”则 375/366 可留。建议在 note 中同时写“表页 375/366、anchor 句页 377/368”以消歧。非正文差异。",
       "sources": [
-        "tmp/tb-r2/ch10/ocr-pages/377.txt:2-4",
-        "tmp/tb-r2/ch10/blind-s07.md §4.4"
+        "入库教材 PDF 物理页 377 OCR 文本（当时提取第 2-4 行）",
+        "第 10 章内证一致性核查历史批次 s07 §4.4"
       ]
     },
     {
@@ -2110,8 +2053,8 @@
       "confidence": "A",
       "evidence": "L54 <text x=\"580\" y=\"417\">（第四层最右组件框，C' 正下方、右侧虚线椭圆内）。物理页349渲染图中该框为「G'」，ocr-pages/349.txt 亦作「第四层 F G G'」；与第二层「C'」同一演化命名法；SVG 自身的虚线连接 C'(580,211)→(580,389)→H 表明该框属 C' 线索。同图 L53 的 G（x=420，C 下方）不改。catalog 旧 note 称「印面无撇号，与 C' 不一致」，与本次页面渲染不符，采纳后应同步修订 note/desc（desc L3 亦写「第四层F、G、G」）。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/349.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/349.txt",
+        "入库教材 PDF 物理页 349 的历史页面渲染",
+        "入库教材 PDF 物理页 349 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-05.svg#L54",
         "catalog/figures.json tb-fig-0146"
       ]
@@ -2125,9 +2068,9 @@
       "confidence": "A",
       "evidence": "L40（物理页373首段表头）与 L62（物理页374续表表头）共 2 处，两处同改。同一页正文定义「L、totalN 和 totalE 分别表示组件图数目、组件图中所有外部组件及其相连的边的数目」（content 第07节 L56）；清洗稿公式 `CCN=(totalE-totalN)+2L=(19-13)+2×1=8`（第07节 L64）直接使用 totalE=19、totalN=13；表头并行项为 totalN；数值自洽：totalN=13 与 13 个组件行相等，totalE=19 与「使用接口 R=12 / 提供接口 W=12 / 依赖出边 E=7」的合计（12+7）吻合。「talalE」非词，属 OCR 误识。desc L3 亦含 talalE，采纳后建议同步。 【与既有登记冲突，须 Lead 裁决】catalog/errata.json 的 tb-0150 现以「表 10-3 表头印作 L|talalE|totalN；表体按印面原样复原，正文沿用印面文字 totalE」为处置，把渲染文本当作印面；按 2026-10-23 治理口径（入库教材 PDF 正文页为 OCR 重建文本）与 errata 待重核清单（talalE 列为「OCR 工件嫌疑高」），该 note 属待重核。若采纳本建议，须同步改判 tb-0150，否则保持现状。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/373.jpg",
-        "tmp/tb-r2/ch10/scan/374.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/373.txt",
+        "入库教材 PDF 物理页 373 的历史页面渲染",
+        "入库教材 PDF 物理页 374 的历史页面渲染",
+        "入库教材 PDF 物理页 373 OCR 文本",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第07节-软件架构维护.md#L56",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第07节-软件架构维护.md#L64",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-03.svg#L40"
@@ -2142,8 +2085,8 @@
       "confidence": "A",
       "evidence": "L37。同一表格第 4 行 RemoteDB 拼写正确，同一行组其余名称（RSInterface、LocalDB 等）亦正确；表 10-3（figure-t10-03.svg）同名行、图 10-20（L121）与图 10-21~10-23 横轴均作 RemoteApplication；「Rcmote」非词，属 e→c 形近误识。desc L3 亦含该串，采纳后建议同步。 【与既有登记冲突】tb-0151 现以「表 10-4 两行组件名印作 Rcmote…；表体按印面原样复原，不静默改写表内组件名」为处置，同样以渲染文本为印面；采纳须同步改判 tb-0151。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/375.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/375.txt",
+        "入库教材 PDF 物理页 375 的历史页面渲染",
+        "入库教材 PDF 物理页 375 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-03.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-20.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-04.svg#L37"
@@ -2158,8 +2101,8 @@
       "confidence": "A",
       "evidence": "L38。与 F-03 同源：表 10-3 同名行、图 10-20 组件框（L120）、图 10-21~10-23 横轴均作 RemoteInterface；同一表格内 RemoteDB 拼写正确；「Rcmotc」非词（e→c 两处）。desc L3 亦含该串，采纳后建议同步。 【与既有登记冲突】同 F-03，tb-0151 一并覆盖本行；采纳须同步改判。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/375.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/375.txt",
+        "入库教材 PDF 物理页 375 的历史页面渲染",
+        "入库教材 PDF 物理页 375 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-03.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-20.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-04.svg#L38"
@@ -2174,10 +2117,10 @@
       "confidence": "A",
       "evidence": "L66（缓存簇最后一层、即标签行的首行）。图 10-12（365页）、10-13（365页）、10-15（367页）、10-17（369页）、10-18（370页）、10-19（371页）同一簇首行标签均为「分布式缓存服务器n」；同簇另两行为「…2」「…1」；「r」非编号符号，属 n→r 形近误识（r 缺左竖）。desc L3 称「原书此图首个缓存标签末字印作「r」，照录」，采纳后建议同步修订。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/368.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/368.txt",
-        "tmp/tb-r2/ch10/scan/365.jpg",
-        "tmp/tb-r2/ch10/scan/367.jpg",
+        "入库教材 PDF 物理页 368 的历史页面渲染",
+        "入库教材 PDF 物理页 368 OCR 文本",
+        "入库教材 PDF 物理页 365 的历史页面渲染",
+        "入库教材 PDF 物理页 367 的历史页面渲染",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-16.svg#L66"
       ]
     },
@@ -2190,8 +2133,8 @@
       "confidence": "B",
       "evidence": "L55。同一章清洗稿正文与节标题均作 CDN（第06节 L80/L82/L84/L88，已归一为 `CDN`）；图 10-16~10-19 同一标签均作「CDN」（分两行「CDN」/「服务器1」）；页面渲染中「C D N」三字母间仅存在字距、无独立词义，属 OCR 文本层的字距/逐字符切分工件。风险：若判定该字距是印面版式（同页节标题亦呈「C D N」），则应归 N 类版式而不改文字；故置信 B，建议 Lead 按「与清洗稿 CDN 一致」优先采纳，或明确记为版式不改。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/367.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/367.txt",
+        "入库教材 PDF 物理页 367 的历史页面渲染",
+        "入库教材 PDF 物理页 367 OCR 文本",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第06节-大型网站系统架构演化实例.md#L80",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-16.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-15.svg#L55"
@@ -2206,10 +2149,10 @@
       "confidence": "B",
       "evidence": "L52（缓存簇第三行、即最前框标签）。同簇前两行为「分布式缓存服务器n」（L50）「分布式缓存服务器2」（L51）；图 10-12/10-13/10-15/10-16/10-17/10-18/10-19 同簇一律为 n/2/1，末位数字属 OCR 漏识（同章图 10-19 反向代理标签亦漏「1」，见 F-08）。风险：不能排除印面本无数字；但三层编号序列唯一指向「1」，且加一字不越出前框（框 x=830–1230，标签起于 x=848，约 +10px）。desc L3 称「原图…无末尾数字，照录」，采纳后建议同步。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/366.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/366.txt",
-        "tmp/tb-r2/ch10/scan/365.jpg",
-        "tmp/tb-r2/ch10/scan/367.jpg",
+        "入库教材 PDF 物理页 366 的历史页面渲染",
+        "入库教材 PDF 物理页 366 OCR 文本",
+        "入库教材 PDF 物理页 365 的历史页面渲染",
+        "入库教材 PDF 物理页 367 的历史页面渲染",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-14.svg#L52"
       ]
     },
@@ -2222,10 +2165,10 @@
       "confidence": "B",
       "evidence": "L80（左列第二组堆叠的标签第二行，「反向代理」在 L79）。同列另两组为「CDN/服务器1」（L77-78）与「负载均衡调度/服务器1」（L81-82）；图 10-15/10-16/10-17/10-18 该标签均为「反向代理/服务器1」；三组堆叠均为 3 层且前框标 1。属 OCR 漏识末位数字。风险：catalog 旧 note 称「原图此标签无「1」」，若印面确无 1 则应保留；故置信 B。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/371.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
-        "tmp/tb-r2/ch10/scan/368.jpg",
-        "tmp/tb-r2/ch10/scan/370.jpg",
+        "入库教材 PDF 物理页 371 的历史页面渲染",
+        "入库教材 PDF 物理页 371 OCR 文本",
+        "入库教材 PDF 物理页 368 的历史页面渲染",
+        "入库教材 PDF 物理页 370 的历史页面渲染",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-19.svg#L80"
       ]
     },
@@ -2238,8 +2181,8 @@
       "confidence": "B",
       "evidence": "figure-10-19.svg L94（「统一数据」在 L93）。同一组件在图 10-16（L64）、图 10-17（L72）、图 10-18（L87）的标签均为「统一数据」/「访问模块」，无括号；此处孤立右括号无配对左括号，属 OCR 噪声（同一簇另三行「分布式服务…」亦带噪声，见 F-10~F-12）。风险：印面可能确有括号残迹；建议仅删孤立右括号，不改其他字符。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/371.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
+        "入库教材 PDF 物理页 371 的历史页面渲染",
+        "入库教材 PDF 物理页 371 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-16.svg#L64",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-17.svg#L72",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-18.svg#L87",
@@ -2255,8 +2198,8 @@
       "confidence": "B",
       "evidence": "L89。该簇三行标签（L89/L90/L91）均残破，「ii」无法判定是数字、字母还是重影；候选（均不成立为唯一解）：「分布式服务服务器1」「分布式服务n服务器1」「分布式服务1服务器1」。风险：三行必须整体重建才有意义，孤立改写会凭空造标签；建议保留原样并在图注/desc 标注为印面残迹。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/371.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
+        "入库教材 PDF 物理页 371 的历史页面渲染",
+        "入库教材 PDF 物理页 371 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-19.svg#L89"
       ]
     },
@@ -2269,8 +2212,8 @@
       "confidence": "B",
       "evidence": "L90。末尾句点疑似噪声（同簇 L89/L91 无句点），中间「1服务器2」的层级也无法判定（是「类型1+服务器2」还是「服务器2」）。候选：「分布式服务1服务器2」（仅删句点）。风险：删点即改变印面文字，且不能解决整簇残破问题；建议保留。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/371.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
+        "入库教材 PDF 物理页 371 的历史页面渲染",
+        "入库教材 PDF 物理页 371 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-19.svg#L90"
       ]
     },
@@ -2283,8 +2226,8 @@
       "confidence": "B",
       "evidence": "L91。孤立「i」（两侧带空格）可能是数字 1、字母 i，也可能是「分布式服务」与「服务器1」两段文字叠加的残迹；候选：「分布式服务1服务器1」「分布式服务服务器1」。风险：与 F-10/F-11 同簇，单独改会造成三行不一致；建议保留。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/371.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/371.txt",
+        "入库教材 PDF 物理页 371 的历史页面渲染",
+        "入库教材 PDF 物理页 371 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-19.svg#L91"
       ]
     },
@@ -2297,9 +2240,9 @@
       "confidence": "A",
       "evidence": "L64（距离行第二个值）。页面渲染逐字符排作「D ( 0 . 2 )」，600% 放大确认为「0」「.」而非「1」「,」；ocr-pages/361.txt 同为 D(0.2)。正文序列为相邻版本距离「D(0,1)、D(1,2)、D(2,3)…」（第05节 L64；ocr-pages/362.txt 同），故该槽位语义上应为 D(1,2)；候选二：D(0,2)（若印面本就是 0，则属原书笔误，需真实扫描件才能登记 errata）。风险：改「0.2→1,2」需同时假定数字与标点两处 OCR 误识，超出 OCR 文本层可证范围，故保留。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/361.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/361.txt",
-        "tmp/tb-r2/ch10/ocr-pages/362.txt",
+        "入库教材 PDF 物理页 361 的历史页面渲染",
+        "入库教材 PDF 物理页 361 OCR 文本",
+        "入库教材 PDF 物理页 362 OCR 文本",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第05节-软件架构演化评估方法.md#L64",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-08.svg#L64"
       ]
@@ -2313,8 +2256,8 @@
       "confidence": "B",
       "evidence": "L65。同图其余 5 个技术组件标签一律为「名称(缩写)」（用户定制（BC）、Scoping(Eco)、建模（CDA）、架构（DSSA）、演化和管理（EM）），故「{1}」很可能是「(I)」经「(→{、I→1、)→}」三重形近误识；候选：「Instantiating(I)」。但缩写字母本身无法确证（I / Inst / INS 均可能），且 web_search 不可用，无法取得 PuLSE 技术组件缩写的两处外部来源，故保留。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/355.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/355.txt",
+        "入库教材 PDF 物理页 355 的历史页面渲染",
+        "入库教材 PDF 物理页 355 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-07.svg#L65"
       ]
     },
@@ -2327,8 +2270,8 @@
       "confidence": "A",
       "evidence": "L108。页面渲染（物理页373）组件框内为无空格的 ClientApplication；表 10-3、表 10-4 行名、图 10-21~10-23 横轴均同为 ClientApplication；正文自身不一致：物理页373/377（第07节 L56、L108、L116）无空格，物理页374（第07节 L62、L76）作「Client Application」。图表按表内一致写法保留，候选「Client Application」不采纳。风险：若 Lead 统一正文空格写法，图表仍应与表内一致，不宜单改 SVG。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/373.jpg",
-        "tmp/tb-r2/ch10/scan/374.jpg",
+        "入库教材 PDF 物理页 373 的历史页面渲染",
+        "入库教材 PDF 物理页 374 的历史页面渲染",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第07节-软件架构维护.md#L56",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-20.svg#L108"
       ]
@@ -2342,9 +2285,9 @@
       "confidence": "A",
       "evidence": "L47。表 10-4 的 13 行组件集合为 {RSInterface, RemoteApplication, RemoteInterface, RemoteDB, LocalDB, RSApplication, ClientApplication, WebApplication, WebInterface, MainInterface, User, DB, Browser}，与表 10-3/图 10-20 的 {…, sub1, sub2} 相比缺 sub1/sub2、多 DB/Browser，属全书组件集合不一致（题面所述「DB/Browser 行」问题）。但：①页面渲染（物理页375）该行确为「DB」；②图 10-21/10-22/10-23 横轴同为 DB 且数值与表 10-4 全部吻合；③正文物理页377（第07节 L108）亦出现「DB」；④数值自洽：13 项 FFC 合计 600 → 46.154、RFC 合计 21 → 1.615、CBO 合计 2.849 → 0.219，与汇总块一致。故保留，候选「sub2」不采纳；建议在图注或核查记录登记该集合差异，而非改标签。 与 tb-0152 登记一致（只登记不改）。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/375.jpg",
-        "tmp/tb-r2/ch10/scan/376.jpg",
-        "tmp/tb-r2/ch10/scan/377.jpg",
+        "入库教材 PDF 物理页 375 的历史页面渲染",
+        "入库教材 PDF 物理页 376 的历史页面渲染",
+        "入库教材 PDF 物理页 377 的历史页面渲染",
         "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第07节-软件架构维护.md#L108",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-03.svg",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-04.svg#L47"
@@ -2359,9 +2302,9 @@
       "confidence": "A",
       "evidence": "L48。同 F-16：与表 10-3/图 10-20 的 sub1/sub2 集合不一致，但页面渲染、图 10-21~10-23 横轴与数值均自洽（Browser：FFC=32、RFC=2、CBO=0.231，与柱高一致）。保留，候选「sub1」不采纳。 与 tb-0152 登记一致（只登记不改）。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/375.jpg",
-        "tmp/tb-r2/ch10/scan/376.jpg",
-        "tmp/tb-r2/ch10/scan/377.jpg",
+        "入库教材 PDF 物理页 375 的历史页面渲染",
+        "入库教材 PDF 物理页 376 的历史页面渲染",
+        "入库教材 PDF 物理页 377 的历史页面渲染",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-04.svg#L48"
       ]
     },
@@ -2374,8 +2317,8 @@
       "confidence": "A",
       "evidence": "L21（同类 L23 RMD）。600% 放大确认渲染为「Dependence)」，非「Dependency)」；ocr-pages/347.txt 同。软件工程/UML 通用术语为 dependency，但此处属原书英文用法（同表其余英文均正确：Module、Interface、Remove、Split、Aggregate），不属 OCR 误识；且无外部两源可证（web_search 不可用）。候选「AMD(Add Module Dependency)」不采纳，建议在核查记录登记为书中写法。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/347.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/347.txt",
+        "入库教材 PDF 物理页 347 的历史页面渲染",
+        "入库教材 PDF 物理页 347 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-01.svg#L21"
       ]
     },
@@ -2388,8 +2331,8 @@
       "confidence": "A",
       "evidence": "L23。同 F-18：渲染确为 Dependence，属原书英文用法而非 OCR 工件；候选「RMD(Remove Module Dependency)」不采纳。",
       "sources": [
-        "tmp/tb-r2/ch10/scan/347.jpg",
-        "tmp/tb-r2/ch10/ocr-pages/347.txt",
+        "入库教材 PDF 物理页 347 的历史页面渲染",
+        "入库教材 PDF 物理页 347 OCR 文本",
         "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-01.svg#L23"
       ]
     },
@@ -2672,20 +2615,6 @@
       "class": "C1",
       "confidence": "高",
       "evidence": "分解为删、加不取决于约束是否可以可视化。",
-      "sources": [
-        "物理345 / 印刷336，电子重建页。"
-      ]
-    },
-    {
-      "id": "ch10r2a-021",
-      "file": "content/01-系统架构设计师教材-清洗版/第10章-软件架构的演化和维护/第03节-软件架构演化方式的分类.md",
-      "loc": "物理 345 / 印刷 336",
-      "ocr": "4 类(Jeffrey M.Barnes 等人的分类方法)",
-      "current": "4 类(Jeffrey M.Barnes 等人的分类方法)",
-      "final": "4 类（Jeffrey M. Barnes 等人的分类方法）",
-      "class": "N",
-      "confidence": "高",
-      "evidence": "姓名缩写与西文词间空格。",
       "sources": [
         "物理345 / 印刷336，电子重建页。"
       ]
@@ -4639,5 +4568,7 @@
       "F-16",
       "F-17"
     ]
-  }
+  },
+  "omitted_formatting_entries": 5,
+  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC10%E7%AB%A0.json"
 }

@@ -5,7 +5,7 @@
   "scope": "章导语、13.1–13.7",
   "base_commit": "502f5d55356eadbd975c8c24ac8808a45a578b55",
   "counts": {
-    "N": 100,
+    "N": 49,
     "K": 7,
     "C1": 14,
     "C2": 8,
@@ -70,34 +70,6 @@
       ]
     },
     {
-      "id": "s01-05",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
-      "loc": "中英文交界处",
-      "ocr": "anti-pattern), 就是",
-      "current": "anti-pattern), 就是",
-      "final": "anti-pattern)，就是",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s01-06",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
-      "loc": "中英文交界处",
-      "ocr": "超过20%,则",
-      "current": "超过20%,则",
-      "final": "超过20%，则",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
       "id": "s01-07",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
       "loc": "图13-1",
@@ -109,48 +81,6 @@
       "evidence": "Request依次穿过四个封闭层，上三层各四组件，下层四个数据存储。",
       "sources": [
         "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-01",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "(Controller): 接受",
-      "current": "(Controller): 接受",
-      "final": "(Controller)：接受",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 460（印刷页 453），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-02",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "(Model): 应用",
-      "current": "(Model): 应用",
-      "final": "(Model)：应用",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 460（印刷页 453），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-03",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "(View): 用户",
-      "current": "(View): 用户",
-      "final": "(View)：用户",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 460（印刷页 453），OCR 衍生页面"
       ]
     },
     {
@@ -280,90 +210,6 @@
       ]
     },
     {
-      "id": "s02-13",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "使用Model, 它们",
-      "current": "使用Model, 它们",
-      "final": "使用Model，它们",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 461（印刷页 454），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-14",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "抽象化的View, 即",
-      "current": "抽象化的View, 即",
-      "final": "抽象化的View，即",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 461（印刷页 454），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-15",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "接口 IView, 这",
-      "current": "接口 IView, 这",
-      "final": "接口 IView，这",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 461（印刷页 454），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-16",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "Model-View-ViewModel), 它和",
-      "current": "Model-View-ViewModel), 它和",
-      "final": "Model-View-ViewModel)，它和",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 462（印刷页 455），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-17",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "ViewModel, 即",
-      "current": "ViewModel, 即",
-      "final": "ViewModel，即",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 462（印刷页 455），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-18",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "采用MVVM, 倾向",
-      "current": "采用MVVM, 倾向",
-      "final": "采用MVVM，倾向",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 462（印刷页 455），OCR 衍生页面"
-      ]
-    },
-    {
       "id": "s02-19",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
       "loc": "段落与列表边界",
@@ -479,34 +325,6 @@
       ]
     },
     {
-      "id": "s02-27",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "技术的API, 而是",
-      "current": "技术的API, 而是",
-      "final": "技术的API，而是",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 463（印刷页 456），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-28",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "解析XML, 得到",
-      "current": "解析XML, 得到",
-      "final": "解析XML，得到",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
-      "sources": [
-        "教材 PDF 物理页 463（印刷页 456），OCR 衍生页面"
-      ]
-    },
-    {
       "id": "s02-29",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
       "loc": "UIP 英文全名",
@@ -586,20 +404,6 @@
       "class": "N",
       "confidence": "—",
       "evidence": "依据段首缩进、连续行和跨页句法还原段落。",
-      "sources": [
-        "教材 PDF 物理页 465（印刷页 458），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s02-35",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第02节-表现层框架设计.md",
-      "loc": "中英文交界处",
-      "ocr": "大小、位置等),通过",
-      "current": "大小、位置等),通过",
-      "final": "大小、位置等)，通过",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "中文语句的分隔符归一；英文内部原样。",
       "sources": [
         "教材 PDF 物理页 465（印刷页 458），OCR 衍生页面"
       ]
@@ -703,48 +507,6 @@
       ]
     },
     {
-      "id": "s01-08",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
-      "loc": "13.1 设计注意事项的说明段",
-      "ocr": "所谓污水池",
-      "current": "所谓污水池",
-      "final": "   所谓污水池",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "使两条编号注意事项各自包含底本中的说明段，列表内说明段缩进三个空格。",
-      "sources": [
-        "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s01-09",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
-      "loc": "13.1 设计注意事项的说明段",
-      "ocr": "每一层或多或少",
-      "current": "每一层或多或少",
-      "final": "   每一层或多或少",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "使两条编号注意事项各自包含底本中的说明段，列表内说明段缩进三个空格。",
-      "sources": [
-        "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
-      "id": "s01-10",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第01节-层次式体系结构概述.md",
-      "loc": "13.1 设计注意事项的说明段",
-      "ocr": "即使你的表现层",
-      "current": "即使你的表现层",
-      "final": "   即使你的表现层",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "使两条编号注意事项各自包含底本中的说明段，列表内说明段缩进三个空格。",
-      "sources": [
-        "教材 PDF 物理页 459（印刷页 452），OCR 衍生页面"
-      ]
-    },
-    {
       "id": "s03-01",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
       "loc": "13.3.1 业务逻辑层组件设计",
@@ -759,20 +521,6 @@
       ]
     },
     {
-      "id": "s03-02",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.1 业务逻辑层组件设计",
-      "ocr": "编程),而",
-      "current": "编程),而",
-      "final": "编程)，而",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 466（印刷页 459），电子底本"
-      ]
-    },
-    {
       "id": "s03-03",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
       "loc": "13.3.1 业务逻辑层组件设计",
@@ -784,48 +532,6 @@
       "evidence": "中文“控制反转”及 IoC 缩写对应 Inversion of Control，保留清洗稿术语。",
       "sources": [
         "教材 PDF 物理页 466（印刷页 459），电子底本"
-      ]
-    },
-    {
-      "id": "s03-04",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.1 业务逻辑层组件设计",
-      "ocr": "等bean, 而",
-      "current": "等bean, 而",
-      "final": "等bean，而",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 466（印刷页 459），电子底本"
-      ]
-    },
-    {
-      "id": "s03-05",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 业务逻辑层工作流设计",
-      "ocr": "Coalition,WFMC), 以便",
-      "current": "Coalition,WFMC), 以便",
-      "final": "Coalition, WFMC)，以便",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 466（印刷页 459），电子底本"
-      ]
-    },
-    {
-      "id": "s03-06",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 业务逻辑层工作流设计",
-      "ocr": "WPDL, 后来",
-      "current": "WPDL, 后来",
-      "final": "WPDL，后来",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），电子底本"
       ]
     },
     {
@@ -863,20 +569,6 @@
       "ocr": "理想选择。\n如果XML",
       "current": "理想选择。\n如果XML",
       "final": "理想选择。\n\n如果XML",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 468（印刷页 461），整页扫描"
-      ]
-    },
-    {
-      "id": "s03-10",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.3 业务逻辑层实体设计",
-      "ocr": "一个DataTable, 用于",
-      "current": "一个DataTable, 用于",
-      "final": "一个DataTable，用于",
       "class": "N",
       "confidence": "—",
       "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
@@ -941,20 +633,6 @@
       ]
     },
     {
-      "id": "s04-01",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.1 5种数据访问模式",
-      "ocr": "13-11所示",
-      "current": "13-11所示",
-      "final": "13-11 所示",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 471（印刷页 464），电子底本"
-      ]
-    },
-    {
       "id": "s04-02",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
       "loc": "13.4.1 5种数据访问模式",
@@ -1003,20 +681,6 @@
       "ocr": "方法来访问数据。\n这种方式",
       "current": "方法来访问数据。\n这种方式",
       "final": "方法来访问数据。这种方式",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 473（印刷页 466），电子底本"
-      ]
-    },
-    {
-      "id": "s04-06",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.1 5种数据访问模式",
-      "ocr": "Mapping,O/R Mapping",
-      "current": "Mapping,O/R Mapping",
-      "final": "Mapping, O/R Mapping",
       "class": "N",
       "confidence": "—",
       "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
@@ -1095,34 +759,6 @@
       ]
     },
     {
-      "id": "s04-12",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.3 ORM、Hibernate与CMP2.0设计思想",
-      "ocr": "OR Mapping), 可能",
-      "current": "OR Mapping), 可能",
-      "final": "OR Mapping)，可能",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 476（印刷页 469），电子底本"
-      ]
-    },
-    {
-      "id": "s04-13",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.3 ORM、Hibernate与CMP2.0设计思想",
-      "ocr": "不如用OR Mapping, 开发者",
-      "current": "不如用OR Mapping, 开发者",
-      "final": "不如用OR Mapping，开发者",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 476（印刷页 469），电子底本"
-      ]
-    },
-    {
       "id": "s04-14",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
       "loc": "13.4.3 ORM、Hibernate与CMP2.0设计思想",
@@ -1179,104 +815,6 @@
       ]
     },
     {
-      "id": "s04-18",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "替代DTDs, 成为",
-      "current": "替代DTDs, 成为",
-      "final": "替代DTDs，成为",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-19",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "XMLSchema文档",
-      "current": "XMLSchema文档",
-      "final": "XML Schema文档",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-20",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "利用XMLSchema语言",
-      "current": "利用XMLSchema语言",
-      "final": "利用XML Schema语言",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-21",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "XML Schema Part0:Primer",
-      "current": "XML Schema Part0:Primer",
-      "final": "XML Schema Part 0: Primer",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-22",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "XML Schema Part2:Datatypes",
-      "current": "XML Schema Part2:Datatypes",
-      "final": "XML Schema Part 2: Datatypes",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-23",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "XML1.0文档类型",
-      "current": "XML1.0文档类型",
-      "final": "XML 1.0文档类型",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
-      "id": "s04-24",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.4 灵活运用XML Schema",
-      "ocr": "构造新的Schema, 也",
-      "current": "构造新的Schema, 也",
-      "final": "构造新的Schema，也",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 477（印刷页 470），电子底本"
-      ]
-    },
-    {
       "id": "s04-25",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
       "loc": "13.4.4 灵活运用XML Schema",
@@ -1291,20 +829,6 @@
       ]
     },
     {
-      "id": "s04-26",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.5 事务处理设计",
-      "ocr": "事务呢?在",
-      "current": "事务呢?在",
-      "final": "事务呢？在",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 478（印刷页 471），电子底本"
-      ]
-    },
-    {
       "id": "s04-27",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
       "loc": "13.4.5 事务处理设计",
@@ -1316,34 +840,6 @@
       "evidence": "页图同文。这里只说明失败回滚，将一致性的定义与原子性混用。属底本概念问题，保留原句供专业审订。",
       "sources": [
         "教材 PDF 物理页 478（印刷页 471），电子底本"
-      ]
-    },
-    {
-      "id": "s04-28",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.5 事务处理设计",
-      "ocr": "rollback(); 但是",
-      "current": "rollback(); 但是",
-      "final": "rollback()；但是",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 479（印刷页 472），电子底本"
-      ]
-    },
-    {
-      "id": "s04-29",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第04节-数据访问层设计.md",
-      "loc": "13.4.5 事务处理设计",
-      "ocr": "enlist(), 它们",
-      "current": "enlist(), 它们",
-      "final": "enlist()，它们",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 479（印刷页 472），电子底本"
       ]
     },
     {
@@ -1414,62 +910,6 @@
       "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
       "sources": [
         "教材 PDF 物理页 481（印刷页 474），电子底本"
-      ]
-    },
-    {
-      "id": "s05-03",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第05节-数据架构规划与设计.md",
-      "loc": "13.5.2 数据库设计与XML设计融合",
-      "ocr": "DTD或XMLSchema",
-      "current": "DTD或XMLSchema",
-      "final": "DTD或XML Schema",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 481（印刷页 474），电子底本"
-      ]
-    },
-    {
-      "id": "s05-04",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第05节-数据架构规划与设计.md",
-      "loc": "13.5.2 数据库设计与XML设计融合",
-      "ocr": "XML文件系统);",
-      "current": "XML文件系统);",
-      "final": "XML文件系统)；",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 482（印刷页 475），电子底本"
-      ]
-    },
-    {
-      "id": "s05-05",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第05节-数据架构规划与设计.md",
-      "loc": "13.5.2 数据库设计与XML设计融合",
-      "ocr": "符合某一模式);",
-      "current": "符合某一模式);",
-      "final": "符合某一模式)；",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 482（印刷页 475），电子底本"
-      ]
-    },
-    {
-      "id": "s05-06",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第05节-数据架构规划与设计.md",
-      "loc": "13.5.2 数据库设计与XML设计融合",
-      "ocr": "扩展名为.xsd), 多个",
-      "current": "扩展名为.xsd), 多个",
-      "final": "扩展名为.xsd)，多个",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "按页上段首缩进、续行位置或中文语境恢复段界与标点。",
-      "sources": [
-        "教材 PDF 物理页 482（印刷页 475），电子底本"
       ]
     },
     {
@@ -1599,20 +1039,6 @@
       ]
     },
     {
-      "id": "s06-D01",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第06节-物联网层次架构设计.md",
-      "loc": "物理 482，印刷 475，感知层ETC英文展开",
-      "ocr": "Electronic Toll Collection,ETC",
-      "current": "Electronic Toll Collection,ETC",
-      "final": "Electronic Toll Collection, ETC",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "英文全称与缩写以逗号加空格分隔。",
-      "sources": [
-        "入库教材 PDF 物理 482（印刷 475），渲染页目读"
-      ]
-    },
-    {
       "id": "s06-D02",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第06节-物联网层次架构设计.md",
       "loc": "物理 483，印刷 476，应用层的两个子层",
@@ -1622,20 +1048,6 @@
       "class": "R",
       "confidence": "—",
       "evidence": "“一个是”在渲染图上顶格接上句，属同段，下一段首为“应用层是”。",
-      "sources": [
-        "入库教材 PDF 物理 483（印刷 476），渲染页目读"
-      ]
-    },
-    {
-      "id": "s06-D03",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第06节-物联网层次架构设计.md",
-      "loc": "物理 483，印刷 476，终端设备层",
-      "ocr": "“物物相连的网”,但",
-      "current": "“物物相连的网”,但",
-      "final": "“物物相连的网”，但",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "引号后承接汉语分句。",
       "sources": [
         "入库教材 PDF 物理 483（印刷 476），渲染页目读"
       ]
@@ -1669,20 +1081,6 @@
       ]
     },
     {
-      "id": "s07-D12",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第07节-层次式架构案例分析.md",
-      "loc": "物理 484，印刷 477，DAL的数据库实现",
-      "ocr": "MS-SQL的 SQL Server DAL和支持Oracle的 Oracle DAL",
-      "current": "MS-SQL的 SQL Server DAL和支持Oracle的 Oracle DAL",
-      "final": "MS-SQL的SQL Server DAL和支持Oracle的Oracle DAL",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "删去两处汉字与英文模块名之间不一致的多余空格，保留英文名内部空格。",
-      "sources": [
-        "入库教材 PDF 物理 484（印刷 477），渲染页目读"
-      ]
-    },
-    {
       "id": "s07-D13",
       "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第07节-层次式架构案例分析.md",
       "loc": "物理 486，印刷 479，业务逻辑的多样化",
@@ -1708,48 +1106,6 @@
       "evidence": "将清洗稿改写的两句恢复电子版可见句式；数据库缩写按文内标准拼写保留。",
       "sources": [
         "入库教材 PDF 物理 486（印刷 479），渲染页目读"
-      ]
-    },
-    {
-      "id": "s07-D15",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第07节-层次式架构案例分析.md",
-      "loc": "物理 487，印刷 480，显示屏英文展开",
-      "ocr": "Thin Film Transistor Liquid Crystal Display,TFTLCD",
-      "current": "Thin Film Transistor Liquid Crystal Display,TFTLCD",
-      "final": "Thin Film Transistor Liquid Crystal Display, TFTLCD",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "补逗号后空格。",
-      "sources": [
-        "入库教材 PDF 物理 487（印刷 480），渲染页目读"
-      ]
-    },
-    {
-      "id": "s07-D16",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第07节-层次式架构案例分析.md",
-      "loc": "物理 488，印刷 481，串行外设接口英文展开",
-      "ocr": "Serial Peripheral Interface,SPI",
-      "current": "Serial Peripheral Interface,SPI",
-      "final": "Serial Peripheral Interface, SPI",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "补逗号后空格。",
-      "sources": [
-        "入库教材 PDF 物理 488（印刷 481），渲染页目读"
-      ]
-    },
-    {
-      "id": "s07-D17",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第07节-层次式架构案例分析.md",
-      "loc": "物理 488，印刷 481，GPIO英文展开",
-      "ocr": "General Purpose Input /Output,GPIO",
-      "current": "General Purpose Input /Output,GPIO",
-      "final": "General Purpose Input/Output, GPIO",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "英文斜线两边留白统一，补逗号后空格。",
-      "sources": [
-        "入库教材 PDF 物理 488（印刷 481），渲染页目读"
       ]
     },
     {
@@ -1974,76 +1330,6 @@
       "evidence": "同页首段的同一组织英文全名以Workflow作一词。",
       "sources": [
         "教材 PDF 物理页 466（印刷页 459），OCR 衍生页"
-      ]
-    },
-    {
-      "id": "r2b-02",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 接口标识与中文释文",
-      "ocr": "interface 1: ",
-      "current": "interface 1: ",
-      "final": "interface 1：",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "冒号分隔英文接口标签与中文解释，采用中文宽度。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），OCR 衍生页"
-      ]
-    },
-    {
-      "id": "r2b-03",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 接口标识与中文释文",
-      "ocr": "interface 2: ",
-      "current": "interface 2: ",
-      "final": "interface 2：",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "冒号分隔英文接口标签与中文解释，采用中文宽度。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），OCR 衍生页"
-      ]
-    },
-    {
-      "id": "r2b-04",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 接口标识与中文释文",
-      "ocr": "interface 3: ",
-      "current": "interface 3: ",
-      "final": "interface 3：",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "冒号分隔英文接口标签与中文解释，采用中文宽度。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），OCR 衍生页"
-      ]
-    },
-    {
-      "id": "r2b-05",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 接口标识与中文释文",
-      "ocr": "interface 4: ",
-      "current": "interface 4: ",
-      "final": "interface 4：",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "冒号分隔英文接口标签与中文解释，采用中文宽度。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），OCR 衍生页"
-      ]
-    },
-    {
-      "id": "r2b-06",
-      "file": "content/01-系统架构设计师教材-清洗版/第13章-层次式架构设计理论与实践/第03节-中间层架构设计.md",
-      "loc": "13.3.2 接口标识与中文释文",
-      "ocr": "interface 5: ",
-      "current": "interface 5: ",
-      "final": "interface 5：",
-      "class": "N",
-      "confidence": "—",
-      "evidence": "冒号分隔英文接口标签与中文解释，采用中文宽度。",
-      "sources": [
-        "教材 PDF 物理页 467（印刷页 460），OCR 衍生页"
       ]
     },
     {
@@ -2403,5 +1689,7 @@
       "C2": 7,
       "C3": 3
     }
-  }
+  },
+  "omitted_formatting_entries": 51,
+  "archived_full_record": "https://github.com/hongge-ai/ruankao-senior-architecture-designer/blob/5260ff609e1d08c159c543f076c37fe3fdade392/verification/%E6%95%99%E6%9D%90OCR%E5%88%86%E8%AF%8A%E6%98%8E%E7%BB%86-%E7%AC%AC13%E7%AB%A0.json"
 }
