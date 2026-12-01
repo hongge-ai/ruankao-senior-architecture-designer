@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "updated_at": "2026-11-27",
- "note": "勘误登记簿。typo 记录已勘正的写法，noted 记录保留的存疑写法，anchor 是现行正文中的唯一锚点。历史登记的复核与迁移见 verification/教材errata待重核清单.md 及各章记录；当前校对口径见 AGENTS.md。",
+ "updated_at": "2026-12-01",
+ "note": "勘误登记簿。typo 记录已勘正的写法，noted 记录保留的存疑写法，anchor 是现行正文中的唯一锚点。部分勘误的扫描依据见 verification/教材勘误扫描依据.md；当前校对口径见 AGENTS.md。",
  "entries": [
   {
    "id": "tb-0009",
@@ -13,7 +13,7 @@
    "corrected": "System Architect",
    "physical_page": 23,
    "printed_page": 14,
-   "record": "verification/教材errata迁移记录-第1章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "纸书扫描与基线实见异文；同句其他四种职位及Architect释义确定应改为指人名词。 物理23／印刷14，扫描对象241 0，794×1005，页底倒数五行附近清楚印“和系统架构师（System Architecture）等5类”。"
   },
   {
@@ -26,7 +26,7 @@
    "corrected": "学生姓名 `Sname`",
    "physical_page": 235,
    "printed_page": 226,
-   "record": "verification/教材errata迁移记录-第6章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "纸书例句中Same清晰，随后电子排版的关系模式及属性语义支持Sname。 物理235／印刷226，原始局部扫描对象2697 0（752×343），下部“学生姓名 Same，系名 SD”。其下编号例不在该对象内。"
   },
   {
@@ -38,7 +38,7 @@
    "original": "若Dᵢ=(i=1,2,3,⋯,n)为有限集",
    "physical_page": 234,
    "printed_page": 225,
-   "record": "verification/教材errata迁移记录-第6章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "局部原图显示Dᵢ之后有等号；括号只限定下标，定义及乘积公式支持删去等号。 物理234／印刷225，原始局部扫描对象2685 0（661×154），定义6.1倒数第三行“若 Dᵢ=(i=1,2,3,…,n) 为有限集”。",
    "corrected": "若各 $D_i$（$i=1,2,\\ldots,n$）均为有限集"
   },
@@ -52,7 +52,7 @@
    "corrected": "d(A_i,A_0)+d(A_i,A_n)",
    "physical_page": 295,
    "printed_page": 286,
-   "record": "verification/教材errata迁移记录-第8章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "由比例式解出分母是两项距离之和。 物理295整页对象3377，分母印 d(Aᵢ,A₀)+(Aᵢ,Aₙ)。"
   },
   {
@@ -64,7 +64,7 @@
    "original": "印面作 L（P₀）⩽L（Pi）⩽L（Pn）：P₀ 为真下标，Pi/Pn 为全尺寸字母",
    "physical_page": 295,
    "printed_page": 286,
-   "record": "verification/教材errata迁移记录-第8章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "同一序列的三个版本下标应统一排作下标。 物理295整页对象3377，不等式中 P₀ 的 0 为下标，Pi、Pn 的 i、n 为全尺寸。",
    "corrected": "L(P_0)\\leqslant L(P_i)\\leqslant L(P_n)"
   },
@@ -77,7 +77,7 @@
    "original": "印面公式5 两个英文分母的 h 均带撇记号（第一处一撇明确；第二处一撇外另有一淡点，40× NEAREST 仍不能定是否第二撇）",
    "physical_page": 294,
    "printed_page": 285,
-   "record": "verification/教材errata迁移记录-第8章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "第一次转移来自第一幅图的当前结点，第二次来自第二幅图的当前结点；二者的邻居数须分别计算。 物理294整页对象3362，两邻居数的 h 都带撇，第一分母取错图。",
    "corrected": "|N(h_1)|\\,|N(h'_1)|"
   },
@@ -90,7 +90,7 @@
    "original": "印面式(9-2)分子第二项为小写斜体 f(t)，与同段行内式「(F(t+Δt)−F(t))/Δt」的大写 F 前后不一",
    "physical_page": 317,
    "printed_page": 308,
-   "record": "verification/教材errata迁移记录-第9章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "原始对象3644中式(9-2)分子后项印小写f，导数定义及紧邻行内式均要求累积分布函数F。 物理 317 / 印刷 308，整页原始扫描对象3644 0 直接目读，式(9-2)：(F(t+Δt)−f(t))/Δt",
    "corrected": "(F(t+Δt)-F(t))/Δt"
   },
@@ -103,7 +103,7 @@
    "original": "印面作「表态度量」，与本条前句「动态度量」对举，疑为「静态度量」之误",
    "physical_page": 317,
    "printed_page": 308,
-   "record": "verification/教材errata迁移记录-第9章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "原始对象3644第(7)项确见“表态”，与上句时间域“动态度量”对举。 物理 317 / 印刷 308，整页原始扫描对象3644 0 直接目读，定义为一种表态度量",
    "corrected": "定义为一种静态度量"
   },
@@ -116,7 +116,7 @@
    "original": "印面英文作「Failure Made And Effect Analysis」，FMEA 规范术语应为 Mode，疑原书误排",
    "physical_page": 319,
    "printed_page": 310,
-   "record": "verification/教材errata迁移记录-第9章.md",
+   "record": "verification/教材勘误扫描依据.md",
    "note": "扫描对象3667确印Made；FMEA两份技术资料均写Failure Modes and Effects Analysis，规范全文并保留缩写。 物理 319 / 印刷 310，整页原始扫描对象3667 0 直接目读，Failure Made And Effect Analysis",
    "corrected": "Failure Modes and Effects Analysis"
   },

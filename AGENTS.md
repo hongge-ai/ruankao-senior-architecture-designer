@@ -154,7 +154,7 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 以下规则的完整文本见本文件末尾的 **RULES 规则与标准** 章节，编辑相关内容时必须遵循：
 
 - **清洗与校对**：以仓库现有 PDF 或 OCR 文本为底本。结合页面中可辨认的内容、同节上下文和跨章节互证，尽量修正有依据的重建错误。保留内容原意，正文用 Markdown 保存，图表用独立 SVG 保存。参见[清洗与校对标准](#教材-markdown-清洗与校对标准)和[图表与公式处理](#图表与公式处理)。
-- **复核与记录**：按现有底本复核正文和图表，能判定的问题直接修正。证据不足的内容保留现状；需要后续复核的项目记录在 `verification/`，教材未决项集中登记在[教材 OCR 未决清单](verification/教材OCR未决清单.md)。`verification/` 中的历史核查与作业记录供回查，当前维护以本文件为准。
+- **复核与记录**：按现有底本复核正文和图表，能判定的问题直接修正。证据不足的内容保留现状；需要后续复核的项目记录在 `verification/`，教材未决项集中登记在[教材 OCR 未决清单](verification/教材OCR未决清单.md)。`verification/` 保留现行内容所需的核查依据与当前未决项。
 - **不造假**：无法确认的题面、选项、空号、连线、答案不得凭空补写，也不得写成已经确认；宁可缺失，不可编造。
 - **正文只放正文**：清洗稿正文只保留题面/课文、图表题注、共用题干、作答规则与题量声明；过程记录、来源清单、核验结论不写进正文，改放 [verification/](verification/)。正文层的元数据只能以 frontmatter 形式出现，不要在正文段落里另写一份数量或来源说明。
 - **数字只有一处真相**：份数、章节数、冲突组数一律写进 `catalog/corpora.json`，正文和 README 只做人类可读的转述；校验器以清单为准。
@@ -169,8 +169,6 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 - 不入库：未登记的 PDF 与扫描图（`*.pdf` 默认忽略，仅 `catalog/corpora.json` 登记为 `committed: true` 的两份源 PDF 通过 `!` 反选入库；`sources/**` 下的图片格式仍一律忽略）、渲染/提取草稿（`tmp/`）、虚拟环境（`.venv/`）、`.claude/`。**`uv.lock` 必须入库。**
 
 ## RULES 规则与标准
-
-以下四份规则原为独立文件（`教材Markdown清洗与校对标准.md`、`FIGURE_POLICY.md`、`CONTENT_POLICY.md`、`CONTRIBUTING.md`），2026-09 起收编为本章节，原文件已删除，历史版本见 Git 记录。各小节沿用原文标题；“本文件/本标准/本政策”等措辞按原文保留，指代对应小节自身。
 
 ### 教材 Markdown 清洗与校对标准
 
