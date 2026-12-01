@@ -299,7 +299,7 @@
       "exam_id": "2024-h2-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "6ead9ee0ac336f10d393feebd5c724f3c459cfb903a3c46ef6b3372a22f90fe7",
+      "sha256": "83b8209971ac02c50715dca0811795cf28d4f29ade9cf20218066b7b6cb17140",
       "groups": {
         "01": [
           1
@@ -435,7 +435,7 @@
       "exam_id": "2025-h1-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "b6ca3012155dc4b1eb43d611ae5a7645db998370e4628d658d5702f05399d17c",
+      "sha256": "25bc95f775ca45d94bff1cafc5d058b54bf1ed85664252570a3cd5b320888cfb",
       "groups": {
         "01": [
           1
@@ -574,7 +574,7 @@
       "exam_id": "2025-h2-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2025年下半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "549e9d76f54fe1daa1fa07d8bbd4351931b64482f6ac1e5d9149fbbb27f3084e",
+      "sha256": "bbd392babea958645e4726c4e2c62a0d81476c96c799d0db8e864790ec5580b2",
       "groups": {
         "01": [
           1
@@ -597,7 +597,7 @@
       "exam_id": "2025-h2-comprehensive",
       "preferred": "content/02-历年真题-清洗版/2025年下半年-系统架构设计师-综合知识.md",
       "unit": "question",
-      "sha256": "0972f04792d6435e8403fadf67892eb459f00d3ca8305f9732ae46abe38f1453",
+      "sha256": "f58449ba51b92cc62c5bfa23a3e9cb37727155d2e1c61b7e3821c0ca1e33ff30",
       "groups": {
         "01": [
           5,

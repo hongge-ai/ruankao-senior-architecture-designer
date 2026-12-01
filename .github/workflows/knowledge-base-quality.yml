@@ -55,3 +55,17 @@ jobs:
 
       - name: Check script formatting
         run: uv run --locked --group lint ruff format --check scripts/ site/
+
+      - name: Generate site source
+        run: uv run --locked python site/build_site.py
+
+      - name: Build site
+        run: uv run --locked --with-requirements site/requirements.txt zensical build --strict -f tmp/site/mkdocs.yml
+
+      - name: Install headless Chromium
+        run: >-
+          uv run --locked --with-requirements site/requirements.txt
+          python -m playwright install --with-deps --only-shell chromium
+
+      - name: Check published-page behavior before merge
+        run: uv run --locked --with-requirements site/requirements.txt python site/check_built_site.py

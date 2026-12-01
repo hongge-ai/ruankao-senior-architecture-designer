@@ -87,9 +87,9 @@ uv lock           # 改了 pyproject.toml 后重新锁定，并提交 uv.lock
 uv run --group lint ruff check scripts/ site/
 uv run --group lint ruff format scripts/ site/    # CI 用 ruff format --check
 # 站点（GitHub Pages；依赖独立锁在 site/requirements.txt，不进 pyproject.toml）
-uv run --with-requirements site/requirements.txt python site/build_site.py
-uv run --with-requirements site/requirements.txt python -m mkdocs build --strict -f tmp/site/mkdocs.yml
-uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/site/mkdocs.yml  # 本地预览
+uv run --locked python site/build_site.py
+uv run --locked --with-requirements site/requirements.txt zensical build --strict -f tmp/site/mkdocs.yml
+uv run --locked --with-requirements site/requirements.txt zensical serve -f tmp/site/mkdocs.yml  # 本地预览
 ```
 
 - 工具链文件：`pyproject.toml`（`requires-python = ">=3.13"`、`[tool.uv] package = false` + `required-version = ">=0.10"`、`[dependency-groups]` 仅 `lint = ["ruff==0.16.4"]`、`[tool.ruff]` 行宽 120）、`uv.lock`（必须入库）。本仓库不是可安装的包，uv 只负责按 `requires-python` 准备解释器与按需依赖。
@@ -97,7 +97,7 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 - ruff 配置刻意不启用 `E501`（中文字符串无法拆行）和 `RUF001/002/003`（全角标点对中文项目是纯误报，会触发 305 次）。
 - CI（`.github/workflows/knowledge-base-quality.yml`）检出后用 `astral-sh/setup-uv`（按 SHA 固定）装 uv，再跑 `uv lock --check` + 主门禁 + `py_compile` + `ruff check` + `ruff format --check`；`uv run --locked` 保证 CI 不会偷偷改锁文件。
 - 无测试框架：`validate_knowledge_base.py` 是单文件顺序执行的 `Validator` 类，校验器本身即“测试”。改脚本后整跑即可，没有单测可单独运行。
-- 站点构建：`site/build_site.py` 只读 `content/` 与 `assets/`，把正文映射为 `tmp/site/docs/` 下按 frontmatter `slug` 路由的 MkDocs 源树，并生成 `tmp/site/mkdocs.yml`；`tmp/` 已被忽略，产物不提交。`site/requirements.in` 是直接依赖，`site/requirements.txt` 由 `uv pip compile site/requirements.in --universal -o site/requirements.txt` 生成，改依赖后必须重新生成并提交。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时构建并部署；首次发布需在仓库 **Settings → Pages** 把 Source 设为 **GitHub Actions**。
+- 站点构建：`site/build_site.py` 读取正文、资产和相关清单，按 frontmatter `slug` 生成 `tmp/site/docs/` 下的 Markdown 源树及供 Zensical 使用的 `tmp/site/mkdocs.yml`；`tmp/` 已被忽略，产物不提交。`site/requirements.in` 是直接依赖，`site/requirements.txt` 由 `uv pip compile site/requirements.in --universal -o site/requirements.txt` 生成，改依赖后必须重新生成并提交。`.github/workflows/pages.yml` 在推送 `main` 或手动触发时构建并部署；首次发布需在仓库 **Settings → Pages** 把 Source 设为 **GitHub Actions**。
 - 站点只做展示层改写：站内链接转相对路径，指向 `sources/`、`catalog/`、`verification/` 的链接转 GitHub 地址，综合知识答案折叠，页首插入非官方提示。这些改写**不得写回** `content/`。
 
 ### 关键不变量（改内容必须同步更新）
@@ -109,14 +109,14 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 - frontmatter：`content/` 下每个 md 都要有；必填字段齐全；`id` 全仓库唯一；`slug` 语料内唯一且为小写 ASCII；按 `(corpus, kind)` 统计的文档数必须等于 `expected_documents`；`kind=exam` 的 `id` 集合必须等于 `catalog/exams.json` 的 `id` 集合。
 - 教材章节：章目录名须匹配 `第XX章-标题`，节文件名须匹配 `第XX节-标题.md`；每个 `kind: "section"` 的 `parent` 必须是某个真实存在的章 `id`，`id` 必须是 `<章id>-sNN`，`source_pages` 必须落在所属章的范围内。
 - 真题：36 份 canonical、17 组同名冲突、90 份 source_versions、53 份来源正文（值取自 `corpora.json` 的 `invariants`）；每份 source_version 的 `path` 必须真实存在、落在 `source_catalog` 对应根目录下，且与该卷的 `preferred`/`alternatives` 完全对应；canonical 集合必须与两个来源目录中的试卷文件一一对应，无遗漏、无多余。
-- 真题清洗稿结构：`题目数量/主试题数量` 声明必须与 manifest 的 `item_count` 一致；综合知识须有连续 `第N题` 标题、等量 `**正确答案：` 和 4×题量个 A–D 选项；案例分析/论文的主试题标题须唯一升序且数量一致。
+- 真题清洗稿结构：`题目数量/主试题数量` 声明必须与 manifest 的 `item_count` 一致；综合知识须有连续 `第N题` 标题、逐题核对一个 `**正确答案：`（有效选项或「待核」）以及恰各一个 A–D 选项。经核查保留 A–E 的回忆版题，在卷首 `five_option_questions` 以双引号包裹的逗号分隔题号登记，并在年度核查记录中说明依据；案例分析/论文的主试题标题须唯一升序且数量一致。
 - manifest（schema 4）：顶层仅有 `schema_version`、`updated_at`、`source_catalog`、`exams`；每卷 `notes` 非空且与两份索引的说明列逐字一致（总索引中同名冲突卷的说明带 `**同名冲突，禁止自动混并。**` 前缀）。
 - 勘误登记簿（`catalog/errata.json`，schema 1）：顶层仅 `schema_version`、`updated_at`、`entries`；每条 `id` 全簿唯一、`corpus` 必须是登记语料、`file` 必须落在该语料 `content_root` 内、`anchor` 必须在所指正文中**恰好出现一次**、`kind` 为 `typo` 时 `corrected` 必须出现在 `anchor` 内且不等于 `original`、`record` 必须真实存在且 `id` 必须出现在该记录文件中（溯源断言，防登记与证据脱钩）。**不设数量与覆盖率目标**——没有登记等于没有发现，不是待办缺口。
 - 图表登记簿（`catalog/figures.json`，schema 1）：顶层仅 `schema_version`、`updated_at`、`entries`；每条 `id` 全簿唯一、`corpus`/`file` 合法、`anchor`（图题）必须在所指正文中**恰好出现一次**、`kind` 必须为 `svg` 且必须给出真实存在的 `asset` 文件、`record` 必须真实存在。**不设数量与覆盖率目标**。
 - 工具链：`pyproject.toml` 的 `requires-python` = `>=3.13`、`project.dependencies` 必须为空、`tool.uv.package` = `false`、`dependency-groups` 必须恰好是 `lint` 一组且只含一条 `==` 精确 pin（ruff）；`uv.lock` 的 `requires-python` 也须为 `>=3.13`。改任一处都要跑 `uv lock` 并提交锁文件。
 - 全部 Markdown 必须是**标准 UTF-8（无 BOM）+ CRLF**，不得含裸 CR；校验器逐字节检查。每个存放正文的目录（含教材的每个章目录）都要有 `INDEX.md`，不得超过 200 行，且必须收录本目录下全部 Markdown 与各子目录的 `INDEX.md`；清洗目录与核心考点精要内标题不得跳级；三个清洗目录**递归**扫描 `兰亭图书阁`、`Outer Jion` 等高风险 OCR 残留词。
 - **路径命名不得含小数点**：文件名与目录名中除扩展名分隔符外不得出现 `.`，序号与标题一律用 `-` 连接（`02-历年真题-清洗版/`，不是 `02.历年真题-清洗版/`）。只有 `.github/`、`.gitignore`、`.gitattributes` 这类以点开头的约定名例外。校验器逐条扫描已跟踪路径。
-- 站点：`tmp/site/` 是生成物，不得提交；`site/requirements.txt` 必须与 `site/requirements.in` 经 `uv pip compile` 保持一致；站点生成不得回写正文层或改变清单计数。
+- 站点：`tmp/site/` 是生成物，不得提交；`site/requirements.txt` 必须与 `site/requirements.in` 经 `uv pip compile` 保持一致；站点生成不得回写正文层或改变清单计数。PR 质量门禁执行严格构建和 `site/check_built_site.py`，验证中文搜索、考试提示、独立答案折叠和图表的辅助描述。
 
 ### 懒加载与阅读约定
 
@@ -159,7 +159,7 @@ uv run --with-requirements site/requirements.txt python -m mkdocs serve -f tmp/s
 - **正文只放正文**：清洗稿正文只保留题面/课文、图表题注、共用题干、作答规则与题量声明；过程记录、来源清单、核验结论不写进正文，改放 [verification/](verification/)。正文层的元数据只能以 frontmatter 形式出现，不要在正文段落里另写一份数量或来源说明。
 - **数字只有一处真相**：份数、章节数、冲突组数一律写进 `catalog/corpora.json`，正文和 README 只做人类可读的转述；校验器以清单为准。
 - **勘误登记**：日常 OCR 和版式修正直接更新清洗稿，需留存依据的修订写入 `verification/`。维护 `catalog/errata.json` 中已有登记与正文的一致性；`kind: "noted"` 的存疑项保留底本写法。核查说明放在记录中。
-- **权利边界**：教材/大纲/真题/答案及其 OCR/清洗派生文本均为第三方内容，仓库不主张版权；仅 `scripts/` 与 `.github/workflows/` 适用 [LICENSE-CODE](LICENSE-CODE)（MIT）。边界与来源见 [内容与权利政策](#内容与权利政策)、[DATA_SOURCES.md](DATA_SOURCES.md)。两份已登记源 PDF 按治理决定入库；除此之外不得提交任何未登记的源 PDF/扫描件、盗版 PDF、下载链接或访问凭据。
+- **权利边界**：教材/大纲/真题/答案及其 OCR/清洗派生文本均为第三方内容，仓库不主张版权；仅 `scripts/`、`site/` 与 `.github/workflows/` 中的项目自有代码适用 [LICENSE-CODE](LICENSE-CODE)（MIT）。边界与来源见 [内容与权利政策](#内容与权利政策)、[DATA_SOURCES.md](DATA_SOURCES.md)。两份已登记源 PDF 按治理决定入库；除此之外不得提交任何未登记的源 PDF/扫描件、盗版 PDF、下载链接或访问凭据。
 
 ### 提交与协作
 
