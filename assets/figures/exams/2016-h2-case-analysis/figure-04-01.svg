@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="300" viewBox="0 0 784 300" role="img" aria-labelledby="title desc">
+<title id="title">J2EE 的 N 层体系结构示意图</title>
+<desc id="desc">左外框含客户端的浏览器（HTML、（1））和 Web 的 Web服务器（JSP、（2））。浏览器与 Web服务器之间上方箭头指向浏览器，下方指向 Web服务器。中间外框为（3），左内框含 Simple Bean、（4），右内框含（5）。Web服务器与（3）左内框、（3）右内框与 DB 内框均有一去一回的连线。（3）两内框之间上方连线从左框伸出后向上折，下方箭头指向左框。右侧 DB 内框有两个数据库符号。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="15" y="17" width="310" height="266" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="329" y="17" width="284" height="266" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="617" y="17" width="150" height="266" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="31" y="63" width="123" height="195" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="181" y="63" width="123" height="195" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="337" y="63" width="124" height="195" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="493" y="63" width="112" height="195" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="633" y="63" width="118" height="195" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="90" y="39" font-size="17" text-anchor="middle">客户端</text>
+  <text x="242" y="39" font-size="17" text-anchor="middle">Web</text>
+  <text x="469" y="39" font-size="17" text-anchor="middle">（3）</text>
+  <text x="692" y="39" font-size="17" text-anchor="middle">DB</text>
+  <text x="93" y="86" font-size="17" text-anchor="middle">浏览器</text>
+  <text x="243" y="86" font-size="17" text-anchor="middle">Web服务器</text>
+  <rect x="45" y="129" width="94" height="37" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="92.0" y="147.5" font-size="17" text-anchor="middle">HTML</text>
+  <rect x="45" y="195" width="94" height="37" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="92.0" y="213.5" font-size="17" text-anchor="middle">（1）</text>
+  <rect x="195" y="129" width="94" height="37" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="242.0" y="147.5" font-size="17" text-anchor="middle">JSP</text>
+  <rect x="195" y="195" width="94" height="37" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="242.0" y="213.5" font-size="17" text-anchor="middle">（2）</text>
+  <rect x="353" y="84" width="91" height="72" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="398.5" y="109.0" font-size="17" text-anchor="middle"><tspan x="398.5" dy="0">Simple</tspan><tspan x="398.5" dy="22">Bean</tspan></text>
+  <rect x="353" y="179" width="91" height="63" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="398.5" y="210.5" font-size="17" text-anchor="middle">（4）</text>
+  <rect x="505" y="111" width="88" height="68" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="549.0" y="145.0" font-size="17" text-anchor="middle">（5）</text>
+  <path d="M181 149 H154" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M154 213 H181" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M304 149 H337" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M337 181 H304" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M461 155 V162 H477 V140" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M493 192 H461" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M605 149 H633" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M633 181 H605" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M676 115 V144 Q676 149 693 149 Q710 149 710 144 V115" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="693" cy="115" rx="17" ry="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M676 174 V203 Q676 208 693 208 Q710 208 710 203 V174" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="693" cy="174" rx="17" ry="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+</g>
+</svg>

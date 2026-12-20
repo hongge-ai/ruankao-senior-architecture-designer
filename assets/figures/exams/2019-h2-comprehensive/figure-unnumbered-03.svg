@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1044" height="830" viewBox="0 0 1044 830" role="img" aria-labelledby="title desc">
+<title id="title">订单系统类与关联图</title>
+<desc id="desc">七个类为 Customer、Consignee、Order、OrderItem、DeliverOrder、Peddlery、Product。Customer 属性 name、address，方法 getCreditRating。Consignee 属性 address、name、moblieNumber。Order 属性 orderDate、destArea、price、paymentType，方法 dispatch、close。OrderItem 属性 productId 和 quantity 为 Integer，另有 price 为 float、price，方法 stateChange。DeliverOrder 属性 deliverOrderId，方法 Close。Peddlery 属性 peddleryId、destArea。Product 属性 productId、productName、productType、price。关联为 Customer 1—Order 0..n，Consignee 1—Order 1，Consignee 1—DeliverOrder 1，Order 1—DeliverOrder 1..n，OrderItem 1..n—DeliverOrder 1，DeliverOrder 0..n—Peddlery 1，Peddlery 1—Product 0..n，OrderItem 1—Product 1。OrderItem 1..n 端有空心菱形连向 Order 1 端的箭头。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <path d="M625 96 L827 117 M527 162 V260 M625 343 L827 164 M254 401 H429" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M880 196 L623 682 M929 196 V338 M929 445 V648 M625 747 H827" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M527 534 V492" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <polygon points="527,533 533,542 527,551 521,542" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="429" y="30" width="196" height="132" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="46" font-size="17" text-anchor="middle">Consignee</text>
+  <path d="M429 62 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="75" font-size="14" text-anchor="middle">属性</text>
+  <text x="441" y="100" font-size="14" text-anchor="start">address</text>
+  <text x="441" y="125" font-size="14" text-anchor="start">name</text>
+  <text x="441" y="150" font-size="14" text-anchor="start">moblieNumber</text>
+  <rect x="827" y="64" width="196" height="132" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="80" font-size="17" text-anchor="middle">DeliverOrder</text>
+  <path d="M827 96 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="109" font-size="14" text-anchor="middle">属性</text>
+  <text x="839" y="134" font-size="14" text-anchor="start">deliverOrderId</text>
+  <path d="M827 146 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="158" font-size="14" text-anchor="middle">方法</text>
+  <text x="839" y="183" font-size="14" text-anchor="start">Close()</text>
+  <rect x="58" y="326" width="196" height="157" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="156.0" y="342" font-size="17" text-anchor="middle">Customer</text>
+  <path d="M58 358 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="156.0" y="371" font-size="14" text-anchor="middle">属性</text>
+  <text x="70" y="396" font-size="14" text-anchor="start">name</text>
+  <text x="70" y="421" font-size="14" text-anchor="start">address</text>
+  <path d="M58 433 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="156.0" y="445" font-size="14" text-anchor="middle">方法</text>
+  <text x="70" y="470" font-size="14" text-anchor="start">getCreditRating()</text>
+  <rect x="429" y="260" width="196" height="232" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="276" font-size="17" text-anchor="middle">Order</text>
+  <path d="M429 292 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="305" font-size="14" text-anchor="middle">属性</text>
+  <text x="441" y="330" font-size="14" text-anchor="start">orderDate</text>
+  <text x="441" y="355" font-size="14" text-anchor="start">destArea</text>
+  <text x="441" y="380" font-size="14" text-anchor="start">price</text>
+  <text x="441" y="405" font-size="14" text-anchor="start">paymentType</text>
+  <path d="M429 417 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="429" font-size="14" text-anchor="middle">方法</text>
+  <text x="441" y="454" font-size="14" text-anchor="start">dispatch()</text>
+  <text x="441" y="479" font-size="14" text-anchor="start">close()</text>
+  <rect x="827" y="338" width="196" height="107" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="354" font-size="17" text-anchor="middle">Peddlery</text>
+  <path d="M827 370 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="383" font-size="14" text-anchor="middle">属性</text>
+  <text x="839" y="408" font-size="14" text-anchor="start">peddleryId</text>
+  <text x="839" y="433" font-size="14" text-anchor="start">destArea</text>
+  <rect x="429" y="551" width="196" height="207" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="567" font-size="17" text-anchor="middle">OrderItem</text>
+  <path d="M429 583 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="596" font-size="14" text-anchor="middle">属性</text>
+  <text x="441" y="621" font-size="14" text-anchor="start">productId : Integer</text>
+  <text x="441" y="646" font-size="14" text-anchor="start">quantity : Integer</text>
+  <text x="441" y="671" font-size="14" text-anchor="start">price : float</text>
+  <text x="441" y="696" font-size="14" text-anchor="start">price</text>
+  <path d="M429 708 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="720" font-size="14" text-anchor="middle">方法</text>
+  <text x="441" y="745" font-size="14" text-anchor="start">stateChange()</text>
+  <rect x="827" y="648" width="196" height="157" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="664" font-size="17" text-anchor="middle">Product</text>
+  <path d="M827 680 h196" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="925.0" y="693" font-size="14" text-anchor="middle">属性</text>
+  <text x="839" y="718" font-size="14" text-anchor="start">productId</text>
+  <text x="839" y="743" font-size="14" text-anchor="start">productName</text>
+  <text x="839" y="768" font-size="14" text-anchor="start">productType</text>
+  <text x="839" y="793" font-size="14" text-anchor="start">price</text>
+  <text x="641" y="109" font-size="14" text-anchor="middle">1</text>
+  <text x="810" y="143" font-size="14" text-anchor="middle">1</text>
+  <text x="540" y="180" font-size="14" text-anchor="middle">1</text>
+  <text x="540" y="247" font-size="14" text-anchor="middle">1</text>
+  <text x="268" y="389" font-size="14" text-anchor="middle">1</text>
+  <text x="407" y="389" font-size="14" text-anchor="middle">0..n</text>
+  <text x="648" y="315" font-size="14" text-anchor="middle">1</text>
+  <text x="794" y="169" font-size="14" text-anchor="middle">1..n</text>
+  <text x="546" y="504" font-size="14" text-anchor="middle">1</text>
+  <text x="547" y="526" font-size="14" text-anchor="middle">1..n</text>
+  <text x="879" y="230" font-size="14" text-anchor="middle">1</text>
+  <text x="659" y="658" font-size="14" text-anchor="middle">1..n</text>
+  <text x="946" y="213" font-size="14" text-anchor="middle">0..n</text>
+  <text x="945" y="326" font-size="14" text-anchor="middle">1</text>
+  <text x="946" y="466" font-size="14" text-anchor="middle">1</text>
+  <text x="947" y="631" font-size="14" text-anchor="middle">0..n</text>
+  <text x="646" y="733" font-size="14" text-anchor="middle">1</text>
+  <text x="806" y="735" font-size="14" text-anchor="middle">1</text>
+</g>
+</svg>

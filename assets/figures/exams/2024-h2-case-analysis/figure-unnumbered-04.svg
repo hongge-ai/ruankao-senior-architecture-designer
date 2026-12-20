@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="489" viewBox="0 0 729 489" role="img" aria-labelledby="title desc">
+<title id="title">ROS 2 软件架构概览</title>
+<desc id="desc">架构从上到下为五层。应用层含 User Code (ROS 2 Nodes)。ROS 2 客户端层含 rclcpp、rclpy、其他语言 API，以及以 C 实现的 rcl。DDS 抽象层含中间件接口 rmw。DDS 实现层列出 eProsima Fast DDS、Eclipse Cyclone DDS、RTI Connext DDS。操作系统层列出 Linux、Windows、macOS。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <text x="369" y="24" font-size="23" text-anchor="middle">ROS 2 Architecture Overview</text>
+  <g transform="translate(0,30)">
+  <text x="19" y="56" font-size="15" text-anchor="start">Application Layer</text>
+  <text x="19" y="134" font-size="15" text-anchor="start">ROS 2 Client Layer</text>
+  <text x="19" y="241" font-size="15" text-anchor="start">Abstract DDS Layer</text>
+  <text x="19" y="318" font-size="15" text-anchor="start">DDS Implementation Layer</text>
+  <text x="19" y="416" font-size="15" text-anchor="start">Operating System Layer</text>
+  <path d="M18 82 H709" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M18 199 H709" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M18 269 H709" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M18 369 H709" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="237" y="30" width="464" height="46" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="53.0" font-size="17" text-anchor="middle">User Code (ROS 2 Nodes)</text>
+  <rect x="237" y="150" width="464" height="43" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="171.5" font-size="17" text-anchor="middle">ROS 2 Client Library (rcl: C implementation)</text>
+  <rect x="237" y="216" width="464" height="44" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="238.0" font-size="17" text-anchor="middle">ROS Middleware Interface (rmw)</text>
+  <rect x="237" y="91" width="144" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="309.0" y="105.5" font-size="15" text-anchor="middle"><tspan x="309.0" dy="0">rclcpp</tspan><tspan x="309.0" dy="20">(C++ API)</tspan></text>
+  <rect x="397" y="91" width="144" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="105.5" font-size="15" text-anchor="middle"><tspan x="469.0" dy="0">rclpy</tspan><tspan x="469.0" dy="20">(Python API)</tspan></text>
+  <rect x="557" y="91" width="144" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="629.0" y="105.5" font-size="15" text-anchor="middle"><tspan x="629.0" dy="0">Other</tspan><tspan x="629.0" dy="20">languages APIs</tspan></text>
+  <rect x="237" y="283" width="124" height="71" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="299.0" y="308.5" font-size="15" text-anchor="middle"><tspan x="299.0" dy="0">eProsima</tspan><tspan x="299.0" dy="20">Fast DDS</tspan></text>
+  <rect x="407" y="283" width="124" height="71" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="308.5" font-size="15" text-anchor="middle"><tspan x="469.0" dy="0">Eclipse</tspan><tspan x="469.0" dy="20">Cyclone DDS</tspan></text>
+  <rect x="577" y="283" width="124" height="71" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="639.0" y="308.5" font-size="15" text-anchor="middle"><tspan x="639.0" dy="0">RTI</tspan><tspan x="639.0" dy="20">Connext DDS</tspan></text>
+  <rect x="237" y="384" width="124" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="299.0" y="408.5" font-size="16" text-anchor="middle">Linux</text>
+  <rect x="407" y="384" width="124" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="469.0" y="408.5" font-size="16" text-anchor="middle">Windows</text>
+  <rect x="577" y="384" width="124" height="49" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="639.0" y="408.5" font-size="16" text-anchor="middle">macOS</text>
+  <text x="383" y="319" font-size="14" text-anchor="middle">or</text>
+  <text x="383" y="410" font-size="14" text-anchor="middle">or</text>
+  <text x="552" y="319" font-size="14" text-anchor="middle">or</text>
+  <text x="552" y="410" font-size="14" text-anchor="middle">or</text>
+  </g>
+</g>
+</svg>

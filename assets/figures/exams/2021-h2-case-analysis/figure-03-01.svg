@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="909" height="623" viewBox="0 0 909 623" role="img" aria-labelledby="title desc">
+<title id="title">数据模型语言在架构模型中的作用</title>
+<desc id="desc">FACE 架构模型从上到下为（1）、UoP模型定义、集成模型定义三层。顶层（2）经粗黑箭头到逻辑数据模型 LDM，再到（3）；中层抽象的 UoP 模型经粗黑箭头到（5）；底层抽象的集成模型 IM 经粗黑箭头到集成模型 IM。各层另有横跨整层的白箭头，依次标数据精炼、接口精炼、集成精炼。顶层三个块各收到从中层向上的浅色箭头，底层两个块各收到从中层向下的灰箭头。三层各以虚线箭头指向右侧标题为人工生产&amp;人工的虚线框（4）。图例从左至右：粗黑箭头（6）、向上箭头消息选择、向下箭头（7）、右向虚线箭头人工生产。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <text x="95" y="25" font-size="16" text-anchor="middle">FACE架构模型</text>
+  <path d="M43 77 Q50 58 55 58 H136 Q142 58 147 77 M95 58 V38" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="455" y="25" font-size="17" text-anchor="middle">FACE数据模型语言分类</text>
+  <path d="M192 78 Q225 59 253 59 H656 Q688 59 715 78 M455 59 V38" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="809" y="25" font-size="15" text-anchor="middle">人工生产&amp;人工</text>
+  <rect x="790" y="86" width="95" height="444" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="10 5"/>
+  <text x="837" y="304" font-size="17" text-anchor="middle">（4）</text>
+  <rect x="178" y="83" width="558" height="110" rx="16" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="75" y="138" font-size="16" text-anchor="middle">（1）</text>
+  <path d="M158 91 Q143 95 143 105 V171 Q143 180 158 184 M126 138 H143" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="736,127 762,127 762,115 790,138 762,161 762,149 736,149" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <rect x="178" y="254" width="558" height="110" rx="16" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="75" y="309" font-size="16" text-anchor="middle">UoP模型定义</text>
+  <path d="M158 262 Q143 266 143 276 V342 Q143 351 158 355 M126 309 H143" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="736,298 762,298 762,286 790,309 762,332 762,320 736,320" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <rect x="178" y="425" width="558" height="110" rx="16" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="75" y="480" font-size="16" text-anchor="middle">集成模型定义</text>
+  <path d="M158 433 Q143 437 143 447 V513 Q143 522 158 526 M126 480 H143" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="736,469 762,469 762,457 790,480 762,503 762,491 736,491" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <rect x="200" y="101" width="125" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="262.5" y="138.0" font-size="15" text-anchor="middle">（2）</text>
+  <rect x="396" y="101" width="126" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="459.0" y="128.0" font-size="15" text-anchor="middle"><tspan x="459.0" dy="0">逻辑数据模型</tspan><tspan x="459.0" dy="20">（LDM）</tspan></text>
+  <rect x="589" y="101" width="125" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="651.5" y="138.0" font-size="15" text-anchor="middle">（3）</text>
+  <rect x="200" y="273" width="317" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="358.5" y="310.0" font-size="15" text-anchor="middle">抽象的UoP模型</text>
+  <rect x="589" y="273" width="125" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="651.5" y="310.0" font-size="15" text-anchor="middle">（5）</text>
+  <rect x="200" y="444" width="317" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="358.5" y="481.0" font-size="15" text-anchor="middle">抽象的集成模型（IM）</text>
+  <rect x="589" y="444" width="125" height="74" rx="11" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="651.5" y="471.0" font-size="15" text-anchor="middle"><tspan x="651.5" dy="0">集成模型</tspan><tspan x="651.5" dy="20">（IM）</tspan></text>
+  <polygon points="325,132 366,132 366,120 391,140 366,160 366,148 325,148" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="522,132 563,132 563,120 588,140 563,160 563,148 522,148" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="517,304 558,304 558,292 583,312 558,332 558,320 517,320" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="517,475 558,475 558,463 583,483 558,503 558,491 517,491" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="200,157 691,157 691,148 706,165 691,182 691,173 200,173" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="453" y="165" font-size="13" text-anchor="middle">数据精炼</text>
+  <polygon points="200,329 691,329 691,320 706,337 691,354 691,345 200,345" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="453" y="337" font-size="13" text-anchor="middle">接口精炼</text>
+  <polygon points="200,500 691,500 691,491 706,508 691,525 691,516 200,516" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="453" y="508" font-size="13" text-anchor="middle">集成精炼</text>
+  <polygon points="248,273 248,224 236,224 259,194 282,224 270,224 270,273" fill="#f4f4f4" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="443,273 443,224 431,224 454,194 477,224 465,224 465,273" fill="#f4f4f4" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="641,273 641,224 629,224 652,194 675,224 663,224 663,273" fill="#f4f4f4" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="344,347 344,423 332,423 355,444 378,423 366,423 366,347" fill="#bdbdbd" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="641,347 641,423 629,423 652,444 675,423 663,423 663,347" fill="#bdbdbd" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="239,564 263,564 263,552 287,575 263,598 263,586 239,586" fill="#243244" stroke="#243244" stroke-width="1.6"/>
+  <text x="309" y="575" font-size="17" text-anchor="middle">（6）</text>
+  <polygon points="373,596 373,573 361,573 384,550 407,573 395,573 395,596" fill="#f4f4f4" stroke="#243244" stroke-width="1.6"/>
+  <text x="431" y="575" font-size="13" text-anchor="middle"><tspan x="431" dy="0">消息</tspan><tspan x="431" dy="18">选择</tspan></text>
+  <polygon points="492,553 492,577 480,577 503,600 526,577 514,577 514,553" fill="#bdbdbd" stroke="#243244" stroke-width="1.6"/>
+  <text x="552" y="575" font-size="17" text-anchor="middle">（7）</text>
+  <polygon points="611,564 635,564 635,552 661,575 635,598 635,586 611,586" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <text x="685" y="575" font-size="13" text-anchor="middle"><tspan x="685" dy="0">人工</tspan><tspan x="685" dy="18">生产</tspan></text>
+</g>
+</svg>

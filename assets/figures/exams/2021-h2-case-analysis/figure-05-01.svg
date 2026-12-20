@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="653" height="519" viewBox="0 0 653 519" role="img" aria-labelledby="title desc">
+<title id="title">基于云平台的智能家居管理系统</title>
+<desc id="desc">从上到下为四个虚线分组。（1）含 Android、IOS、Blackberry、（2）；（3）含软件系统、（4）；（5）含（6）、硬件平台；家电设备分组中有空调、洗衣机、电灯、电压锅、扫地机器人，以及省略号。（5）与家电设备之间为双向箭头。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="17" y="20" width="617" height="84" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="33" y="40" font-size="17" text-anchor="start">（1）</text>
+  <rect x="17" y="122" width="617" height="99" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="33" y="142" font-size="17" text-anchor="start">（3）</text>
+  <rect x="17" y="249" width="617" height="99" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="33" y="269" font-size="17" text-anchor="start">（5）</text>
+  <rect x="17" y="391" width="617" height="107" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text x="33" y="411" font-size="17" text-anchor="start">家电设备</text>
+  <rect x="81" y="50" width="111" height="33" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="136.5" y="66.5" font-size="16" text-anchor="middle">Android</text>
+  <rect x="215" y="50" width="111" height="33" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="270.5" y="66.5" font-size="16" text-anchor="middle">IOS</text>
+  <rect x="349" y="50" width="111" height="33" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="404.5" y="66.5" font-size="16" text-anchor="middle">Blackberry</text>
+  <rect x="483" y="50" width="111" height="33" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="538.5" y="66.5" font-size="16" text-anchor="middle">（2）</text>
+  <rect x="169" y="139" width="296" height="30" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="317.0" y="154.0" font-size="16" text-anchor="middle">软件系统</text>
+  <rect x="169" y="176" width="296" height="30" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="317.0" y="191.0" font-size="16" text-anchor="middle">（4）</text>
+  <rect x="169" y="266" width="296" height="30" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="317.0" y="281.0" font-size="16" text-anchor="middle">（6）</text>
+  <rect x="169" y="303" width="296" height="30" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="317.0" y="318.0" font-size="16" text-anchor="middle">硬件平台</text>
+  <path d="M313 348 V391" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <rect x="159" y="410" width="106" height="29" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="212.0" y="424.5" font-size="15" text-anchor="middle">空调</text>
+  <rect x="300" y="410" width="106" height="29" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="353.0" y="424.5" font-size="15" text-anchor="middle">洗衣机</text>
+  <rect x="443" y="410" width="106" height="29" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="496.0" y="424.5" font-size="15" text-anchor="middle">电灯</text>
+  <rect x="159" y="452" width="106" height="29" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="212.0" y="466.5" font-size="15" text-anchor="middle">电压锅</text>
+  <rect x="443" y="452" width="106" height="29" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="496.0" y="466.5" font-size="15" text-anchor="middle">扫地机器人</text>
+  <text x="354" y="467" font-size="17" text-anchor="middle">…</text>
+</g>
+</svg>

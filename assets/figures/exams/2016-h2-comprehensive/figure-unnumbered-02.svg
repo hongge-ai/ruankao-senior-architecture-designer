@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="194" viewBox="0 0 708 194" role="img" aria-labelledby="title desc">
+<title id="title">双缓冲 I/O 工作过程</title>
+<desc id="desc">左侧用户进程内标有处理（C）与工作区，中间上下排列两个缓冲区，右侧为 I/O 设备。输入（T）侧的切换开关接通上方缓冲区，传送（M）侧的切换开关接通下方缓冲区与工作区。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="20" y="63" width="174" height="107" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="105" y="42" font-size="17" text-anchor="middle">用户进程</text>
+  <text x="105" y="85" font-size="17" text-anchor="middle">处理（C）</text>
+  <rect x="50" y="106" width="103" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="101.5" y="125.0" font-size="17" text-anchor="middle">工作区</text>
+  <rect x="342" y="45" width="116" height="36" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="400.0" y="63.0" font-size="17" text-anchor="middle">缓冲区</text>
+  <rect x="342" y="130" width="116" height="36" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="400.0" y="148.0" font-size="17" text-anchor="middle">缓冲区</text>
+  <text x="251" y="60" font-size="17" text-anchor="middle">传送（M）</text>
+  <text x="575" y="92" font-size="17" text-anchor="middle">输入（T）</text>
+  <text x="655" y="114" font-size="17" text-anchor="middle">I/O设备</text>
+  <path d="M160 125 L267 114 L292 136 L316 148 H342" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M292 80 L316 63 H342" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M458 63 H492 L514 75 L538 105" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M458 148 H492 L512 127" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M548 105 H622" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="267" cy="114" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="292" cy="136" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="292" cy="80" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="514" cy="75" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="512" cy="127" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="538" cy="105" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+</g>
+</svg>

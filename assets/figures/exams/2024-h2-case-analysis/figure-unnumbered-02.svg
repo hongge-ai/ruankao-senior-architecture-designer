@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="653" height="128" viewBox="0 0 653 128" role="img" aria-labelledby="title desc">
+<title id="title">Cache-Aside 数据更新流程</title>
+<desc id="desc">写请求经（1）指向数据库，数据库经（2）指向缓存。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="20" y="37" width="121" height="57" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="80.5" y="65.5" font-size="17" text-anchor="middle">写请求</text>
+  <path d="M250 38 V89 C250 100 369 100 369 89 V38 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="309.5" cy="38" rx="59.5" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="309.5" y="38" font-size="16" text-anchor="middle"></text>
+  <text x="309.5" y="68.5" font-size="17" text-anchor="middle">数据库</text>
+  <polygon points="497,63 567,16 637,63 567,110" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="567" y="63" font-size="17" text-anchor="middle">缓存</text>
+  <path d="M141 63 H250" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="196" y="45" font-size="17" text-anchor="middle">（1）</text>
+  <path d="M369 63 H497" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="434" y="45" font-size="17" text-anchor="middle">（2）</text>
+</g>
+</svg>

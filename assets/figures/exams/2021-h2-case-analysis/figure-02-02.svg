@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="839" height="470" viewBox="0 0 839 470" role="img" aria-labelledby="title desc">
+<title id="title">预约挂号顺序图</title>
+<desc id="desc">生命线从左至右为（1）、预约界面、数据库访问类、医生列表、医生出诊时段表。时序为：（1）向预约界面发出消息（2）；预约界面向数据库访问类获取医生信息；数据库访问类向医生列表加载医生信息；医生列表向医生出诊时段表加载出诊时段；医生出诊时段表向预约界面返回医生可预约时段；预约界面以消息（3）返回（1）；（1）选择医生或就诊时间确认预约；预约界面向数据库访问类传送预约信息，数据库访问类写入预约信息并返回预约结果；预约界面以消息（4）返回（1）。返回线为虚线。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="7" y="42" width="132" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="73.0" y="63.0" font-size="15" text-anchor="middle">（1）</text>
+  <path d="M73 84 V447" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="167" y="42" width="132" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="233.0" y="63.0" font-size="15" text-anchor="middle">预约界面</text>
+  <path d="M233 84 V447" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="341" y="42" width="132" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="407.0" y="63.0" font-size="15" text-anchor="middle">数据库访问类</text>
+  <path d="M407 84 V447" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="515" y="42" width="132" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="581.0" y="63.0" font-size="15" text-anchor="middle">医生列表</text>
+  <path d="M581 84 V447" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <rect x="694" y="42" width="132" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="760.0" y="63.0" font-size="15" text-anchor="middle">医生出诊时段表</text>
+  <path d="M760 84 V447" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <circle cx="73" cy="12" r="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M73 17 V31 M64 23 H82 M73 31 L65 41 M73 31 L81 41" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M73 111 H233" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="153.0" y="102" font-size="14" text-anchor="middle">（2）</text>
+  <path d="M233 147 H407" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="320.0" y="138" font-size="14" text-anchor="middle">获取医生信息</text>
+  <path d="M407 179 H581" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="494.0" y="170" font-size="14" text-anchor="middle">加载医生信息</text>
+  <path d="M581 215 H760" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="670.5" y="206" font-size="14" text-anchor="middle">加载医生出诊时段</text>
+  <path stroke-dasharray="5 4" d="M760 256 H233" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="496.5" y="247" font-size="14" text-anchor="middle">返回医生可预约时段</text>
+  <path stroke-dasharray="5 4" d="M233 289 H73" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="153.0" y="280" font-size="14" text-anchor="middle">（3）</text>
+  <path d="M73 333 H233" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="153.0" y="307" font-size="12" text-anchor="middle"><tspan x="153.0" dy="0">选择医生/就诊</tspan><tspan x="153.0" dy="17">时间确认预约</tspan></text>
+  <path d="M233 364 H407" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="320.0" y="355" font-size="14" text-anchor="middle">传送预约信息</text>
+  <path stroke-dasharray="5 4" d="M407 418 H233" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="320.0" y="409" font-size="14" text-anchor="middle">返回预约结果</text>
+  <path stroke-dasharray="5 4" d="M233 441 H73" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="153.0" y="432" font-size="14" text-anchor="middle">（4）</text>
+  <path d="M407 381 H440 V401 H407" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="449" y="391" font-size="14" text-anchor="start">写入预约信息</text>
+</g>
+</svg>

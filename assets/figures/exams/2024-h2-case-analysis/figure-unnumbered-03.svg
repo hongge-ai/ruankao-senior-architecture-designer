@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="861" height="377" viewBox="0 0 861 377" role="img" aria-labelledby="title desc">
+<title id="title">ROS 2 的四类通信模型</title>
+<desc id="desc">四列均以 ROS2 为中介。话题通信从发布方单向指向订阅方，特点为单项数据流。服务通信有客户端到服务端及反向的红色箭头，特点为请求响应模式。动作通信左侧一条红箭头下行，中间三条蓝箭头上行，右侧一条红箭头上行，特点为带有连续反馈。参数服务与参数客户各有一个方向的红色箭头，下行箭头从数据池发出，特点为数据共享。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <text x="115" y="25" font-size="17" text-anchor="middle">话题通信</text>
+  <ellipse cx="115" cy="87" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="115" y="87" font-size="16" text-anchor="middle">发布方</text>
+  <ellipse cx="115" cy="296" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="115" y="296" font-size="16" text-anchor="middle">订阅方</text>
+  <text x="115" y="350" font-size="15" text-anchor="middle">特点：单项数据流</text>
+  <path d="M94.0 117.7 V265.3" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M115.0 119.0 V264.0" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M136.0 117.7 V265.3" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <rect x="55" y="163" width="120" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="115.0" y="186.0" font-size="17" text-anchor="middle">ROS2</text>
+  <text x="325" y="25" font-size="17" text-anchor="middle">服务通信</text>
+  <ellipse cx="325" cy="87" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="325" y="87" font-size="16" text-anchor="middle">客户端</text>
+  <ellipse cx="325" cy="296" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="325" y="296" font-size="16" text-anchor="middle">服务端</text>
+  <text x="325" y="350" font-size="15" text-anchor="middle">特点：请求响应模式</text>
+  <path d="M304.0 117.7 V265.3" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M346.0 265.3 V117.7" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <rect x="265" y="163" width="120" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="325.0" y="186.0" font-size="17" text-anchor="middle">ROS2</text>
+  <text x="535" y="25" font-size="17" text-anchor="middle">动作通信</text>
+  <ellipse cx="535" cy="87" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="535" y="87" font-size="16" text-anchor="middle">动作客户端</text>
+  <ellipse cx="535" cy="296" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="535" y="296" font-size="16" text-anchor="middle">动作服务端</text>
+  <text x="535" y="350" font-size="15" text-anchor="middle">特点：带有连续反馈</text>
+  <path d="M493.0 113.5 V269.5" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M514.0 265.3 V117.7" fill="none" stroke="#1e52a5" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M535.0 264.0 V119.0" fill="none" stroke="#1e52a5" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M556.0 265.3 V117.7" fill="none" stroke="#1e52a5" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M577.0 269.5 V113.5" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <rect x="475" y="163" width="120" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="535.0" y="186.0" font-size="17" text-anchor="middle">ROS2</text>
+  <text x="745" y="25" font-size="17" text-anchor="middle">参数服务</text>
+  <ellipse cx="745" cy="87" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="745" y="87" font-size="16" text-anchor="middle"></text>
+  <ellipse cx="745" cy="296" rx="75" ry="32" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="745" y="296" font-size="16" text-anchor="middle">参数客户</text>
+  <text x="745" y="350" font-size="15" text-anchor="middle">特点：数据共享</text>
+  <text x="720" y="87" font-size="15" text-anchor="middle">参数服务</text>
+  <rect x="765" y="74" width="51" height="27" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="790.5" y="87.5" font-size="12" text-anchor="middle">数据池</text>
+  <path d="M724.0 265.3 V117.7" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <path d="M790 101 V270.4" fill="none" stroke="#ac2727" stroke-width="2.3" marker-end="url(#arrow)"/>
+  <rect x="685" y="163" width="120" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="745.0" y="186.0" font-size="17" text-anchor="middle">ROS2</text>
+</g>
+</svg>

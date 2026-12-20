@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="314" height="515" viewBox="0 0 314 515" role="img" aria-labelledby="title desc">
+<title id="title">SSM 框架工作流程</title>
+<desc id="desc">自上而下依次为 Html/css/js、JSPEngine、Spring MVC、（4）、（3）；前两框之间无连线。前两框右侧分别标为（7）、（6）。第二框到 Spring MVC 的箭头标（5），Spring MVC 指向（4），（4）到（3）标（2），（3）到 DB 标（1）。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="32" y="24" width="170" height="47" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="117.0" y="47.5" font-size="17" text-anchor="middle">Html/css/js</text>
+  <text x="244" y="48" font-size="17" text-anchor="middle">（7）</text>
+  <rect x="32" y="114" width="170" height="47" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="117.0" y="137.5" font-size="17" text-anchor="middle">JSPEngine</text>
+  <text x="244" y="137" font-size="17" text-anchor="middle">（6）</text>
+  <path d="M117 161 V205" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="217" y="181" font-size="17" text-anchor="middle">（5）</text>
+  <rect x="32" y="205" width="170" height="47" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="117.0" y="228.5" font-size="17" text-anchor="middle">Spring MVC</text>
+  <path d="M117 252 V329" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="117" y="355" font-size="17" text-anchor="middle">（4）</text>
+  <path d="M117 380 V458" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="170" y="422" font-size="17" text-anchor="middle">（2）</text>
+  <text x="117" y="487" font-size="17" text-anchor="middle">（3）</text>
+  <path d="M148 487 H244" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="190" y="469" font-size="17" text-anchor="middle">（1）</text>
+  <text x="273" y="487" font-size="17" text-anchor="middle">DB</text>
+</g>
+</svg>

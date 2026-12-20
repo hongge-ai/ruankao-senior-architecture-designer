@@ -108,7 +108,7 @@ jobs:
           uv run --locked --with-requirements site/requirements.txt
           python -m playwright install --with-deps --only-shell chromium
 
-      - name: Check published textbook figures
+      - name: Check published figure descriptions
         env:
           PAGES_URL: ${{ needs.deploy.outputs.page_url }}
         run: >-

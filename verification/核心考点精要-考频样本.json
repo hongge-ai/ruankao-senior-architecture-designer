@@ -19,7 +19,7 @@
       "exam_id": "2023-h2-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2023年下半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "3a6bd9fca487a98cd5226257fc67ef72729d91aaf55de8e06787d58be36c7ea1",
+      "sha256": "d6e75d895d29e1547529f64f3c43b698cd1aae3615b72511d2a0fd6a0ed53c9c",
       "groups": {
         "01": [
           1
@@ -161,7 +161,7 @@
       "exam_id": "2024-h1-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "5eefe620ecb6b043de90e1d50fcd76fb190b8b304b516e0b7ce6aacd74bbaf18",
+      "sha256": "d3e687b51999ddf6c765c03823b7276b5ac99f1534a1c09373ed5584f32a1f61",
       "groups": {
         "01": [
           1
@@ -182,7 +182,7 @@
       "exam_id": "2024-h1-comprehensive",
       "preferred": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-综合知识.md",
       "unit": "question",
-      "sha256": "f2a4e914a6dfd8669c0b8a6a91d8ade62575d0311b8a3369412a08228ac7648a",
+      "sha256": "414eda28a04665aed2fc59b8794a42013d2ba13d2346de33895f6808ecefea17",
       "groups": {
         "01": [
           31,
@@ -299,7 +299,7 @@
       "exam_id": "2024-h2-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "83b8209971ac02c50715dca0811795cf28d4f29ade9cf20218066b7b6cb17140",
+      "sha256": "e2c8eeaa0e5266c73e17995c774b2040140611ef2f2d05b473f065705a8158bc",
       "groups": {
         "01": [
           1
@@ -320,7 +320,7 @@
       "exam_id": "2024-h2-comprehensive",
       "preferred": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-综合知识.md",
       "unit": "question",
-      "sha256": "7d737d72455a0d2a719f0e4fe7a32920c7245dc4846a81e2b4de0473d882e215",
+      "sha256": "ab9ef12b7a0fc98be2c88d2b6e3f10884f45c630acbaf3d57742f8770b74a488",
       "groups": {
         "01": [
           17,
@@ -574,7 +574,7 @@
       "exam_id": "2025-h2-case-analysis",
       "preferred": "content/02-历年真题-清洗版/2025年下半年-系统架构设计师-案例分析.md",
       "unit": "main-question",
-      "sha256": "bbd392babea958645e4726c4e2c62a0d81476c96c799d0db8e864790ec5580b2",
+      "sha256": "6a5b77a71822bce09bd0b31016709c5ebb356d6fa00a54382c9197cd856fc286",
       "groups": {
         "01": [
           1

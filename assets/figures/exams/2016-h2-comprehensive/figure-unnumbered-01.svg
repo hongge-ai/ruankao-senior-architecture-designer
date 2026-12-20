@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="90" viewBox="0 0 620 90" role="img" aria-labelledby="title desc">
+<title id="title">五段指令流水线</title>
+<desc id="desc">五个阶段由左至右串接，各阶段时长依次为 Δt、3Δt、Δt、2Δt、Δt。最后一段指向输出。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="28" y="24" width="78" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="67.0" y="45.0" font-size="21" text-anchor="middle">Δt</text>
+  <path d="M106 45 H143" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="143" y="24" width="78" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="182.0" y="45.0" font-size="21" text-anchor="middle">3Δt</text>
+  <path d="M221 45 H258" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="258" y="24" width="78" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="297.0" y="45.0" font-size="21" text-anchor="middle">Δt</text>
+  <path d="M336 45 H373" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="373" y="24" width="78" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="412.0" y="45.0" font-size="21" text-anchor="middle">2Δt</text>
+  <path d="M451 45 H488" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="488" y="24" width="78" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="527.0" y="45.0" font-size="21" text-anchor="middle">Δt</text>
+  <path d="M566 45 H603" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+</svg>

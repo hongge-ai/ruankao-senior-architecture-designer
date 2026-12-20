@@ -453,7 +453,11 @@ class Validator:
             if not isinstance(figure, str) or not figure:
                 self.error(FIGURES_PATH, f"{label} is missing figure number")
             physical_page = entry.get("physical_page")
-            if isinstance(physical_page, bool) or not isinstance(physical_page, int) or physical_page <= 0:
+            if entry.get("corpus") == "exams" and "physical_page" not in entry:
+                source_url = entry.get("source_url")
+                if not isinstance(source_url, str) or not re.fullmatch(r"https://[^/\s]+/\S+", source_url):
+                    self.error(FIGURES_PATH, f"{label} without a physical_page requires an HTTPS source_url")
+            elif isinstance(physical_page, bool) or not isinstance(physical_page, int) or physical_page <= 0:
                 self.error(FIGURES_PATH, f"{label} physical_page must be a positive integer")
             record = entry.get("record")
             if not isinstance(record, str) or not record or not (ROOT / record).is_file():

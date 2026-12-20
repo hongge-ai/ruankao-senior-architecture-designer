@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="902" height="737" viewBox="0 0 902 737" role="img" aria-labelledby="title desc">
+<title id="title">基于 SOA 的银行信息系统架构设计</title>
+<desc id="desc">应用层有应用程序和浏览器。（1）一层为业务1依次指向业务2、业务3，三者分别通过 bind 与注册中心（2）双向相连。（2）通过双向（3）连接横层（4）。（5）位于架构右侧。服务层包含服务1至9，服务7与服务8同圈，服务6指向服务5。（6）一层有四个组件，第一个连服务1、2、3，第二个连服务3、4、5，第三个连服务6、7，第四个连服务8、9。四个组件分别与应用系统1至4双向相连。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <path d="M92 74 H803 M92 158 H803 M79 319 H803 M79 365 H803 M79 532 H803 M79 593 H803" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M819 39 V705 M883 39 V705" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="203" y="21" width="112" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="259.0" y="44.0" font-size="17" text-anchor="middle">应用程序</text>
+  <rect x="583" y="21" width="112" height="46" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="639.0" y="44.0" font-size="17" text-anchor="middle">浏览器</text>
+  <text x="39" y="43" font-size="17" text-anchor="middle">应用层</text>
+  <text x="37" y="110" font-size="17" text-anchor="middle">（1）</text>
+  <text x="41" y="244" font-size="17" text-anchor="middle">注册中心</text>
+  <text x="449" y="344" font-size="17" text-anchor="middle">（4）</text>
+  <text x="851" y="345" font-size="17" text-anchor="middle">（5）</text>
+  <text x="44" y="451" font-size="17" text-anchor="middle">服务层</text>
+  <text x="43" y="562" font-size="17" text-anchor="middle">（6）</text>
+  <path d="M240 112 H365" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M509 112 H634" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M200 135 L394 219" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M436 135 L450 219" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M665 135 L501 219" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="307" y="171" font-size="14" text-anchor="middle">bind</text>
+  <text x="459" y="175" font-size="14" text-anchor="middle">bind</text>
+  <text x="581" y="189" font-size="14" text-anchor="middle">bind</text>
+  <path d="M392 224 V257 Q450 272 508 257 V224" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="450" cy="224" rx="58" ry="5" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="450" y="242" font-size="17" text-anchor="middle">（2）</text>
+  <polygon points="450,267 429,278 440,278 440,307 429,307 450,318 471,307 460,307 460,278 471,278" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="405" y="295" font-size="17" text-anchor="middle">（3）</text>
+  <ellipse cx="668" cy="410" rx="86" ry="42" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="100,112 133,89 211,89 244,112 211,135 133,135" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="172" y="112" font-size="17" text-anchor="middle">业务1</text>
+  <polygon points="365,112 398,89 476,89 509,112 476,135 398,135" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="437" y="112" font-size="17" text-anchor="middle">业务2</text>
+  <polygon points="634,112 667,89 745,89 778,112 745,135 667,135" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="706" y="112" font-size="17" text-anchor="middle">业务3</text>
+  <path d="M175 477 L232 562 M248 436 V562 M312 473 L269 562 M335 473 L368 562 M389 436 V562 M431 473 L405 562" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M547 436 V562 M612 430 L557 562 M710 433 L682 562 M760 496 L694 562" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M518 423 L473 442" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <ellipse cx="248" cy="413" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="248" y="413" font-size="15" text-anchor="middle">服务1</text>
+  <ellipse cx="175" cy="454" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="175" y="454" font-size="15" text-anchor="middle">服务2</text>
+  <ellipse cx="324" cy="454" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="324" y="454" font-size="15" text-anchor="middle">服务3</text>
+  <ellipse cx="389" cy="413" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="389" y="413" font-size="15" text-anchor="middle">服务4</text>
+  <ellipse cx="444" cy="454" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="444" y="454" font-size="15" text-anchor="middle">服务5</text>
+  <ellipse cx="547" cy="413" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="547" y="413" font-size="15" text-anchor="middle">服务6</text>
+  <ellipse cx="624" cy="410" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="624" y="410" font-size="15" text-anchor="middle">服务7</text>
+  <ellipse cx="709" cy="410" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="709" y="410" font-size="15" text-anchor="middle">服务8</text>
+  <ellipse cx="774" cy="476" rx="32" ry="23" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="774" y="476" font-size="15" text-anchor="middle">服务9</text>
+  <rect x="215" y="562" width="87" height="31" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M207 576 H223 M207 583 H223" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="199" y="665" width="119" height="54" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="258.5" y="692.0" font-size="17" text-anchor="middle">应用系统1</text>
+  <path d="M199 665 l14 -13 h119 l-14 13 M318 719 l14 -13 v-54" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="258.5,593 237.5,604 248.5,604 248.5,639 237.5,639 258.5,652 279.5,639 268.5,639 268.5,604 279.5,604" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="351" y="562" width="87" height="31" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M343 576 H359 M343 583 H359" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="335" y="665" width="119" height="54" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="394.5" y="692.0" font-size="17" text-anchor="middle">应用系统2</text>
+  <path d="M335 665 l14 -13 h119 l-14 13 M454 719 l14 -13 v-54" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="394.5,593 373.5,604 384.5,604 384.5,639 373.5,639 394.5,652 415.5,639 404.5,639 404.5,604 415.5,604" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="503" y="562" width="87" height="31" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M495 576 H511 M495 583 H511" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="487" y="665" width="119" height="54" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="546.5" y="692.0" font-size="17" text-anchor="middle">应用系统3</text>
+  <path d="M487 665 l14 -13 h119 l-14 13 M606 719 l14 -13 v-54" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="546.5,593 525.5,604 536.5,604 536.5,639 525.5,639 546.5,652 567.5,639 556.5,639 556.5,604 567.5,604" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="640" y="562" width="87" height="31" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M632 576 H648 M632 583 H648" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="624" y="665" width="119" height="54" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="683.5" y="692.0" font-size="17" text-anchor="middle">应用系统4</text>
+  <path d="M624 665 l14 -13 h119 l-14 13 M743 719 l14 -13 v-54" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="683.5,593 662.5,604 673.5,604 673.5,639 662.5,639 683.5,652 704.5,639 693.5,639 693.5,604 704.5,604" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+</g>
+</svg>

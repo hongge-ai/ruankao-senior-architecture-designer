@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="407" viewBox="0 0 492 407" role="img" aria-labelledby="title desc">
+<title id="title">会员管理系统效用树</title>
+<desc id="desc">效用下依次为性能、（1）、可用性、（2）。性能指向（c）、（3）；（1）指向（b）、（4）；可用性指向（g）、（5）；（2）指向（i）、（6）。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="18" y="178" width="83" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="59.5" y="200.5" font-size="17" text-anchor="middle">效用</text>
+  <path d="M114 54 V348 M101 200 H114" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <path d="M114 54 H205" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="205" y="32" width="115" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="262.5" y="54.0" font-size="17" text-anchor="middle">性能</text>
+  <path d="M320 54 L375 33" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M320 54 L375 75" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="375" y="13" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="32.0" font-size="17" text-anchor="middle">（c）</text>
+  <rect x="375" y="56" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="75.0" font-size="17" text-anchor="middle">（3）</text>
+  <path d="M114 152 H205" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="205" y="130" width="115" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="262.5" y="152.0" font-size="17" text-anchor="middle">（1）</text>
+  <path d="M320 152 L375 131" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M320 152 L375 173" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="375" y="111" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="130.0" font-size="17" text-anchor="middle">（b）</text>
+  <rect x="375" y="154" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="173.0" font-size="17" text-anchor="middle">（4）</text>
+  <path d="M114 250 H205" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="205" y="228" width="115" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="262.5" y="250.0" font-size="17" text-anchor="middle">可用性</text>
+  <path d="M320 250 L375 229" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M320 250 L375 271" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="375" y="209" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="228.0" font-size="17" text-anchor="middle">（g）</text>
+  <rect x="375" y="252" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="271.0" font-size="17" text-anchor="middle">（5）</text>
+  <path d="M114 348 H205" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="205" y="326" width="115" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="262.5" y="348.0" font-size="17" text-anchor="middle">（2）</text>
+  <path d="M320 348 L375 327" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M320 348 L375 369" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="375" y="307" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="326.0" font-size="17" text-anchor="middle">（i）</text>
+  <rect x="375" y="350" width="97" height="38" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="423.5" y="369.0" font-size="17" text-anchor="middle">（6）</text>
+</g>
+</svg>

@@ -407,7 +407,7 @@ def collect_info(pages: list[Page], corpora: dict[str, dict]) -> SiteInfo:
         info.first_year = min(years)
         info.last_year = max(years)
     figures = json.loads(FIGURES_PATH.read_text(encoding="utf-8"))
-    info.figures = len(figures.get("entries", []))
+    info.figures = sum(entry["corpus"] == "textbook" for entry in figures.get("entries", []))
     info.updated_at = json.loads(CATALOG_PATH.read_text(encoding="utf-8")).get("updated_at", "")
     return info
 

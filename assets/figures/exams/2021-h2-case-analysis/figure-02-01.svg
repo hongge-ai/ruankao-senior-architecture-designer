@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="695" height="388" viewBox="0 0 695 388" role="img" aria-labelledby="title desc">
+<title id="title">预约挂号管理系统用例图</title>
+<desc id="desc">左侧参与者（1）分别与用例（3）、（4）、（5）、（6）、（7）、（8）相连。右侧参与者（2）分别与用例（3）、（9）、（10）、（11）、（12）相连。连接为普通关联线。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <path d="M96 179 L244 40" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="40" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="40" font-size="16" text-anchor="middle">（3）</text>
+  <path d="M96 179 L244 99" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="99" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="99" font-size="16" text-anchor="middle">（4）</text>
+  <path d="M96 179 L244 158" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="158" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="158" font-size="16" text-anchor="middle">（5）</text>
+  <path d="M96 179 L244 217" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="217" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="217" font-size="16" text-anchor="middle">（6）</text>
+  <path d="M96 179 L244 276" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="276" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="276" font-size="16" text-anchor="middle">（7）</text>
+  <path d="M96 179 L244 335" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="311" cy="335" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="311" y="335" font-size="16" text-anchor="middle">（8）</text>
+  <path d="M615 225 L554 173" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="487" cy="173" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="487" y="173" font-size="16" text-anchor="middle">（9）</text>
+  <path d="M615 225 L554 232" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="487" cy="232" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="487" y="232" font-size="16" text-anchor="middle">（10）</text>
+  <path d="M615 225 L554 291" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="487" cy="291" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="487" y="291" font-size="16" text-anchor="middle">（11）</text>
+  <path d="M615 225 L554 350" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="487" cy="350" rx="67" ry="22" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="487" y="350" font-size="16" text-anchor="middle">（12）</text>
+  <path d="M615 225 L596 142 L377 44" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <circle cx="80" cy="153" r="7" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M80 161 v32 m-16 -23 h32 m-16 23 l-13 17 m13 -17 l13 17" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="80" y="226" font-size="17" text-anchor="middle">（1）</text>
+  <circle cx="631" cy="199" r="7" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M631 207 v32 m-16 -23 h32 m-16 23 l-13 17 m13 -17 l13 17" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="631" y="272" font-size="17" text-anchor="middle">（2）</text>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="568" height="410" viewBox="0 0 568 410" role="img" aria-labelledby="title desc">
+<title id="title">电子商务网站的体系架构</title>
+<desc id="desc">从上到下标示表示层、业务逻辑层、数据访问层。表示层已画出 ASP .NET Web Forms 和用户界面处理。下方两层在题图留空。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <path d="M24 22 H544 M24 158 H544 M24 384 H544" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="107" y="89" font-size="17" text-anchor="middle">表示层</text>
+  <text x="107" y="210" font-size="17" text-anchor="middle">业务逻辑层</text>
+  <text x="107" y="327" font-size="17" text-anchor="middle">数据访问层</text>
+  <path d="M205 43 H509 M205 79 H509 M205 101 H509 M205 137 H509" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="356" y="61" font-size="17" text-anchor="middle">ASP .NET Web Forms</text>
+  <text x="356" y="119" font-size="17" text-anchor="middle">用户界面处理</text>
+</g>
+</svg>

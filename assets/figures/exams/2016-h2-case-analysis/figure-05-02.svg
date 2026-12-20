@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="906" height="295" viewBox="0 0 906 295" role="img" aria-labelledby="title desc">
+<title id="title">系统架构图</title>
+<desc id="desc">六列由左至右以箭头相连。第一列是可采用（1）框架和（2）框架的用户界面，下标（6）。第二列是 MVC 架构的（3），控制（4）与表现层的交互，采用（5）框架，下标（7）。第三列业务逻辑实现层，下标 Service层。第四列数据访问对象，下标 DAO。第五列通过实体关系映射 OR Mapping 由数据库得来的对象，下标（8）。第六列存放数据，下标（9）。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="12" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="76.0" y="90.5" font-size="14" text-anchor="middle"><tspan x="76.0" dy="0">用户界面，</tspan><tspan x="76.0" dy="19">可采用（1）</tspan><tspan x="76.0" dy="19">框架、（2）</tspan><tspan x="76.0" dy="19">框架</tspan></text>
+  <rect x="12" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="76.0" y="257.5" font-size="16" text-anchor="middle">（6）</text>
+  <path d="M140 119 H163" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="163" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="227.0" y="81.0" font-size="14" text-anchor="middle"><tspan x="227.0" dy="0">MVC架构的</tspan><tspan x="227.0" dy="19">（3），控制（4）</tspan><tspan x="227.0" dy="19">与表现层的</tspan><tspan x="227.0" dy="19">交互，采用</tspan><tspan x="227.0" dy="19">（5）框架</tspan></text>
+  <rect x="163" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="227.0" y="257.5" font-size="16" text-anchor="middle">（7）</text>
+  <path d="M291 119 H314" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="314" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="378.0" y="109.5" font-size="14" text-anchor="middle"><tspan x="378.0" dy="0">业务逻辑</tspan><tspan x="378.0" dy="19">实现层</tspan></text>
+  <rect x="314" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="378.0" y="257.5" font-size="16" text-anchor="middle">Service层</text>
+  <path d="M442 119 H465" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="465" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="529.0" y="109.5" font-size="14" text-anchor="middle"><tspan x="529.0" dy="0">数据访问</tspan><tspan x="529.0" dy="19">对象</tspan></text>
+  <rect x="465" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="529.0" y="257.5" font-size="16" text-anchor="middle">DAO</text>
+  <path d="M593 119 H616" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="616" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="680.0" y="90.5" font-size="14" text-anchor="middle"><tspan x="680.0" dy="0">通过实体关系</tspan><tspan x="680.0" dy="19">映射OR Mapping</tspan><tspan x="680.0" dy="19">由数据库得来</tspan><tspan x="680.0" dy="19">的对象</tspan></text>
+  <rect x="616" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="680.0" y="257.5" font-size="16" text-anchor="middle">（8）</text>
+  <path d="M744 119 H767" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="767" y="18" width="128" height="202" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="831.0" y="119.0" font-size="14" text-anchor="middle">存放数据</text>
+  <rect x="767" y="238" width="128" height="39" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="831.0" y="257.5" font-size="16" text-anchor="middle">（9）</text>
+</g>
+</svg>

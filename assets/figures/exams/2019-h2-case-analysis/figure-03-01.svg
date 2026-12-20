@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1065" height="710" viewBox="0 0 1065 710" role="img" aria-labelledby="title desc">
+<title id="title">飞行器系统功能组成图</title>
+<desc id="desc">任务级包含火控、显控、通信导航、雷达射频。飞行员与显控实线双向连接，地面指挥系统与通信导航虚线双向连接。飞行器总线向上接任务级，其下为平台功能管理、能源管理、推进管理、飞机传感器管理、飞控。功能组件从左到右和从上到下包括油测、环控、刹车、综合管理、配电管理、飞推综合、发动机调节、惯导、大气数据、L/G、防灭火、结构监测、电机控制、APU、启停控制、燃油控制及省略项。传感器总线向上连接，底部分组含温度、火警信号探测、发电机控制、泵/阀控制、点火线圈控制、转速、步进电机控制、流量、压力、位置及省略项。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="100" y="20" width="113" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="156.5" y="41.0" font-size="17" text-anchor="middle">飞行员</text>
+  <rect x="699" y="20" width="151" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="774.5" y="41.0" font-size="17" text-anchor="middle">地面指挥系统</text>
+  <path d="M213 41 H408 V98" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path stroke-dasharray="5 4" d="M537 98 V41 H699" fill="none" stroke="#243244" stroke-width="1.6" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <path d="M19 188 H1041 M19 536 H1041" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <text x="970" y="120" font-size="17" text-anchor="middle">飞行器任务级</text>
+  <text x="915" y="174" font-size="17" text-anchor="middle">飞行器总线</text>
+  <text x="970" y="239" font-size="17" text-anchor="middle">飞行器平台级</text>
+  <text x="970" y="313" font-size="17" text-anchor="middle">功能组件</text>
+  <text x="915" y="520" font-size="17" text-anchor="middle">传感器总线</text>
+  <text x="970" y="582" font-size="17" text-anchor="middle">传感器</text>
+  <polygon points="456,188 456,162 447,162 467,140 487,162 478,162 478,188" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <polygon points="456,536 456,511 447,511 467,489 487,511 478,511 478,536" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="212" y="98" width="129" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="276.5" y="119.0" font-size="17" text-anchor="middle">火控</text>
+  <rect x="341" y="98" width="129" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="405.5" y="119.0" font-size="17" text-anchor="middle">显控</text>
+  <rect x="470" y="98" width="129" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="534.5" y="119.0" font-size="17" text-anchor="middle">通信导航</text>
+  <rect x="599" y="98" width="129" height="42" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="663.5" y="119.0" font-size="17" text-anchor="middle">雷达射频</text>
+  <rect x="76" y="210" width="130" height="60" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="141.0" y="240.0" font-size="15" text-anchor="middle">平台功能管理</text>
+  <path d="M141.0 270 V286 M54 303 V286 H214 V303" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="280" y="210" width="130" height="60" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="345.0" y="240.0" font-size="15" text-anchor="middle">能源管理</text>
+  <path d="M345.0 270 V286 M295 303 V286 H375 V303" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="457" y="210" width="130" height="60" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="522.0" y="240.0" font-size="15" text-anchor="middle">推进管理</text>
+  <path d="M522.0 270 V286 M459 303 V286 H539 V303" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="625" y="210" width="130" height="60" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="690.0" y="240.0" font-size="15" text-anchor="middle">飞机传感器管理</text>
+  <path d="M690.0 270 V286 M619 303 V286 H700 V303" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="797" y="210" width="70" height="60" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="832.0" y="240.0" font-size="15" text-anchor="middle">飞控</text>
+  <path d="M832.0 270 V286 M779 303 V286 H859 V303" fill="none" stroke="#243244" stroke-width="1.6"/>
+  <rect x="15" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="53.5" y="329.0" font-size="14" text-anchor="middle">油测</text>
+  <rect x="95" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="133.5" y="329.0" font-size="14" text-anchor="middle">环控</text>
+  <rect x="175" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="213.5" y="329.0" font-size="14" text-anchor="middle">刹车</text>
+  <rect x="255" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="293.5" y="329.0" font-size="14" text-anchor="middle">综合管理</text>
+  <rect x="335" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="373.5" y="329.0" font-size="14" text-anchor="middle">配电管理</text>
+  <rect x="415" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="453.5" y="329.0" font-size="14" text-anchor="middle">飞推综合</text>
+  <rect x="495" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="533.5" y="319.5" font-size="14" text-anchor="middle"><tspan x="533.5" dy="0">发动机</tspan><tspan x="533.5" dy="19">调节</tspan></text>
+  <rect x="575" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="613.5" y="329.0" font-size="14" text-anchor="middle">惯导</text>
+  <rect x="655" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="693.5" y="329.0" font-size="14" text-anchor="middle">大气数据</text>
+  <rect x="735" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="773.5" y="329.0" font-size="14" text-anchor="middle">…</text>
+  <rect x="815" y="303" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="853.5" y="329.0" font-size="14" text-anchor="middle">…</text>
+  <rect x="15" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="53.5" y="393.0" font-size="14" text-anchor="middle">L/G</text>
+  <rect x="95" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="133.5" y="393.0" font-size="14" text-anchor="middle">防灭火</text>
+  <rect x="175" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="213.5" y="393.0" font-size="14" text-anchor="middle">结构监测</text>
+  <rect x="255" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="293.5" y="393.0" font-size="14" text-anchor="middle">电机控制</text>
+  <rect x="335" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="373.5" y="393.0" font-size="14" text-anchor="middle">APU</text>
+  <rect x="415" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="453.5" y="393.0" font-size="14" text-anchor="middle">启停控制</text>
+  <rect x="495" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="533.5" y="393.0" font-size="14" text-anchor="middle">…</text>
+  <rect x="575" y="367" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="613.5" y="393.0" font-size="14" text-anchor="middle">…</text>
+  <rect x="15" y="431" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="53.5" y="457.0" font-size="14" text-anchor="middle">…</text>
+  <rect x="255" y="431" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="293.5" y="457.0" font-size="14" text-anchor="middle">燃油控制</text>
+  <rect x="335" y="431" width="77" height="52" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="373.5" y="457.0" font-size="14" text-anchor="middle">…</text>
+  <ellipse cx="65" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="65" y="573" font-size="14" text-anchor="middle"><tspan x="65" dy="0">传感器/</tspan><tspan x="65" dy="19">温度</tspan></text>
+  <ellipse cx="174" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="174" y="573" font-size="14" text-anchor="middle"><tspan x="174" dy="0">火警信</tspan><tspan x="174" dy="19">号探测</tspan></text>
+  <ellipse cx="283" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="283" y="573" font-size="14" text-anchor="middle"><tspan x="283" dy="0">发电机</tspan><tspan x="283" dy="19">控制</tspan></text>
+  <ellipse cx="392" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="392" y="573" font-size="14" text-anchor="middle"><tspan x="392" dy="0">泵/阀</tspan><tspan x="392" dy="19">控制</tspan></text>
+  <ellipse cx="501" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="501" y="573" font-size="14" text-anchor="middle"><tspan x="501" dy="0">点火线</tspan><tspan x="501" dy="19">圈控制</tspan></text>
+  <ellipse cx="610" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="610" y="573" font-size="14" text-anchor="middle"><tspan x="610" dy="0">传感器/</tspan><tspan x="610" dy="19">转速</tspan></text>
+  <ellipse cx="719" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="719" y="573" font-size="14" text-anchor="middle"><tspan x="719" dy="0">步进电</tspan><tspan x="719" dy="19">机控制</tspan></text>
+  <ellipse cx="828" cy="582" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="828" y="582" font-size="14" text-anchor="middle">…</text>
+  <ellipse cx="65" cy="655" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="65" y="646" font-size="14" text-anchor="middle"><tspan x="65" dy="0">传感器/</tspan><tspan x="65" dy="19">流量</tspan></text>
+  <ellipse cx="174" cy="655" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="174" y="646" font-size="14" text-anchor="middle"><tspan x="174" dy="0">传感器/</tspan><tspan x="174" dy="19">压力</tspan></text>
+  <ellipse cx="283" cy="655" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="283" y="646" font-size="14" text-anchor="middle"><tspan x="283" dy="0">传感器/</tspan><tspan x="283" dy="19">位置</tspan></text>
+  <ellipse cx="392" cy="655" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="392" y="655" font-size="14" text-anchor="middle">…</text>
+  <ellipse cx="501" cy="655" rx="48" ry="31" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="501" y="655" font-size="14" text-anchor="middle">…</text>
+</g>
+</svg>

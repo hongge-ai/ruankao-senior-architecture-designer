@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="494" viewBox="0 0 932 494" role="img" aria-labelledby="title desc">
+<title id="title">GIS 平台数据处理与存储架构</title>
+<desc id="desc">三层自上而下为（1）、（2）、（3）。第（1）层 Client 经请求指向 REST API 与 Web页面的共同外框，共同外框向下指向第（2）层的任务外框。队列任务向原始数据入库、瓦片生成、矢量要素入库、元数据生成、索引构建分发。中层任务外框向下指向第（3）层的数据库外框。原始数据入库指向（4）和（5），瓦片生成指向（5）和（6），矢量要素入库和元数据生成指向 MongoDB，索引构建指向（7）。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="15" y="18" width="899" height="95" rx="14" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="869" y="65.5" font-size="18" text-anchor="middle">（1）</text>
+  <rect x="15" y="126" width="899" height="181" rx="14" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="869" y="216.5" font-size="18" text-anchor="middle">（2）</text>
+  <rect x="15" y="322" width="899" height="154" rx="14" fill="#fff" stroke="#243244" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text x="869" y="399.0" font-size="18" text-anchor="middle">（3）</text>
+  <rect x="38" y="44" width="114" height="41" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="95.0" y="64.5" font-size="17" text-anchor="middle">Client</text>
+  <path d="M152 65 H268" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="211" y="49" font-size="15" text-anchor="middle">请求</text>
+  <rect x="268" y="33" width="313" height="64" rx="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="280" y="44" width="135" height="41" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="347.5" y="64.5" font-size="17" text-anchor="middle">REST API</text>
+  <rect x="434" y="44" width="135" height="41" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="501.5" y="64.5" font-size="17" text-anchor="middle">Web页面</text>
+  <rect x="28" y="139" width="782" height="155" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="362" y="150" width="131" height="38" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="427.5" y="169.0" font-size="17" text-anchor="middle">队列任务</text>
+  <rect x="55" y="337" width="719" height="118" rx="18" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <path d="M427 188 L111 248" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="42" y="248" width="138" height="37" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="111.0" y="266.5" font-size="16" text-anchor="middle">原始数据入库</text>
+  <path d="M427 188 L264 248" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="195" y="248" width="138" height="37" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="264.0" y="266.5" font-size="16" text-anchor="middle">瓦片生成</text>
+  <path d="M427 188 L417 248" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="348" y="248" width="138" height="37" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="417.0" y="266.5" font-size="16" text-anchor="middle">矢量要素入库</text>
+  <path d="M427 188 L570 248" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="501" y="248" width="138" height="37" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="570.0" y="266.5" font-size="16" text-anchor="middle">元数据生成</text>
+  <path d="M427 188 L723 248" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="654" y="248" width="138" height="37" rx="6" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="723.0" y="266.5" font-size="16" text-anchor="middle">索引构建</text>
+  <path d="M68 364 V410 C68 421 154 421 154 410 V364 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="111.0" cy="364" rx="43.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="111.0" y="364" font-size="16" text-anchor="middle"></text>
+  <text x="111.0" y="392.0" font-size="17" text-anchor="middle"></text>
+  <text x="111" y="436" font-size="16" text-anchor="middle">（4）</text>
+  <path d="M204 364 V410 C204 421 290 421 290 410 V364 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="247.0" cy="364" rx="43.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="247.0" y="364" font-size="16" text-anchor="middle"></text>
+  <text x="247.0" y="392.0" font-size="17" text-anchor="middle"></text>
+  <text x="247" y="436" font-size="16" text-anchor="middle">（5）</text>
+  <path d="M340 364 V410 C340 421 426 421 426 410 V364 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="383.0" cy="364" rx="43.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="383.0" y="364" font-size="16" text-anchor="middle"></text>
+  <text x="383.0" y="392.0" font-size="17" text-anchor="middle"></text>
+  <text x="383" y="436" font-size="16" text-anchor="middle">（6）</text>
+  <path d="M476 364 V410 C476 421 562 421 562 410 V364 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="519.0" cy="364" rx="43.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="519.0" y="364" font-size="16" text-anchor="middle"></text>
+  <text x="519.0" y="392.0" font-size="17" text-anchor="middle"></text>
+  <text x="519" y="436" font-size="16" text-anchor="middle">MongoDB</text>
+  <path d="M612 364 V410 C612 421 698 421 698 410 V364 Z" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <ellipse cx="655.0" cy="364" rx="43.0" ry="8" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="655.0" y="364" font-size="16" text-anchor="middle"></text>
+  <text x="655.0" y="392.0" font-size="17" text-anchor="middle"></text>
+  <text x="655" y="436" font-size="16" text-anchor="middle">（7）</text>
+  <path d="M427 97 V139" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M426 294 V337" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M111 285 V356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M111 285 L247 356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M264 285 L247 356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M264 285 L383 356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M417 285 L519 356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M570 285 L526 357" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M723 285 L655 356" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+</svg>

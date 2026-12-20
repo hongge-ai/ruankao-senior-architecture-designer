@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="765" height="553" viewBox="0 0 765 553" role="img" aria-labelledby="title desc">
+<title id="title">系统故障检测和诊断原理</title>
+<desc id="desc">模块1内三个分区状态监控器各以虚线连接模块状态监控器。模块2只示出模块状态监控器。模块N内三个核状态监控器各以虚线连接模块状态监控器。三个模块的模块状态监控器分别向下连到网络交换模块。网络交换模块指向模块M内的系统状态监控器，该监控器以虚线指向系统监控设备。</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8 Z" fill="#243244"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="system-ui, Microsoft YaHei, sans-serif" fill="#172534" dominant-baseline="middle">
+  <rect x="20" y="18" width="210" height="270" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="125" y="41" font-size="17" text-anchor="middle">模块1</text>
+  <rect x="33" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="60.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="60.5" dy="0">分区</tspan><tspan x="60.5" dy="18">状态</tspan><tspan x="60.5" dy="18">监控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M60 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="98" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="125.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="125.5" dy="0">分区</tspan><tspan x="125.5" dy="18">状态</tspan><tspan x="125.5" dy="18">监控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M125 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="163" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="190.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="190.5" dy="0">分区</tspan><tspan x="190.5" dy="18">状态</tspan><tspan x="190.5" dy="18">监控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M190 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="33" y="218" width="184" height="49" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="125.0" y="242.5" font-size="16" text-anchor="middle">模块状态监控器</text>
+  <path d="M125 267 V330" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="268" y="18" width="210" height="270" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="373" y="41" font-size="17" text-anchor="middle">模块2</text>
+  <rect x="289" y="157" width="168" height="49" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="373.0" y="181.5" font-size="16" text-anchor="middle">模块状态监控器</text>
+  <path d="M373 206 V330" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="536" y="18" width="210" height="270" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="641" y="41" font-size="17" text-anchor="middle">模块N</text>
+  <rect x="549" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="576.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="576.5" dy="0">核状</tspan><tspan x="576.5" dy="18">态监</tspan><tspan x="576.5" dy="18">控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M576 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="614" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="641.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="641.5" dy="0">核状</tspan><tspan x="641.5" dy="18">态监</tspan><tspan x="641.5" dy="18">控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M641 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="679" y="62" width="55" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="706.5" y="103.5" font-size="13" text-anchor="middle"><tspan x="706.5" dy="0">核状</tspan><tspan x="706.5" dy="18">态监</tspan><tspan x="706.5" dy="18">控器</tspan></text>
+  <path stroke-dasharray="5 4" d="M706 181 V218" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="549" y="218" width="184" height="49" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="641.0" y="242.5" font-size="16" text-anchor="middle">模块状态监控器</text>
+  <path d="M641 267 V330" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="508" y="236" font-size="26" text-anchor="middle">…</text>
+  <rect x="20" y="330" width="726" height="45" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="383.0" y="352.5" font-size="17" text-anchor="middle">网络交换模块</text>
+  <rect x="20" y="410" width="324" height="119" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <rect x="37" y="427" width="288" height="44" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="181.0" y="449.0" font-size="17" text-anchor="middle">系统状态监控器</text>
+  <path d="M184 375 V427" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="184" y="504" font-size="17" text-anchor="middle">模块M</text>
+  <rect x="520" y="424" width="226" height="103" rx="0" fill="#fff" stroke="#243244" stroke-width="1.6"/>
+  <text x="633.0" y="475.5" font-size="17" text-anchor="middle">系统监控设备</text>
+  <path stroke-dasharray="5 4" d="M325 454 H520" fill="none" stroke="#243244" stroke-width="1.6" marker-end="url(#arrow)"/>
+</g>
+</svg>
