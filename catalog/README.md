@@ -6,10 +6,10 @@
 
 | 文件 | 内容 | 消费者 |
 |---|---|---|
-| [corpora.json](corpora.json) | 各语料（含 `study`）的目录归属、文档数量、来源 PDF 事实（页数、SHA-256、有无文本层） | `scripts/validate_knowledge_base.py`、将来的网页构建与 RAG 索引 |
+| [corpora.json](corpora.json) | 各语料（含 `study`）的目录归属、文档数量、来源 PDF 事实（页数、SHA-256、有无文本层） | `scripts/validate_knowledge_base.py`、站点与检索工具 |
 | [exams.json](exams.json) | 真题 manifest：36 份 canonical、90 份来源版本路径、17 组同名冲突映射 | 同上，另供人工核对 [历年真题总索引](../content/02-历年真题总索引.md) |
-| [errata.json](errata.json) | 勘误登记簿，逐条登记修订前写法、勘正写法（如可确定）、PDF 物理页、印刷页与核查记录 | `scripts/validate_knowledge_base.py`、人工复核 |
-| [figures.json](figures.json) | 图表登记簿，逐图关联正文图题锚点、复原 SVG 资产与核查记录 | `scripts/validate_knowledge_base.py`、人工复核 |
+| [errata.json](errata.json) | 勘误登记簿，逐条登记修订前写法、勘正写法（如可确定）、PDF 物理页、印刷页与定位依据 | `scripts/validate_knowledge_base.py`、人工复核 |
+| [figures.json](figures.json) | 图表登记簿，逐图关联正文图题锚点、复原 SVG 资产与定位依据 | `scripts/validate_knowledge_base.py`、人工复核 |
 
 ## 约定
 
@@ -21,9 +21,11 @@
 4. 改动语料规模（新增一年真题、补一章正文）时，**先改这里，再改正文和索引**，最后跑
    `uv run python scripts/validate_knowledge_base.py`。
 
-## 图表来源定位
+## 登记与来源定位
 
-PDF 底本用 `physical_page` 记录从 1 起算的物理页，可同时记录 `printed_page`。真题使用无页码的公开题页时，以 `source_url` 登记 HTTPS 题页地址，具体题号、图号及核对范围写入 `record`。
+语料、图表和勘误使用 schema 2，真题使用 schema 4。所有教材节都检查同父标题重号。勘误和图表在条目内用 note 保存判断依据与限制。每个 SVG 必须登记，并由对应正文引用。
+
+PDF 底本用 `physical_page` 记录从 1 起算的物理页，可同时记录 `printed_page`。真题使用无页码的公开题页时，以 `source_url` 登记 HTTPS 题页地址，具体题号、图号及核对范围写入 `note`。
 
 ## 学习手册语料
 

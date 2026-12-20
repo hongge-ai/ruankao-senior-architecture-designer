@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import errno
 import re
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -78,11 +79,23 @@ def check_home_and_search(page: Page, base_url: str) -> None:
     expect(notice.get_by_role("link", name="官方模拟练习公告")).to_have_attribute("href", EXAM_SIMULATION_URL)
 
 
+def preview_server() -> ThreadingHTTPServer:
+    # Some hosts allocate ephemeral ports blocked by Chromium (e.g. 1720).
+    handler = partial(PreviewHandler, directory=BUILD_ROOT / "site")
+    for port in range(49152, 65536):
+        try:
+            return ThreadingHTTPServer(("127.0.0.1", port), handler)
+        except OSError as exc:
+            if exc.errno != errno.EADDRINUSE:
+                raise
+    raise OSError("No local preview port available")
+
+
 def main() -> int:
     root = BUILD_ROOT / "site"
     if not (root / "index.html").is_file():
         raise SystemExit("Build the site before running this check.")
-    with ThreadingHTTPServer(("127.0.0.1", 0), partial(PreviewHandler, directory=root)) as server:
+    with preview_server() as server:
         Thread(target=server.serve_forever, daemon=True).start()
         base_url = f"http://127.0.0.1:{server.server_port}/"
         try:

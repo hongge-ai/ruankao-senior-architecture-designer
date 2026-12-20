@@ -710,7 +710,7 @@ def main() -> int:
     )
 
     print(f"pages: {len(pages)}")
-    print(f"assets: {sum(1 for _ in (DOCS_ROOT / 'assets').rglob('*'))}")
+    print(f"assets: {sum(path.is_file() for path in (DOCS_ROOT / 'assets').rglob('*'))}")
     print(f"config: {CONFIG_PATH.relative_to(ROOT)}")
     if WARNINGS:
         print(f"warnings: {len(WARNINGS)}")
