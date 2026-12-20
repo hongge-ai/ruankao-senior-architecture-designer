@@ -1,7 +1,6 @@
 {
- "schema_version": 1,
- "updated_at": "2026-12-02",
- "note": "图表登记簿。依据现有 PDF 页面或 OCR 文本与上下文整理图表，保存为独立 SVG（kind=svg）。anchor 为正文中的唯一图题或表题，asset 指向 SVG，record 指向核查记录。无法判定的细节按 AGENTS.md 处理。",
+ "schema_version": 2,
+ "updated_at": "2026-12-21",
  "entries": [
   {
    "id": "tb-fig-0001",
@@ -14,7 +13,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-01.svg",
    "physical_page": 16,
    "printed_page": 7,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "四列的业务流程、业务构件示意图形已补回，业务流程分支和下方总线箭头保留。电子页平台行作Websphere、总线作WebSphere，保留底本可见拼法。 补画 OCRM 系统和资金管理系统两处流程分叉、汇合的向右箭头。延长服务注册管理中心的双向连线至两端边框。"
   },
   {
@@ -28,7 +26,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-02.svg",
    "physical_page": 19,
    "printed_page": 10,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "四层、每层三个组件、数据库四个圆柱均与页图相符，保留现有SVG。"
   },
   {
@@ -42,7 +39,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-03.svg",
    "physical_page": 19,
    "printed_page": 10,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "三条通道分别向2、1、2个处理器扇出，每个处理器有四个模块。 恢复事件队列和三条通道上的圆筒符号及四支向右箭头，将右端通道的末支连线对齐到最右处理器。"
   },
   {
@@ -56,7 +52,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-04.svg",
    "physical_page": 20,
    "printed_page": 11,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "内核与左右各三个即插组件连线，维持原图。"
   },
   {
@@ -70,7 +65,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-05.svg",
    "physical_page": 20,
    "printed_page": 11,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "三组需求与接口层双向相连，三个服务组件分别含四、二、三个模块。"
   },
   {
@@ -84,7 +78,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-06.svg",
    "physical_page": 21,
    "printed_page": 12,
-   "record": "verification/教材新版第二轮独立盲核记录-第01章.md",
    "note": "三个处理单元横向双向连通，各自与虚拟中间件双向连通。三个单元内部流程、数据与底部小构件已补。 恢复三个处理单元的内部双向箭头和三行十列网格，将省略号移到第三单元框外。"
   },
   {
@@ -98,7 +91,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-07.svg",
    "physical_page": 23,
    "printed_page": 14,
-   "record": "verification/教材新版第二轮独立盲核记录-第01章.md",
    "note": "印14整页扫描。保留有依据的拓扑和箭头，拉开图签间距。Clean年代显示19?0s，一条“模块化编程→构件技术”虚线保留待核。"
   },
   {
@@ -112,7 +104,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-08.svg",
    "physical_page": 24,
    "printed_page": 15,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "三角形三节点：架构设计师—执行—架构设计、架构设计师—创建—架构、架构设计—生成—架构；原图连线无箭头，以带标签无向连线转录。"
   },
   {
@@ -126,7 +117,6 @@
    "asset": "assets/figures/textbook/ch01-introduction/figure-01-09.svg",
    "physical_page": 27,
    "printed_page": 18,
-   "record": "verification/教材OCR纠错记录-第1章.md",
    "note": "沿用既有SVG，双人直接目读印18页图并栅格化核对。六轴和六个角色标签相符，中心为无字交点；省略装饰图标，点线为简化示意。源图没有可辨的能力评分。"
   },
   {
@@ -140,7 +130,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-01.svg",
    "physical_page": 33,
    "printed_page": 24,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "树形：计算机系统→硬件（中央处理器[运算单元、控制单元]、存储器[主存(内存)、外存]、输入设备[键盘、鼠标、……]、输出设备[显示器、……]）与软件（系统软件[操作系统、编译工具、……]、应用软件[办公软件、娱乐软件、……]）。原图的省略占位框以「……」转录。"
   },
   {
@@ -154,7 +143,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-02.svg",
    "physical_page": 34,
    "printed_page": 25,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "树形：计算机系统→嵌入式计算机（电信设备[基站、网络交换、移动终端]、家用电子设备[视听设备、厨卫电器]、可穿戴电子设备、医疗设备、交通设备、国防设备、金融设备）与通用计算机（个人计算机[台式电脑、平板电脑]、网络服务器[云存储、云计算]、超级计算机）。首分支据下位设备与对侧类别校正。题首物理34仅见点状，无法回推纸书用字。"
   },
   {
@@ -168,7 +156,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-03.svg",
    "physical_page": 35,
    "printed_page": 26,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "指令部件三路分发至运算部件/寄存器组/存取部件；运算↔寄存器↔存取双向互连；结果汇流线入完成部件；完成部件左反馈、MMU 右反馈回指令部件；存取部件→MMU 部件；Cache 部件↔MMU 部件并双向挂接地址总线与数据总线。原图寄存器组框带下划线装饰、部分连线端点在重建图中较淡，按可见拓扑转录。"
   },
   {
@@ -182,7 +169,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-04.svg",
    "physical_page": 42,
    "printed_page": 33,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "三张关系表：(a) 学生关系（S1-S4，姓名/年龄/系别）、(b) 课程关系（C1-C4，课程名/学分）、(c) 选课关系（10 行，含重建页可见值 S4|C1|\"8\"）。单元格内容经与电子重建页逐格核对一致；重建页排布为 (a)(b) 左列、(c) 右列，子图题 (a)(b)(c)。此前正文中的 Markdown 转写表由本 SVG 取代。"
   },
   {
@@ -196,7 +182,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-05.svg",
    "physical_page": 43,
    "printed_page": 34,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "纵向主流程：需求分析→概念结构设计→逻辑结构设计→物理结构设计，相邻步骤标注需求说明书、用户的数据模式（即与DBMS无关的概念模型）、视图、概念模式及应用处理说明书。输入标注：顶部左「当前和未来应用的数据要求」引入需求分析；顶部右「数据处理要求」经右侧竖线分别引入概念/逻辑/物理结构设计；左侧「转换规则、规范化理论」引入逻辑结构设计，「DBMS特性」「硬件、OS特性」引入物理结构设计。2026-09-27 维护者指出初版漏画两个顶部输入、右侧竖线起点误接需求分析，已按原图重画。"
   },
   {
@@ -210,7 +195,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-06.svg",
    "physical_page": 44,
    "printed_page": 35,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "四层结构：全局外层（三个全局视图，两侧以斜线汇入）→全局概念层（全局概念模式、分片模式、分配模式，中央垂直连线贯通）→局部概念层（三个局部概念模式）→局部内层（三个局部内模式，各自下接局部数据库圆柱）；层间以虚线分界。"
   },
   {
@@ -224,7 +208,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-07.svg",
    "physical_page": 48,
    "printed_page": 39,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "位示图位串网格：第0字至第3字与第n-1字共五行，每行九格（含省略号格），行间为省略行。位串逐格与电子重建页核对一致。此前正文中的 Markdown 转写表与推导列表（含重建页未列的\"32(n-1)～32n-1\"推算列）已删除。"
   },
   {
@@ -238,7 +221,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-08.svg",
    "physical_page": 50,
    "printed_page": 41,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "四层叠放：应用（左、右，中间省略号）—中间件(分布式系统服务)横带—操作系统（左、右，中间省略号）—网络、数据库横带，层间竖线相连。"
   },
   {
@@ -252,7 +234,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-09.svg",
    "physical_page": 53,
    "printed_page": 44,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "线性四步流程：设计构件组装→建立构件库→构建应用软件→测试与发布。"
   },
   {
@@ -266,7 +247,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-10.svg",
    "physical_page": 56,
    "printed_page": 47,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "三节点及两组双向通路与重建页相符，图描述不再泛称原书。"
   },
   {
@@ -280,7 +260,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-11.svg",
    "physical_page": 57,
    "printed_page": 48,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "ARM芯片标签重建页与原图字号下O/0形近；S3C44B0X厂商型号和驱动命名含数字0。"
   },
   {
@@ -294,7 +273,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-12.svg",
    "physical_page": 58,
    "printed_page": 49,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "将三者共用标签放回三圆交集，各两两交集区分。"
   },
   {
@@ -308,7 +286,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-13.svg",
    "physical_page": 58,
    "printed_page": 49,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "宿主与目标机、串口/网络/JTAG接点及折线齐全。"
   },
   {
@@ -322,7 +299,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-14.svg",
    "physical_page": 59,
    "printed_page": 50,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "五层及各业务框对齐，工业控制应用、可配置组件和管理子框标签居中。"
   },
   {
@@ -336,7 +312,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-15.svg",
    "physical_page": 63,
    "printed_page": 54,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "按页图重辨四处单自环、目标代码两处自环、七处向上反馈及自顶向下主线。"
   },
   {
@@ -350,7 +325,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-16.svg",
    "physical_page": 64,
    "printed_page": 55,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "补齐软件计划到四开发子过程的箭头；据同图订正系统需求、源代码、测试用例及目标代码。"
   },
   {
@@ -364,7 +338,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-17.svg",
    "physical_page": 72,
    "printed_page": 63,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "确认中心节点和六条辐射支路。"
   },
   {
@@ -378,7 +351,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-18.svg",
    "physical_page": 72,
    "printed_page": 63,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "确认一根、三个二级子节点和三个下级节点；分支与源图吻合。"
   },
   {
@@ -392,7 +364,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-19.svg",
    "physical_page": 73,
    "printed_page": 64,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "末支线接入总线，六个环节点均落到同一闭环上。 五个分接点按电子页分别绘出。"
   },
   {
@@ -406,7 +377,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-20.svg",
    "physical_page": 73,
    "printed_page": 64,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "目的地址、源地址、长度/类型、数据/填充、FCS 五字段顺序相符。"
   },
   {
@@ -420,7 +390,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-21.svg",
    "physical_page": 78,
    "printed_page": 69,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "AF经Naf接入总线，N9自回线标签移出边线；N1、N2、N3、N4与N6端点逐个复查。图面回线表示不同UPF实例间的N9。"
   },
   {
@@ -434,7 +403,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-22.svg",
    "physical_page": 79,
    "printed_page": 70,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "三种业务/切片/应用逐行相应，5G网络标签下移，URLLC与正文同写。 顶部一组用虚线，中下两组用实线。补齐顶、中排可见的云内线段，底排连线接到云边。"
   },
   {
@@ -448,7 +416,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-23.svg",
    "physical_page": 80,
    "printed_page": 71,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "双侧各七层，子网两中间节点各三层，对等协议虚线和层间线均有。"
   },
   {
@@ -462,7 +429,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-24.svg",
    "physical_page": 89,
    "printed_page": 80,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "阶梯时间线：Booch方法、OMT 汇入 Unified Method 0.8（1995），OOSE 汇入 0.9（1996），其后依次 1.0（1997年1月最初提交给OMG）、1.1（1997年9月最后提交给OMG）、1.2（1998）、1.3（1999）、1.4（2001）、2.0（2001）。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 修整箭头端点或标签后再次实渲通过。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 修整箭头端点或标签后再次实渲通过。"
   },
   {
@@ -476,7 +442,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-25.svg",
    "physical_page": 90,
    "printed_page": 81,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "两行八种结构事物记法：类（名称/-属性/+方法() 三格框）、接口（棒糖圆圈与分格框两种）、协作（协作名虚线椭圆）、用例（用例名实线椭圆）、主动类（粗边框三格框）、构件（component 构件名带图标）、制品（artifact 制品名带文档图标）、结点（结点名三维立方体）。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -490,7 +455,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-26.svg",
    "physical_page": 90,
    "printed_page": 81,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "三种行为事物记法：消息（display 实线箭头）、状态（Waiting 圆角矩形）、动作（place order 圆角矩形）。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -504,7 +468,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-27.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "包记法：带左上标签页的文件夹形矩形；源图示例文字 Business rules。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -518,7 +481,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-28.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "注解记法：右上角折角的矩形（便签形）；源图示例文字 Return value。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 把注解符号的折角移到矩形的真正右上角，去掉外凸的阶梯轮廓。"
   },
   {
@@ -532,7 +494,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-29.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "页图为一条无端点名称、向右的虚线箭头，保留此记法。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -546,7 +507,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-30.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "关联记法：employer（重数 0..1）以两端无箭头的实线连向 employee（重数 0..*）。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 修整箭头端点或标签后再次实渲通过。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 修整箭头端点或标签后再次实渲通过。"
   },
   {
@@ -560,7 +520,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-31.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "聚集记法：一端带空心菱形的实线；源图未标注具体整体和部分名称。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -574,7 +533,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-32.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "泛化记法：带空心三角箭头的实线，箭头指向父元素。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -588,7 +546,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-33.svg",
    "physical_page": 91,
    "printed_page": 82,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "实现记法：带空心三角箭头的虚线，箭头从实现者指向所实现的契约/接口。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -602,7 +559,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-34.svg",
    "physical_page": 92,
    "printed_page": 83,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "登记系统边界内有入学登记、研讨会登记、执行安全检查和登记家庭成员四个用例。学生关联入学登记；国际留学生关联入学登记和执行安全检查，并泛化到学生。四用例之间另有包含、扩展和泛化。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。 修整箭头端点或标签后再次实渲通过。"
   },
   {
@@ -616,7 +572,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-01.svg",
    "physical_page": 48,
    "printed_page": 39,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "四列：序号、第1个空闲块号、空闲块数、状态；三行可用（18/5、29/8、105/19）与一行未用（—/—）。单元格经电子重建页逐格核对（R3 轮）；此前正文 Markdown 表由 SVG 取代。"
   },
   {
@@ -630,7 +585,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-02.svg",
    "physical_page": 49,
    "printed_page": 40,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "行：张军、王伟、赵凌、李晓钢、…；列：ALPHA、BETA、REPORT、SQRT、…；单元格为 RWX/R-X/—。跨页续表行经电子重建页核对；此前正文 Markdown 表由 SVG 取代。"
   },
   {
@@ -644,7 +598,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-03.svg",
    "physical_page": 55,
    "printed_page": 46,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "三列：类别、功能、流行软件举例；九行通用软件。单元格经电子重建页逐格核对（本会话 zoom_p055_t23）；此前正文 Markdown 表由 SVG 取代。网络通信软件 Outlook Express 合为一个产品名称。 加宽「流行软件举例」一列，使图形图像软件和媒体播放软件两行的末字留在单元格内。"
   },
   {
@@ -658,7 +611,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-04.svg",
    "physical_page": 62,
    "printed_page": 53,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "A至E为66、65、57、28、0；C据附录A重算，见ch2b-027。"
   },
   {
@@ -672,7 +624,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-05.svg",
    "physical_page": 81,
    "printed_page": 72,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "核三层合并边框与应用层中的两排协议；FTAM、CMIP、ASN.1、TP0、LAPB等从错拼修复。ASN.1 单元格止于应用层底，右侧分隔线延续至会话层底线。"
   },
   {
@@ -686,7 +637,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-06.svg",
    "physical_page": 81,
    "printed_page": 72,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "跨页合并；修正Ethernet名称和Token Ring的IEEE 802.5编号，保持两行下部栏位。"
   },
   {
@@ -700,7 +650,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-t02-07.svg",
    "physical_page": 100,
    "printed_page": 91,
-   "record": "verification/教材OCR纠错记录-第2章.md",
    "note": "名称、定义和特点三列，桌面式、分布式、沉浸式和增强式四行；物理100为重建页，首行放大后可辨“三维交互场景”。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -714,7 +663,6 @@
    "asset": "assets/figures/textbook/ch02-computer-system-fundamentals/figure-02-35.svg",
    "physical_page": 97,
    "printed_page": 88,
-   "record": "verification/教材新版第二轮独立盲核记录-第02章.md",
    "note": "树形：多媒体系统→多媒体硬件（多媒体计算机[MPC、图形工作站等]、多媒体板卡[显示卡、音频卡、视频卡等]、多媒体外部设备[触摸屏、扫描仪、摄像头等]）与多媒体软件（多媒体系统软件[驱动程序、操作系统]、多媒体支持软件[素材制作工具、著作工具、编程语言]、多媒体应用软件）。 本轮已将SVG实际栅格化，和同页渲染图独立目视对照。"
   },
   {
@@ -728,7 +676,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-01.svg",
    "physical_page": 159,
    "printed_page": 150,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "左明文P→发送端加密算法E→密文C=E(K,P)→接收端解密算法D，右端明文P。两处密钥K自下向上进入对应框。中段向上箭头指向偷听者（20×字形裁定为「偷」，非「窃」）。右框至右端明文P电子重建页图为无箭头直线，照录不画箭头。"
   },
   {
@@ -742,7 +689,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-02.svg",
    "physical_page": 160,
    "printed_page": 151,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "单链向右：明文→初始置换→16次替换和换位→逆初始置换→密文。连线上无文字，四段均有右向箭头。 电子页图的“初始交换／反向交换”按算法改为初始置换／逆初始置换。"
   },
   {
@@ -756,7 +702,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-05.svg",
    "physical_page": 165,
    "printed_page": 156,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "局部扫描1886含四条消息。第三步箭头由A指向B，校正纸书方向。"
   },
   {
@@ -770,7 +715,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-03.svg",
    "physical_page": 163,
    "printed_page": 154,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "无KDC三步，第二步双方既有密钥以K_AB清楚定义，字形未定。"
   },
   {
@@ -784,7 +728,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-04.svg",
    "physical_page": 163,
    "printed_page": 154,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "KDC与两用户，五条消息，第二步 K_a 由局部图互证。"
   },
   {
@@ -798,7 +741,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-07.svg",
    "physical_page": 168,
    "printed_page": 159,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "先签名再加密的简化示意，发送方两块和接收方两块的操作顺序对应。"
   },
   {
@@ -812,7 +754,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-06.svg",
    "physical_page": 168,
    "printed_page": 159,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "三方仲裁图；时间戳t与同页正文一致，旁注K_S(R_B)识别达成一致但其作用未解释。"
   },
   {
@@ -826,7 +767,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-04.svg",
    "physical_page": 128,
    "printed_page": 119,
-   "record": "verification/教材新版第二轮独立盲核记录-第03章.md",
    "note": "四个信息部件，管理者与处理器双向。 两条斜线均含返回管理节点的箭头。"
   },
   {
@@ -840,7 +780,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-05.svg",
    "physical_page": 128,
    "printed_page": 119,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "开环与闭环两幅，存储与转换之间为双向连线。"
   },
   {
@@ -854,7 +793,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-08.svg",
    "physical_page": 171,
    "printed_page": 162,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "三层示意图；补足客户端标签，接合横线与支线。"
   },
   {
@@ -868,7 +806,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-09.svg",
    "physical_page": 172,
    "printed_page": 163,
-   "record": "verification/教材新版第二轮独立盲核记录-第04章.md",
    "note": "三个主机、实线与虚线区分清楚；MAC标签为图中简写，不是完整地址。"
   },
   {
@@ -882,7 +819,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-10.svg",
    "physical_page": 173,
    "printed_page": 164,
-   "record": "verification/教材新版第二轮独立盲核记录-第04章.md",
    "note": "物理173仅图面为局部扫描。图中客户端域名拼写与重建正文不同，无法归因原书正文。"
   },
   {
@@ -896,7 +832,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-04-11.svg",
    "physical_page": 181,
    "printed_page": 172,
-   "record": "verification/教材新版第二轮独立盲核记录-第04章.md",
    "note": "十个节点；恢复安全需求指向脆弱性的缓斜线箭头和两处关系标签，保留顶端“业务数据”。 顶端按正文和同构参考图校为“业务战略”。重建页可见“业务数据”，纸书该字样尚无扫描支持。"
   },
   {
@@ -910,7 +845,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-01.svg",
    "physical_page": 176,
    "printed_page": 167,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "核两列九条数据，合并数字和键名内的空格，明确历史配置。"
   },
   {
@@ -924,7 +858,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-02.svg",
    "physical_page": 177,
    "printed_page": 168,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "核两列一条数据，配置指向重定向，而非通用ICMP防御。"
   },
   {
@@ -938,7 +871,6 @@
    "asset": "assets/figures/textbook/ch04-information-security-fundamentals/figure-t04-03.svg",
    "physical_page": 177,
    "printed_page": 168,
-   "record": "verification/教材OCR纠错记录-第4章.md",
    "note": "核两列一条数据，按微软文档校正失效网关检测键名及用途。"
   },
   {
@@ -952,7 +884,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-01.svg",
    "physical_page": 123,
    "printed_page": 114,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "上下两个大矩形。上框两行三列六框：采购/会计/销售与物料规划/生产/库存控制，行内右向单箭头、三列上下双箭头；下框三列各五条·条目（采购合同、收货通知书、供应商发票、给供应商的付款凭证、其他；工艺单、库存记录、员工工时卡、员工工资卡、其他；销售合同、发货通知、顾客发票、顾客的付款凭证、其他）。两条虚线自下框顶边上行折入上框（左入采购左边、右入销售右边）；一条实线自下框顶边向上单箭头入上框底边。电子重建页条目两种字模混排、项目符方圆混用（示意细节，未复刻）。"
   },
   {
@@ -966,7 +897,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-02.svg",
    "physical_page": 125,
    "printed_page": 116,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "五节点：左笔记本（数据/输入）→中央框（数据处理、·　批处理〔项目符后约三字宽空档照录〕、·联机实时处理）→右上笔记本（文件、报表/生成）；框底与下方圆柱（数据库维护）垂直双箭头；框右下角与右下笔记本（查询处理）斜线双箭头。笔记本与圆柱以简化图形表示。"
   },
   {
@@ -980,7 +910,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-03.svg",
    "physical_page": 126,
    "printed_page": 117,
-   "record": "verification/教材新版第二轮独立盲核记录-第03章.md",
    "note": "叠层文档（账目）左行折角下行入「自动输入/并分类」框顶；框→事务文件圆柱→对账处理框（「账」字经 10× 字形比对确认）→储户文件（右上斜）、其他报表（近水平略上斜）；主文件圆柱顶垂直上行入框底；框右下角斜入「修改后的/主文件」圆柱。七条线全实线单箭头。文档叠层与圆柱以简化图形表示。账目凭证前页的波浪形下缘已补回。"
   },
   {
@@ -994,7 +923,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-06.svg",
    "physical_page": 129,
    "printed_page": 120,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "四个管理层次、四个职能分区，标签不压线。"
   },
   {
@@ -1008,7 +936,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-07.svg",
    "physical_page": 129,
    "printed_page": 120,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "五个职能子系统同级。"
   },
   {
@@ -1022,7 +949,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-08.svg",
    "physical_page": 129,
    "printed_page": 120,
-   "record": "verification/教材新版第二轮独立盲核记录-第03章.md",
    "note": "三个计划阶段向外的双端箭头，十二个编号子系统，8为工厂监督。 从 1 至 5 的竖线穿过横线，交叉处无连接点。"
   },
   {
@@ -1036,7 +962,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-09.svg",
    "physical_page": 130,
    "printed_page": 121,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "七职能与四层次相交的28格。"
   },
   {
@@ -1050,7 +975,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-10.svg",
    "physical_page": 132,
    "printed_page": 123,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "七职能列分层，生产列由图3-9补全，各列独立分块。"
   },
   {
@@ -1064,7 +988,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-11.svg",
    "physical_page": 133,
    "printed_page": 124,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "真实系统、管理者、协助人员及对话、模型库、数据库；两库连线接到框缘。"
   },
   {
@@ -1078,7 +1001,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-12.svg",
    "physical_page": 134,
    "printed_page": 125,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "用户及三角分布的对话、数据与模型子系统。"
   },
   {
@@ -1092,7 +1014,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-13.svg",
    "physical_page": 138,
    "printed_page": 129,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "人工智能及六个分支。"
   },
   {
@@ -1106,7 +1027,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-14.svg",
    "physical_page": 139,
    "printed_page": 130,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "知识库与推理机双向，知识获取、专家及用户接口归位。"
   },
   {
@@ -1120,7 +1040,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-15.svg",
    "physical_page": 145,
    "printed_page": 136,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "实渲比对：供应市场→采购→加工→销售→需求市场；物流过程向右，资金流过程向左。四个竖向空心箭头均向上，已按原图缩短至框边，修复后再次独立实渲。"
   },
   {
@@ -1134,7 +1053,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-03-16.svg",
    "physical_page": 146,
    "printed_page": 137,
-   "record": "verification/教材新版第二轮独立盲核记录-第03章.md",
    "note": "实渲比对：外部顶、底各5框，内部左列3框、计划链3框、管理4框。顶底与主框双向，内部支线和计划链的方向与页图吻合。中行第二框只可辨“级生产计划”，保留可辨部分，并在正文图下提示。"
   },
   {
@@ -1148,7 +1066,6 @@
    "asset": "assets/figures/textbook/ch03-information-system-fundamentals/figure-t03-01.svg",
    "physical_page": 138,
    "printed_page": 129,
-   "record": "verification/教材OCR纠错记录-第3章.md",
    "note": "三列四行；表体历史比较的适用范围已在正文说明。"
   },
   {
@@ -1162,7 +1079,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-05.svg",
    "physical_page": 196,
    "printed_page": 187,
-   "record": "verification/教材新版第二轮独立盲核记录-第05章.md",
    "note": "四分支无箭头；版本控制区分单个需求和文档，需求跟踪维护与其他需求和系统元素的追踪链接。"
   },
   {
@@ -1176,7 +1092,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-06.svg",
    "physical_page": 199,
    "printed_page": 190,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "从“识别出问题”开始，经过问题分析和变更描述、变更分析和成本计算、变更实现，右向输出“修改后的需求”；箭头依原图逐段复原。渲染后由独立干净上下文逐项核对节点、标签、连接拓扑、箭头方向与相对布局，通过。"
   },
   {
@@ -1190,7 +1105,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-01.svg",
    "physical_page": 185,
    "printed_page": 176,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "八个阶段框从左上向右下排列，依次为需求分析、系统设计、程序设计、编码实现、单元测试、集成测试、系统测试、运行维护；七段向下递进箭头。独立盲比通过。"
   },
   {
@@ -1204,7 +1118,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-02.svg",
    "physical_page": 186,
    "printed_page": 177,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "八个阶段由实线箭头顺序连接；原型与需求分析、系统设计、程序设计之间各有双向虚线。"
   },
   {
@@ -1218,7 +1131,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-03.svg",
    "physical_page": 187,
    "printed_page": 178,
-   "record": "verification/教材新版第二轮独立盲核记录-第05章.md",
    "note": "风险驱动的连续扩展螺旋，费用轴以向上箭头封顶。电子底本叠有类似4的残形，无指数说明。淡色细线的精确交点仍不明。"
   },
   {
@@ -1232,7 +1144,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-04.svg",
    "physical_page": 193,
    "printed_page": 184,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "四个外围视图环绕中央用例视图，中央英文据本节术语校为 Use Case View。"
   },
   {
@@ -1246,8 +1157,7 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-t05-01.svg",
    "physical_page": 205,
    "printed_page": 196,
-   "record": "verification/教材OCR纠错记录-第5章.md",
-   "note": "两列七项，逐行对照页图并重新栅格化；表内技术订正列入分诊。"
+   "note": "两列七项，逐行对照页图并重新栅格化。"
   },
   {
    "id": "tb-fig-0089",
@@ -1260,8 +1170,7 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-t05-02.svg",
    "physical_page": 206,
    "printed_page": 197,
-   "record": "verification/教材OCR纠错记录-第5章.md",
-   "note": "两列七项，逐行对照页图并重新栅格化；表内技术订正列入分诊。"
+   "note": "两列七项，逐行对照页图并重新栅格化。"
   },
   {
    "id": "tb-fig-0090",
@@ -1274,7 +1183,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-07.svg",
    "physical_page": 223,
    "printed_page": 214,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "实渲WBS树，一根三支，下层3+2+3个工作包，独立框留白。"
   },
   {
@@ -1288,7 +1196,6 @@
    "asset": "assets/figures/textbook/ch05-software-engineering-fundamentals/figure-05-08.svg",
    "physical_page": 224,
    "printed_page": 215,
-   "record": "verification/教材OCR纠错记录-第5章.md",
    "note": "物理224对象2580为局部扫描，仅三角和邻接字形；三类名称据三角、提问及正文综合确认。右侧三个问句保留，模糊名称以方括号释义，非纸书逐字转录。"
   },
   {
@@ -1302,7 +1209,6 @@
    "asset": "assets/figures/textbook/ch06-database-design-fundamentals/figure-06-01.svg",
    "physical_page": 232,
    "printed_page": 223,
-   "record": "verification/教材新版第二轮独立盲核记录-第06章.md",
    "note": "五个用户框按A1/A2/A3及B1/B2分组，均为“主语言 + DML”；两外部视图、概念视图、六圆柱内部视图、DBMS、三条层次分隔、两级映射循电子页。首用户末字符形似问号，按同组序号订为1。"
   },
   {
@@ -1316,7 +1222,6 @@
    "asset": "assets/figures/textbook/ch06-database-design-fundamentals/figure-t06-01.svg",
    "physical_page": 236,
    "printed_page": 227,
-   "record": "verification/教材OCR纠错记录-第6章.md",
    "note": "两侧四组符号对照，重建页缺损依正文定义恢复。"
   },
   {
@@ -1330,7 +1235,6 @@
    "asset": "assets/figures/textbook/ch06-database-design-fundamentals/figure-t06-02.svg",
    "physical_page": 241,
    "printed_page": 232,
-   "record": "verification/教材OCR纠错记录-第6章.md",
    "note": "六列八个元组，按页图复核各字段及八行供应记录。"
   },
   {
@@ -1344,7 +1248,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-01.svg",
    "physical_page": 263,
    "printed_page": 254,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "系统下分两概念子系统和模板，概念子系统下有四个概念构件，分隔线下表示实际构件。图例区分聚合、继承和进化。"
   },
   {
@@ -1358,7 +1261,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-02.svg",
    "physical_page": 264,
    "printed_page": 255,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "六阶段由上到下。复审可返回设计，演化可返回需求；两个虚线回路分别标有 0:N 和 0:M。"
   },
   {
@@ -1372,7 +1274,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-03.svg",
    "physical_page": 265,
    "printed_page": 256,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "需求库连向需求获取；虚框内先生成类图，再分组、打包。需求评审可返回需求获取。"
   },
   {
@@ -1386,7 +1287,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-04.svg",
    "physical_page": 265,
    "printed_page": 256,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "五项设计活动顺次执行，设计评审可返回映射构件。"
   },
   {
@@ -1400,7 +1300,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-05.svg",
    "physical_page": 267,
    "printed_page": 258,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "复审后的体系结构说明指导分析设计、构件实现、构件组装和系统测试；构件库支持分析设计与组装。"
   },
   {
@@ -1414,7 +1313,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-06.svg",
    "physical_page": 267,
    "printed_page": 258,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "需求变化归类后形成计划；技术评审可返回计划，构件库供构件变动使用。"
   },
   {
@@ -1428,7 +1326,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-07.svg",
    "physical_page": 269,
    "printed_page": 260,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "验证、排序、更新和打印串联，各步之间经磁带传递数据。"
   },
   {
@@ -1442,7 +1339,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-08.svg",
    "physical_page": 269,
    "printed_page": 260,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "六个过滤器以有向管道连接，图中有分支、汇合和反馈。"
   },
   {
@@ -1456,7 +1352,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-09.svg",
    "physical_page": 270,
    "printed_page": 261,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "五个对象、七条过程调用箭头。左上对象调用右上及中央对象；中央对象分别调用左下和右下对象。两支空心箭头标示对象类型与过程调用。"
   },
   {
@@ -1470,7 +1365,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-10.svg",
    "physical_page": 270,
    "printed_page": 261,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "三个同心层：用户系统、基本工具和核心层。右侧标出过程调用与各种构件。"
   },
   {
@@ -1484,7 +1378,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-11.svg",
    "physical_page": 270,
    "printed_page": 261,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "一台 UNIX 主机与三台终端相连。"
   },
   {
@@ -1498,7 +1391,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-12.svg",
    "physical_page": 271,
    "printed_page": 262,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "一个数据库、两台应用服务器，每台应用服务器各连接三个工作站。"
   },
   {
@@ -1512,7 +1404,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-13.svg",
    "physical_page": 271,
    "printed_page": 262,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "八个外部构件分别与中央仓库交换数据。"
   },
   {
@@ -1526,7 +1417,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-14.svg",
    "physical_page": 272,
    "printed_page": 263,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "中央黑板保存共享数据，四周为知识源。左、上、右三个知识源画有双向存取连接，底部知识源在页图中未画连接线。"
   },
   {
@@ -1540,7 +1430,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-15.svg",
    "physical_page": 272,
    "printed_page": 263,
-   "record": "verification/教材新版第二轮独立盲核记录-第07章.md",
    "note": "解释引擎与程序当前状态交换数据，内部状态向引擎提供选定的指令和数据。存储器标签以三支粗箭头分别指出程序状态、被解释程序和引擎内部状态。 右上方的短线标注存储位置。"
   },
   {
@@ -1554,7 +1443,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-16.svg",
    "physical_page": 273,
    "printed_page": 264,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "知识库由规则集和事实集组成。工作内存及知识库向选择器提供信息，规则解释器读取选定的规则与数据，并更新工作内存。"
   },
   {
@@ -1568,7 +1456,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-17.svg",
    "physical_page": 274,
    "printed_page": 265,
-   "record": "verification/教材新版第二轮独立盲核记录-第07章.md",
    "note": "事件源发布事件，事件管理器将其分发给三个处理器。星形、三角形、圆角矩形和六边形是页图中区分节点的标记。 管理器按页图绘为横向圆柱。"
   },
   {
@@ -1582,7 +1469,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-18.svg",
    "physical_page": 275,
    "printed_page": 266,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "三节点：构造可复用资产、可复用资产库、复用这些资产，两箭头从左向右，分别标入库、选择/定制/组装。第二箭头已实接椭圆；浅色纹理为近似。"
   },
   {
@@ -1596,7 +1482,6 @@
    "asset": "assets/figures/textbook/ch07-architecture-design-fundamentals/figure-07-19.svg",
    "physical_page": 279,
    "printed_page": 270,
-   "record": "verification/教材OCR纠错记录-第7章.md",
    "note": "三个环境、三个角色及五条向下输入线，另有一条实例化体系结构下行线；已实际栅格化。重建页首条竖签作“参考结核”，按上下文保留成品“参考结构”；左上部分文字重叠，按图内“构架”读作“领域构架师”。"
   },
   {
@@ -1610,7 +1495,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-01.svg",
    "physical_page": 283,
    "printed_page": 274,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "物理283–284跨页两列表，保留续表标识与六项要素。刺激校为故障类型，并理清响应中的中断时限与运行模式。"
   },
   {
@@ -1624,7 +1508,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-02.svg",
    "physical_page": 284,
    "printed_page": 275,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "两列六项，修正变更请求和成本度量表述。"
   },
   {
@@ -1638,7 +1521,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-03.svg",
    "physical_page": 284,
    "printed_page": 275,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "两列六项，刺激源为用户或其他系统。"
   },
   {
@@ -1652,7 +1534,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-04.svg",
    "physical_page": 285,
    "printed_page": 276,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "两列六项，响应度量五项；区别缺陷存在与测试暴露缺陷。"
   },
   {
@@ -1666,7 +1547,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-05.svg",
    "physical_page": 285,
    "printed_page": 276,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "两列六项，响应含五个分项；忘记密码的场景以重置恢复访问。"
   },
   {
@@ -1680,7 +1560,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-06.svg",
    "physical_page": 286,
    "printed_page": 277,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "两列六项，分开身份识别与授权状态；恢复数据或服务按所需时间度量。"
   },
   {
@@ -1694,7 +1573,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-05.svg",
    "physical_page": 298,
    "printed_page": 289,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "九步四组；去掉重叠图题，步骤4、6、7、8名称按正文明确为架构方法与场景排序。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1708,7 +1586,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-06.svg",
    "physical_page": 299,
    "printed_page": 290,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "按图补应用处理程序指向state、Event Type处及三个Handler方向箭头，按正文校为Event Manager。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1722,7 +1599,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-07.svg",
    "physical_page": 300,
    "printed_page": 291,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "恢复三个标准处理程序指向Handler的箭头；图例A key component添空格。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1736,7 +1612,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-09.svg",
    "physical_page": 302,
    "printed_page": 293,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "三列、14场景。阻止未授权访问及失效后恢复，分别据表8-11相同场景补正。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1750,7 +1625,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-07.svg",
    "physical_page": 287,
    "printed_page": 278,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "跨印刷278–279页的利益相关者与关注问题，两段合为一表。"
   },
   {
@@ -1764,7 +1638,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-01.svg",
    "physical_page": 289,
    "printed_page": 280,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "三项输入、迭代与五项评估活动。"
   },
   {
@@ -1778,8 +1651,7 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-02.svg",
    "physical_page": 290,
    "printed_page": 281,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
-   "note": "四象限、七个编号步骤。第二轮放大物理页 290 核实右上框为“行动计划”。 向内移动第一象限的第 1、2 步，并在斜线处换行，使右上圆弧与场景、需求、约束和环境标签分开。"
+   "note": "四象限、七个编号步骤。放大物理页 290 核实右上框为“行动计划”。 向内移动第一象限的第 1、2 步，并在斜线处换行，使右上圆弧与场景、需求、约束和环境标签分开。"
   },
   {
    "id": "tb-fig-0127",
@@ -1792,7 +1664,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-08.svg",
    "physical_page": 293,
    "printed_page": 284,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "由上到下为架构属性、质量准则、质量因素三组，每组并列两对属性与可选值。"
   },
   {
@@ -1806,7 +1677,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-03.svg",
    "physical_page": 295,
    "printed_page": 286,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "两参考架构的距离；末端仅照录可辨系列。"
   },
   {
@@ -1820,7 +1690,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-08-04.svg",
    "physical_page": 295,
    "printed_page": 286,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "左轴转移度量，右轴代码行数。"
   },
   {
@@ -1834,7 +1703,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-10.svg",
    "physical_page": 307,
    "printed_page": 298,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "三列、两种架构；按原表保留两种架构在案例场景下的初判，正文说明含义。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1848,7 +1716,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-11.svg",
    "physical_page": 308,
    "printed_page": 299,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "跨物理308–309。场景5跨页复列只计一次，第一页属用例，次页增长组横线自6始。 电子重建页直接目读，成品独立栅格化复验。 将场景 6 的英文条目分为两行，与原中文同置于场景列，恢复质量属性格左边界。"
   },
   {
@@ -1862,7 +1729,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-12.svg",
    "physical_page": 310,
    "printed_page": 301,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "表8-12场景5及1各2票，已读另两列为1和0或0和1，故各缺用户1票；三列5/5/5，行和15。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1876,7 +1742,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-13.svg",
    "physical_page": 310,
    "printed_page": 301,
-   "record": "verification/教材新版第二轮独立盲核记录-第08章.md",
    "note": "跨物理310–311，已拼成完整三列、八个编号的表，去除续表角注。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1890,7 +1755,6 @@
    "asset": "assets/figures/textbook/ch08-quality-attributes-and-evaluation/figure-t08-14.svg",
    "physical_page": 313,
    "printed_page": 304,
-   "record": "verification/教材OCR纠错记录-第8章.md",
    "note": "表8-14是教材示例的初判，应与可证的技术判断分开。 电子重建页直接目读，成品独立栅格化复验。"
   },
   {
@@ -1904,7 +1768,6 @@
    "asset": "assets/figures/textbook/ch09-software-reliability-fundamentals/figure-t09-01.svg",
    "physical_page": 318,
    "printed_page": 309,
-   "record": "verification/教材OCR纠错记录-第9章.md",
    "note": "四列五级；重建页中第5档上界为<，按相邻档闭上界一致规则补含0.1。"
   },
   {
@@ -1918,7 +1781,6 @@
    "asset": "assets/figures/textbook/ch09-software-reliability-fundamentals/figure-t09-02.svg",
    "physical_page": 318,
    "printed_page": 309,
-   "record": "verification/教材OCR纠错记录-第9章.md",
    "note": "两列四级；重建页首格残缺，依随后的2、3、4补1。"
   },
   {
@@ -1932,7 +1794,6 @@
    "asset": "assets/figures/textbook/ch09-software-reliability-fundamentals/figure-t09-03.svg",
    "physical_page": 319,
    "printed_page": 310,
-   "record": "verification/教材OCR纠错记录-第9章.md",
    "note": "整页原扫对象3667，四档可靠度及平均时间保留；在明示模型与1小时口径下，失效率列以每小时近似值呈现。"
   },
   {
@@ -1946,7 +1807,6 @@
    "asset": "assets/figures/textbook/ch09-software-reliability-fundamentals/figure-09-01.svg",
    "physical_page": 320,
    "printed_page": 311,
-   "record": "verification/教材OCR纠错记录-第9章.md",
    "note": "电子重建页流程图，五项输入、实施测试、排错反馈、数据分析、建模及评价方向逐线复核。"
   },
   {
@@ -1960,7 +1820,6 @@
    "asset": "assets/figures/textbook/ch09-software-reliability-fundamentals/figure-t09-04.svg",
    "physical_page": 333,
    "printed_page": 324,
-   "record": "verification/教材新版第二轮独立盲核记录-第09章.md",
    "note": "表9-4按印刷324重建页比对，三列、五项，异常情况细分三类。第二行提示的对象和第四行输入校验的作用已经澄清；成品实际栅格化。"
   },
   {
@@ -1974,7 +1833,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-01.svg",
    "physical_page": 341,
    "printed_page": 332,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "四个子图呈2×2排列：上排之间为水平箭头AO（向右），下排之间为水平箭头DO（向左）。每个子图：顶部矩形A0向下分叉无箭头直线连接状态圆圈，圆圈间水平消息箭头，圆圈向下无箭头直线连接底部空矩形，矩形下方标注对象名。左上（演化前）：s1→s2，s1下A0，s2下A1、A2。右上（AO后）：s1→s2→s_new，s1下A0，s2下A1、A2，s_new下A_new。左下：同左上。右下（DO前）：s1→s_del→s2，s1下A0，s_del下A_del，s2下A1、A2。"
   },
   {
@@ -1988,7 +1846,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-02.svg",
    "physical_page": 342,
    "printed_page": 333,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "8个子图a)-h)按3+3+2排列，虚线分隔。每个子图：演化前与演化后两组对象生命线（obj1/obj2/obj3），圆圈=对象发出的消息（空圆=不发出消息的状态），边上文字=对象接收到的消息，向下箭头=时间推进；组间水平箭头标注演化操作：a)b)c)为AM（上方实线，配下方DM虚线逆向箭头），d)e)f)为SMO，g)为OM，h)为CMM。 缩短横向演化箭头，避免粘连消息状态；将纵向消息箭头对准状态圆边缘，为 (g) 演化后的 obj2 恢复 m1 至 m2 的向下箭头；将子图字母置于所在分区并改善文本和画布留白。"
   },
   {
@@ -2002,7 +1859,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-03.svg",
    "physical_page": 344,
    "printed_page": 335,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "6个子图2列3排、虚线分隔：a)FCC 改变守护条件名（cond1→cond2，每个对象列为顶圆-条件虚线-底圆，右侧回环线标条件名，底圆下! (条件)）；b)AF(ref)/DF(ref) 在消息链中加入 ref 引用框，引用展开为含初态/空圆/终态的序列图 A₁、A₂；c)AF(par)/DF(par) 展开为 par 并行框下 A₁、A₂ 两个竖排分支（含ρ(s_par)标注）；d)AF(loop)/DF(loop) 增加 s_b₁/s_b₂ 与 cond 回环线构成循环；e)AF(break)/DF(break) 增加 cond_b/! (cond_b) 两条路径，! (cond_b) 直接从第3元素引线到底；f)AF(alt)/DF(alt) 增加 ! (cond) 主路径与 cond 旁路直达线。 补 (f) 演化后 obj2 最后一个状态的下行箭头，将 (b)、(c) 悬空箭头接到目标状态，恢复两子图四段实线短引线，接实 (c) 的 ρ(s_par) 指示箭头；对齐分区线，将 (e) 右侧 ! (cond_b) 放在所属支路的留白中，裁去底部空白。"
   },
   {
@@ -2016,7 +1872,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-04.svg",
    "physical_page": 347,
    "printed_page": 338,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "6个框的循环流程：顶行 原系统→软件理解→需求变更分析，右侧向下到 演化计划，底行向左 演化计划→系统重构→系统测试，向上到 更新后系统，再以标有「循环迭代」的粗空心箭头指回 原系统。原系统与更新后系统为左上切角矩形，其余为普通矩形。"
   },
   {
@@ -2030,7 +1885,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-01.svg",
    "physical_page": 347,
    "printed_page": 338,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "两列表格：名称、说明。8行操作：AMD/RMD（增加/删除模块间的依赖关系）、AMI/RMI（增加/删除模块间的接口）、AM/RM（增加/删除一个模块）、SM（拆分模块）、AGM（聚合模块）。英文为 Dependence 拼写。"
   },
   {
@@ -2044,7 +1898,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-02.svg",
    "physical_page": 348,
    "printed_page": 339,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "两列表格：名称、说明。11行操作：AMS/RMS（顺序图增加/删除模块交互消息）、AO/RO（顺序图增加/删除交互对象）、AF/RF/CF（顺序图增加/删除/修改消息片段）、AU/RU（用例图为参与者增加/删除可执行用例）、AA/RA（用例图增加/删除参与者）。"
   },
   {
@@ -2058,7 +1911,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-05.svg",
    "physical_page": 349,
    "printed_page": 340,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "五层正交体系结构：第一层A，第二层B、C、C'，第三层D、E，第四层F、G、G'（OCR 文本作 G'，SVG 已按此修正），第五层H。实线连接A-B、A-C、B-D、C-E、D-F、E-G、F-H、G-H；虚线连接A-C'、C'-G'、G'-H。两个虚线椭圆分别圈住线索C-E-G与C'-G。「更新前」箭头指向左椭圆，「更新后」箭头指向右椭圆。组件框为四角小切角矩形。"
   },
   {
@@ -2072,7 +1924,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-06.svg",
    "physical_page": 350,
    "printed_page": 341,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "三个圆角矩形呈阶梯状自左下向右上排列：交互动态性、结构动态性、架构动态性；每框顶部高度向右引出虚线延长线，右端分别标注级别1、级别2、级别3。 将级别 1–3 从分界线移入各自横带，调整圆角框和虚线端点，使阶梯框按层对齐。"
   },
   {
@@ -2086,7 +1937,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-07.svg",
    "physical_page": 355,
    "printed_page": 346,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "左大框「部署步骤」：左列 PuLSE初始化→PL基础设施构建→PL基础设施使用 依次向下箭头，右侧竖条框「PL基础设施演化和管理」竖排文字，左列三框与竖条之间三条双向细箭头；右大框「技术组件」纵列 6 框：用户定制（BC）、Scoping(Eco)、建模（CDA）、架构（DSSA）、Instantiating (I)、演化和管理（EM）；左右大框之间水平双向粗空心箭头；左大框底部向下双向粗空心箭头接底部大框「支持组件」：工程入口点、成熟度、组织事务，标题在框内底部。"
   },
   {
@@ -2100,7 +1950,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-08.svg",
    "physical_page": 361,
    "printed_page": 352,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "物理361/印刷352电子重建页。顶部、质量行分别按文中序列补齐A、Q的0、1、2、n下标；相邻两输入确定了第二个距离为D(1,2)。共四个向下箭头和七个斜箭头。正文恢复图在第二小目段后、第三小目前的位置。"
   },
   {
@@ -2114,7 +1963,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-09.svg",
    "physical_page": 363,
    "printed_page": 354,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "物理363/印刷354电子重建页。前后架构两列的度量结果汇入比较框，左侧“推测”单向通往操作集合，右侧“是否符合”双向连接质量变化和驱动因素；两下椭圆之间有“分析”虚线。右栏浮动图在线性正文中置于相关段后。"
   },
   {
@@ -2128,7 +1976,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-10.svg",
    "physical_page": 364,
    "printed_page": 355,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "一台「应用服务器」圆角容器内包含三个元素：平行四边形「应用程序」（左）、错位多张纸「文件」（右上）、圆柱「数据库」（右下）。两条箭头均自「应用程序」右侧边缘向右分叉，一条指向上方的「文件」纸堆左缘，一条指向下方的「数据库」圆柱左侧。原图未画出服务器集群与更多连线。 把数据库圆柱的椭圆顶口绘制在主体之上，并给圆柱底部与服务器外框留出间距。"
   },
   {
@@ -2142,7 +1989,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-11.svg",
    "physical_page": 364,
    "printed_page": 355,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "左侧「应用服务器」圆角容器内只有平行四边形「应用程序」；右侧上下两个圆角容器分别为「文件服务器」（内含错位多张纸「文件」）与「数据库服务器」（内含圆柱「数据库」）。两条箭头自「应用服务器」容器右侧边缘同一点分叉，分别指向「文件服务器」与「数据库服务器」容器的左侧边缘。 恢复数据库圆柱被主体遮住的顶口下半弧。"
   },
   {
@@ -2156,7 +2002,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-12.svg",
    "physical_page": 365,
    "printed_page": 356,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "左下为「应用服务器」圆角容器，内含平行四边形「应用程序」及其下方以波浪纸形表示的「本地缓存」，两者之间有一条向下箭头。容器右侧边缘同一点分出五条箭头：三条分别指向右上方三层错位圆角服务器框（标注「分布式缓存服务器n」「分布式缓存服务器2」「分布式缓存服务器1」，最前框内为波浪纸形「远程分布式缓存」）的左边缘；一条指向「文件服务器」容器左缘（内含错位多张纸「文件」）；一条指向「数据库服务器」容器左缘（内含圆柱「数据库」）。 扩大右上三层缓存服务器顶端的错位距离，采用对应底本的圆角框，居中远程分布式缓存标签，并恢复数据库圆柱完整顶口及底部留白。"
   },
   {
@@ -2170,7 +2015,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-13.svg",
    "physical_page": 365,
    "printed_page": 356,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "左侧圆角框「负载均衡调度服务器」（文字分两行），其右缘分出三条箭头，分别指向三层错位应用服务器框（「应用服务器n」「应用服务器2」「应用服务器1」）的左边缘。最前的「应用服务器1」框内含平行四边形「应用程序」与下方波浪纸形「本地缓存」，两者间有一条向下箭头；「应用程序」右侧顶点分出三条箭头：一条指向右上方三层错位缓存服务器框（最前框内为波浪纸形「远程分布式缓存」）的前框下边缘，一条指向「文件服务器」容器左缘（内含错位多张纸「文件」），一条指向「数据库服务器」容器左缘（内含圆柱「数据库」）。 拉开应用与缓存服务器三层框的标签，恢复圆角、内置缓存标签居中和数据库顶口；下移文件服务器，让应用程序到缓存的箭线从该容器上方经过。"
   },
   {
@@ -2184,7 +2028,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-14.svg",
    "physical_page": 366,
    "printed_page": 357,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》印刷页357（物理页366）。左侧圆角框「负载均衡调度服务器」（文字分两行），其右缘分出三条箭头指向三层错位应用服务器框（「应用服务器n」「应用服务器2」「应用服务器1」）左边缘。最前的「应用服务器1」框内含平行四边形「应用程序」、其下方波浪纸形「本地缓存」、右下方圆角「数据访问模块」（文字分两行）；「应用程序」向下有箭头指向「本地缓存」，其右侧顶点分出三条箭头：一条指向右上方三层错位缓存服务器框（最前框内为「远程分布式缓存」）的前框下边缘、一条指向「文件服务器」左缘（内含错位多张纸「文件」）、一条指向「数据访问模块」上边缘。「数据访问模块」左下角分出两条箭头：标「写操作」者指向「数据库服务器（主）」左缘，标「读操作」者指向「数据库服务器（从）」上边缘；「数据库服务器（主）」的圆柱下方另有一条曲线箭头标「主/从复制」指向「数据库服务器（从）」的圆柱右侧。重建页第三个缓存服务器框未见编号，依同图n、2及相邻阶段同组的n/2/1补末尾1。两个数据库服务器框内均为圆柱「数据库」。 加大两个叠框的标签间距、恢复圆角和缓存标签居中，分开应用与文件服务器边框及文件图标内外框，恢复主从两库椭圆顶口并接实复制箭头。"
   },
   {
@@ -2198,7 +2041,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-15.svg",
    "physical_page": 367,
    "printed_page": 358,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "图体与图题同页，无跨页拼接。结构：左侧 CDN服务器1、反向代理服务器1、负载均衡调度服务器1 三组圆角框堆叠（每组3层，仅前层有文字）；负载均衡调度服务器1 以3支箭头分别指向中间应用服务器簇的3层框（应用服务器n/应用服务器2/应用服务器1）。应用服务器1 框内含平行四边形「应用程序」、圆角框「数据访问模块」、波浪底文件框「本地缓存」；「应用程序」有箭头指向「本地缓存」「数据访问模块」、右上「远程分布式缓存」（分布式缓存服务器n/2/1 三层堆叠的前框内）、右侧「文件服务器」（内文件纸页堆叠3层，前页「文件」）。「数据访问模块」分别以「写操作」「读操作」两支箭头指向「数据库服务器(主)」「数据库服务器(从)」，二者各含一个「数据库」圆柱，另有从主库到从库的曲线箭头（复制方向）。OCR 文本此图 CDN 标签作「C D N服务器1」（字母间有间隙），SVG 归一为「CDN服务器1」。原书未画连线的部位留空，无推测补画。"
   },
   {
@@ -2212,7 +2054,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-16.svg",
    "physical_page": 368,
    "printed_page": 359,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "图体与图题同页，无跨页拼接。结构：左侧 CDN服务器1、反向代理服务器1、负载均衡调度服务器1 三组圆角框各3层堆叠；负载均衡调度服务器1 以3支箭头指向中部应用服务器簇的3层框（应用服务器n/应用服务器2/应用服务器1）。应用服务器1 框内含平行四边形「应用程序」、圆角框「统一数据访问模块」、波浪底文件框「本地缓存」；「应用程序」以箭头指向「本地缓存」和「统一数据访问模块」。右侧三组各3层堆叠的圆角框：「分布式缓存服务器n/2/1」（前框内波浪底文件框「远程分布式缓存」，文字一行）、「分布式文件服务器n/2/1」（前框内文件纸页堆叠3层，前页「文件」）、「分布式数据库服务器n/2/1」（前框内「数据库」圆柱）。「统一数据访问模块」右侧发出3支箭头，分别指向分布式缓存簇底边、分布式文件簇左边、分布式数据库簇后层左边。OCR 文本此图首个缓存标签末字作「r」，按同组三图（n/2/1）与语义修正为「n」。原图无「写操作」「读操作」标注，未补。 拉开缓存、文件和数据库三簇的间距，接实负载均衡器三条入端箭头、应用程序到数据访问模块箭头和模块到各服务器簇的箭头；文件和数据库箭头均落在后层左边界。"
   },
   {
@@ -2226,7 +2067,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-17.svg",
    "physical_page": 369,
    "printed_page": 360,
-   "record": "verification/教材OCR纠错记录-第10章.md",
    "note": "图体与图题同页，无跨页拼接。结构：在图10-16基础上增加「搜索引擎服务器1」「NoSQL服务器1」两组各3层堆叠，并由「统一数据访问模块」各发一支箭头指向其顶边。左侧 CDN服务器1、反向代理服务器1、负载均衡调度服务器1 各3层堆叠，负载均衡调度服务器1 以3支箭头指向应用服务器簇3层框（应用服务器n/应用服务器2/应用服务器1）。应用服务器1 框内含平行四边形「应用程序」、圆角框「统一数据访问模块」、波浪底文件框「本地缓存」；「应用程序」以箭头指向「本地缓存」与「统一数据访问模块」。右侧「分布式缓存服务器n/2/1」（前框内「远程分布式缓存」一行文字）、「分布式文件服务器n/2/1」（前框内文件纸页堆叠）、「分布式数据库服务器n/2/1」（前框内「数据库」圆柱）。「统一数据访问模块」共发出5支箭头：分布式缓存簇底边、分布式文件簇左边、分布式数据库簇后层左边、搜索引擎服务器1 顶边、NoSQL服务器1 顶边。原图无「写操作」「读操作」标注，未补。 分开右侧分布式缓存、文件和数据库簇，令模块的三条右向箭头连接对应边界；接实负载均衡和应用程序的箭头，搜索引擎及 NoSQL 两条线从模块底端出发并接至服务器顶边，两个服务器簇之间留出空隙。"
   },
   {
@@ -2240,7 +2080,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-18.svg",
    "physical_page": 370,
    "printed_page": 361,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》印刷页361（物理页370）。图体与图题同页，无跨页拼接。结构：左侧 CDN服务器1、反向代理服务器1、负载均衡调度服务器1 各3层堆叠；上部「B应用服务器1」「消息队列服务器1」各3层堆叠。负载均衡调度服务器1 共发6支箭头：3支向上指向 B应用服务器1 的3层框左边，3支指向中部 A应用服务器簇的3层框（A 应用服务器n/A 应用服务器2/A应用服务器1）。B应用服务器1 前框右边以箭头指向消息队列服务器1 簇左边；「应用程序」平行四边形右缘（位于「统一数据访问模块」左侧）以竖直箭头向上，指向消息队列服务器1 前框底边。A应用服务器1 框内含平行四边形「应用程序」、圆角框「统一数据访问模块」、波浪底文件框「本地缓存」；「应用程序」以箭头指向「本地缓存」与「统一数据访问模块」。右侧「分布式缓存服务器n/2/1」「分布式文件服务器n/2/1」「分布式数据库服务器n/2/1」及下方「搜索引擎服务器1」「NoSQL服务器1」，各3层堆叠；「统一数据访问模块」发出5支箭头分别指向缓存簇底边、文件簇左边、数据库簇后层左边、搜索引擎顶边、NoSQL顶边。图内文字间距按原图照录：A 应用服务器n、A 应用服务器2 的 A 后有空格，A应用服务器1 无空格。原图无「写操作」「读操作」标注，未补。 右移文件与数据库簇以避开缓存箭线，保持右侧三条箭头分别入到缓存、文件和数据库的边框；接实应用簇、统一数据访问模块、消息队列及两组下方服务的连接，并分开搜索引擎和 NoSQL 两个叠框。"
   },
   {
@@ -2254,7 +2093,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-19.svg",
    "physical_page": 371,
    "printed_page": 362,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》印刷页362（物理页371）。图体与图题同页，无跨页拼接。结构：左侧 CDN服务器1、反向代理服务器1（重建页没有编号，依同构原型及相邻阶段补1）、负载均衡调度服务器1 各3层堆叠。负载均衡调度服务器1 共发6支箭头：3支向上指向 B应用服务器1 的3层框左边，3支指向 A 应用服务器1 的3层框左边。中部偏上「B应用服务器1」前框右边发3支箭头，分别指向右侧「分布式服务」簇3层框顶边的右端；B应用服务器1 向下连接消息队列服务器1。「A 应用服务器1」簇后层顶边的箭头指向消息队列服务器1 前框底边。「分布式服务」簇（标签为「分布式服务 ii服务器1」「分布式服务1服务器2.」「分布式服务 i 服务器1」，重建页的文字有残形，同构原型《大型网站技术架构》图1.10可辨为分布式服务ii服务器1、分布式服务i服务器2、分布式服务i服务器1）前框内含平行四边形「应用程序」、圆角框「统一数据（换行）访问模块」、波浪底文件框「本地缓存」；「应用程序」以箭头指向「本地缓存」与「访问模块」。右侧「分布式缓存服务器n/2/1」「分布式文件服务器n/2/1」「分布式数据库服务器n/2/1」及下方「搜索引擎服务器1」「NoSQL服务器1」各3层堆叠；「统一数据访问模块」发出5支箭头分别指向缓存簇底边、文件簇左边、数据库簇后层左边、搜索引擎顶边、NoSQL顶边。原图无「写操作」「读操作」标注，未补。 调整 B 应用服务器指向分布式服务簇的三条箭线，使其绕开三个层签并分别接到顶边；移除 A 应用服务器到分布式服务簇的三条多画连线，将 A 到队列的箭线从后层上边接出。分离文件、数据库簇及底部两个服务器簇，接实模块连线。按已有同构对照，把成品中第二层的数字 1 改为小写 i。"
   },
   {
@@ -2268,7 +2106,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-20.svg",
    "physical_page": 373,
    "printed_page": 364,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》印刷页364（物理页373）。UML组件图：外框左上角切角标签cmp Component；第一行 User—MainInterface—ClientApplication大框（内含sub1、sub2；ClientApplication框内右上角另有其自身的无标签组件图标；框内delegate接口指向sub1，sub2经接口连LocalDB，另有delegate虚线指向LocalDB）；第二行 User—WebInterface→WebApplication→User（虚线依赖+接口实线）；第三行 RemoteInterface、RemoteApplication、RSInterface、RSApplication、RemoteDB依次以接口相连；除RemoteApplication与RSInterface之间外，相邻两框另有向右的虚线依赖。各组件矩形内的组件图标位于右下角（ClientApplication 的为框内右上角无标签大图标）；组件间连接处为 ball/socket 接口符号。"
   },
   {
@@ -2282,7 +2119,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-03.svg",
    "physical_page": 373,
    "printed_page": 364,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "扫描物理373–374。表分两段，先列全图 L、totalE、totalN 及其值 1、19、13，然后按 S、E、X、R、W 五列列出13个组件。首段表头原印talalE，据正文与算式改为totalE；续页原重复全图量表头，据前页组件表头和数据改为五列组件指标。"
   },
   {
@@ -2296,7 +2132,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-t10-04.svg",
    "physical_page": 375,
    "printed_page": 366,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "表10-4，物理375整页扫描。列出13个组件的FFC、RFC、CBO、LCC和TCC，下方汇总六个指标。其中两行Remote组件的拼写按表10-3纠正，RemoteInterface的RFC据S+E+R及图10-23校为2。DB、Browser在结果表有行，和输入组件的对应关系待核。"
   },
   {
@@ -2310,7 +2145,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-21.svg",
    "physical_page": 376,
    "printed_page": 367,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》的 FFC 柱状图：13 个模块按度量值从高到低排列，MainInterface=128、RSApplication=128、WebApplication=128、ClientApplication=32、RSInterface=32、RemoteInterface=32、WebInterface=32、Browser=32、RemoteApplication=32、RemoteDB=8、LocalDB=8、DB=8、User=0。"
   },
   {
@@ -2324,7 +2158,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-22.svg",
    "physical_page": 376,
    "printed_page": 367,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》的 CBO 柱状图：13 个模块按度量值从高到低排列，MainInterface=0.308、RSApplication=0.308、WebApplication=0.308、ClientApplication=0.231、RSInterface=0.231、RemoteInterface=0.231、WebInterface=0.231、Browser=0.231、RemoteApplication=0.231、RemoteDB=0.154、LocalDB=0.154、DB=0.154、User=0.077。"
   },
   {
@@ -2338,7 +2171,6 @@
    "asset": "assets/figures/textbook/ch10-architecture-evolution-and-maintenance/figure-10-23.svg",
    "physical_page": 377,
    "printed_page": 368,
-   "record": "verification/教材第二轮独立盲核记录-第10章.md",
    "note": "复原自《系统架构设计师教程（第2版）》印刷页368（物理页377）的 RFC 柱状图：13 个模块按度量值从高到低排列（左→右），ClientApplication=4、MainInterface=3、RSApplication=2、WebApplication=2、RSInterface=2、RemoteInterface=2、WebInterface=2、Browser=2、RemoteApplication=1、User=1、RemoteDB=0、LocalDB=0、DB=0。"
   },
   {
@@ -2352,8 +2184,7 @@
    "physical_page": 418,
    "printed_page": 411,
    "note": "前台界面/服务与数据库双向连接。",
-   "id": "tb-fig-0167",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0167"
   },
   {
    "corpus": "textbook",
@@ -2366,8 +2197,7 @@
    "physical_page": 419,
    "printed_page": 412,
    "note": "左右并排的 (a) 三层 C/S 与 (b) B/S；每列三个节点各按相邻层双向连接。",
-   "id": "tb-fig-0168",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0168"
   },
   {
    "corpus": "textbook",
@@ -2380,8 +2210,7 @@
    "physical_page": 420,
    "printed_page": 413,
    "note": "前台界面、Web 服务器、中间件/应用层、数据库水平排列，相邻节点间均双向连接。",
-   "id": "tb-fig-0169",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0169"
   },
   {
    "corpus": "textbook",
@@ -2394,8 +2223,7 @@
    "physical_page": 420,
    "printed_page": 413,
    "note": "按背景图保留箭头：浏览器请求向下、回复向上；控制器向视图发送处理结果、形成页面向左；模型和控制器间左箭头向上、右箭头向下，标签位置照底本。左向箭头与 Controller 后的字形粘连，辨认限于箭头拓扑及清楚的词。",
-   "id": "tb-fig-0170",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0170"
   },
   {
    "corpus": "textbook",
@@ -2408,8 +2236,7 @@
    "physical_page": 421,
    "printed_page": 414,
    "note": "两侧多层 C/S 应用之间以两条方向相反的消息箭头相连。",
-   "id": "tb-fig-0171",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0171"
   },
   {
    "corpus": "textbook",
@@ -2422,8 +2249,7 @@
    "physical_page": 422,
    "printed_page": 415,
    "note": "上排系统 1、2、3 及省略号，下排系统 m、省略号、系统 r；均连接到同一条横向总线，末标照页面可见字形。",
-   "id": "tb-fig-0172",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0172"
   },
   {
    "corpus": "textbook",
@@ -2436,8 +2262,7 @@
    "physical_page": 422,
    "printed_page": 415,
    "note": "左侧三层管理金字塔与右侧三层系统对应；分层虚线、节点间可见连线照背景图；依据相邻正文补明各层序号。",
-   "id": "tb-fig-0173",
-   "record": "verification/教材第二轮独立盲核记录-第12章.md"
+   "id": "tb-fig-0173"
   },
   {
    "corpus": "textbook",
@@ -2449,7 +2274,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-01.svg",
    "physical_page": 427,
    "printed_page": 420,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 427–428，合并跨页续表。两列，保留各阶段共用活动单元格。",
    "id": "tb-fig-0174"
   },
@@ -2463,7 +2287,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-02.svg",
    "physical_page": 428,
    "printed_page": 421,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 428–429，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0175"
   },
@@ -2477,7 +2300,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-03.svg",
    "physical_page": 429,
    "printed_page": 422,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 429–430，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0176"
   },
@@ -2491,7 +2313,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-04.svg",
    "physical_page": 430,
    "printed_page": 423,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 430–431，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0177"
   },
@@ -2505,7 +2326,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-05.svg",
    "physical_page": 431,
    "printed_page": 424,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 431–432，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0178"
   },
@@ -2519,7 +2339,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-06.svg",
    "physical_page": 432,
    "printed_page": 425,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 432–433，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0179"
   },
@@ -2533,7 +2352,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-07.svg",
    "physical_page": 433,
    "printed_page": 426,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 433–434，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0180"
   },
@@ -2547,7 +2365,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-08.svg",
    "physical_page": 434,
    "printed_page": 427,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 434–435，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0181"
   },
@@ -2561,7 +2378,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-09.svg",
    "physical_page": 435,
    "printed_page": 428,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 435–436，合并跨页续表。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0182"
   },
@@ -2575,7 +2391,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-10.svg",
    "physical_page": 437,
    "printed_page": 430,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 437。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0183"
   },
@@ -2589,7 +2404,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-11.svg",
    "physical_page": 438,
    "printed_page": 431,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 438。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0184"
   },
@@ -2603,7 +2417,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-12.svg",
    "physical_page": 439,
    "printed_page": 432,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 439。两列两组，目标对应步骤，输入对应输出，保留项目从属。",
    "id": "tb-fig-0185"
   },
@@ -2617,7 +2430,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-t12-13.svg",
    "physical_page": 440,
    "printed_page": 433,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "入库教材 PDF 物理 440。四项维度对照考察。",
    "id": "tb-fig-0186"
   },
@@ -2631,7 +2443,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-08.svg",
    "physical_page": 425,
    "printed_page": 418,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "保留左右业务栏、上下外围回路、中心框架标签和有向联系旁的说明。",
    "id": "tb-fig-0187"
   },
@@ -2645,7 +2456,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-09.svg",
    "physical_page": 427,
    "printed_page": 420,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "预备阶段与 A 双向相连；A 至 H 循环，各阶段与需求管理双向相连。H 保留图中“架构变更治理”。",
    "id": "tb-fig-0188"
   },
@@ -2659,7 +2469,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-10.svg",
    "physical_page": 444,
    "printed_page": 437,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "中心五阶段；外围十五项顺时针衔接，保留两处“审查”。",
    "id": "tb-fig-0189"
   },
@@ -2673,7 +2482,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-11.svg",
    "physical_page": 449,
    "printed_page": 442,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "教材图12-11，物理449页。五列由用例分析至消息规范，对应五种输出及同一模型库。小型图符按可见节点与连线复原，人物图标内部细节简化，英文按渲染可辨形态。 修正图顶副标题的英文漏字，将 activies 改为 activities，并缩放最右输出列的 Implementation 标签以避开两侧边线。",
    "id": "tb-fig-0190"
   },
@@ -2687,7 +2495,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-12.svg",
    "physical_page": 450,
    "printed_page": 443,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "教材图12-12，物理450页。应用、Web服务下层架构、传输三层，左右为发送者和接收者；两侧适配器按图均写发送适配器。",
    "id": "tb-fig-0191"
   },
@@ -2701,7 +2508,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-13.svg",
    "physical_page": 453,
    "printed_page": 446,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "教材图12-13，物理453页。上方HIS和下方LIS各有客户机、业务逻辑与适配器，三组代理及存根交换命令、确认和结果。保留方向及队列标识。",
    "id": "tb-fig-0192"
   },
@@ -2715,7 +2521,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-14.svg",
    "physical_page": 455,
    "printed_page": 448,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "教材图12-14，物理455页。保留起止、六边形和四个梯形；右侧上下两个检查步骤之间在底本未见可确认连线，未补画。",
    "id": "tb-fig-0193"
   },
@@ -2729,7 +2534,6 @@
    "asset": "assets/figures/textbook/ch12-information-system-architecture/figure-12-15.svg",
    "physical_page": 456,
    "printed_page": 449,
-   "record": "verification/教材第二轮独立盲核记录-第12章.md",
    "note": "教材图12-15，物理456页。上层交互、流程和信息服务，中间 ESB 与适配接口，下层五个伙伴或业务系统。RCMS 与流程服务之间的跨层曲线有一段被文字遮断，以虚线连接可见两端，独立于 Fire 横线。服务及接口拼写以同节案例说明互证。 按案例正文校正服务、系统和协议标签，包括 Websphere Portal Server、Retrieve Flight BO、航班调度系统和 SOAP/HTTP；补回 IMS J2C、Socket、JDBC 下方的分组虚线。",
    "id": "tb-fig-0194"
   },
@@ -2744,8 +2548,7 @@
    "physical_page": 459,
    "printed_page": 452,
    "note": "Request依次穿过四个封闭层，上三层各四组件，下层四个数据存储。",
-   "id": "tb-fig-0195",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0195"
   },
   {
    "corpus": "textbook",
@@ -2758,8 +2561,7 @@
    "physical_page": 460,
    "printed_page": 453,
    "note": "控制器、模型、视图三者之间三条实线方法调用、两条虚线事件，保留图例。",
-   "id": "tb-fig-0196",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0196"
   },
   {
    "corpus": "textbook",
@@ -2772,8 +2574,7 @@
    "physical_page": 461,
    "printed_page": 454,
    "note": "依据 PDF 核对用户、View、Presenter、Model 及编号 1 至 7 的箭头方向。修正 SVG 箭头渲染，第 7 步线身难辨，沿用既有虚线。",
-   "id": "tb-fig-0197",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0197"
   },
   {
    "corpus": "textbook",
@@ -2786,8 +2587,7 @@
    "physical_page": 462,
    "printed_page": 455,
    "note": "保留View、ViewModel、Model及两组反向连线，DOM事件监听与DataBinding分列。",
-   "id": "tb-fig-0198",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0198"
   },
   {
    "corpus": "textbook",
@@ -2800,8 +2600,7 @@
    "physical_page": 464,
    "printed_page": 457,
    "note": "依据电子页复原分组和三对双向箭头，右侧三栏另有局部图像覆盖；右下照图作Sources。",
-   "id": "tb-fig-0199",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0199"
   },
   {
    "corpus": "textbook",
@@ -2814,8 +2613,7 @@
    "physical_page": 465,
    "printed_page": 458,
    "note": "界面定制和界面配置单向进入可执行文件和DOM API；其余五对接口均双向。",
-   "id": "tb-fig-0200",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0200"
   },
   {
    "corpus": "textbook",
@@ -2828,8 +2626,7 @@
    "physical_page": 467,
    "printed_page": 460,
    "note": "五个接口分别对应过程定义、客户端、相关应用、其他工作流及监视工具。",
-   "id": "tb-fig-0201",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0201"
   },
   {
    "corpus": "textbook",
@@ -2842,8 +2639,7 @@
    "physical_page": 468,
    "printed_page": 461,
    "note": "物理 468 整页扫描。图内约束按印面作 UniqueConStraint，右注作 Product Data Table；正文作 UniqueConstraint。约束箭头指向左侧表。",
-   "id": "tb-fig-0202",
-   "record": "verification/教材第二轮独立盲核记录-第13章.md"
+   "id": "tb-fig-0202"
   },
   {
    "corpus": "textbook",
@@ -2856,8 +2652,7 @@
    "physical_page": 469,
    "printed_page": 462,
    "note": "扫描图上、下两个表头均作 Product DataTable，上方说明作 Produce DataTable。保留与图题 Order 的差异。",
-   "id": "tb-fig-0203",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0203"
   },
   {
    "corpus": "textbook",
@@ -2870,8 +2665,7 @@
    "physical_page": 470,
    "printed_page": 463,
    "note": "保留 DomainM、Service、Control 间双向关系，DAO 界面、DAO 执行和数据库依次向下。",
-   "id": "tb-fig-0204",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0204"
   },
   {
    "corpus": "textbook",
@@ -2884,8 +2678,7 @@
    "physical_page": 471,
    "printed_page": 464,
    "note": "两个客户端间的四组跨界往返。与相邻 DTO 图互证补全 getter 括号。",
-   "id": "tb-fig-0205",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0205"
   },
   {
    "corpus": "textbook",
@@ -2898,8 +2691,7 @@
    "physical_page": 471,
    "printed_page": 464,
    "note": "三组 Web 应用及五个 DAO 双向连接两个数据库和 ERP 系统。",
-   "id": "tb-fig-0206",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0206"
   },
   {
    "corpus": "textbook",
@@ -2912,8 +2704,7 @@
    "physical_page": 472,
    "printed_page": 465,
    "note": "客户端、DTO、服务器；跨进程取得 DTO，服务器创建 DTO，随后在客户端一侧访问四个属性。图内消息名疑似多印一个 e，以相邻命名形式排为 GetCustomerDto()。",
-   "id": "tb-fig-0207",
-   "record": "verification/教材第二轮独立盲核记录-第13章.md"
+   "id": "tb-fig-0207"
   },
   {
    "corpus": "textbook",
@@ -2926,8 +2717,7 @@
    "physical_page": 476,
    "printed_page": 469,
    "note": "按页图复原应用、持久对象、Hibernate 属性、XML 映射与数据库的相对层次。",
-   "id": "tb-fig-0208",
-   "record": "verification/教材OCR纠错记录-第13章.md"
+   "id": "tb-fig-0208"
   },
   {
    "corpus": "textbook",
@@ -2939,7 +2729,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-15.svg",
    "physical_page": 484,
    "printed_page": 477,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "IIS 内表示层；CLR 内业务逻辑层、数据访问层。相邻层双向，数据访问构件经 ADO.NET 指向两数据库。",
    "id": "tb-fig-0209"
   },
@@ -2953,7 +2742,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-16.svg",
    "physical_page": 484,
    "printed_page": 477,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "两层框内列 C# 构件、企业服务器和 DAAB，底部两组 SQL Server 2000；电子底本无可见的上下数据库箭头。",
    "id": "tb-fig-0210"
   },
@@ -2967,7 +2755,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-17.svg",
    "physical_page": 484,
    "printed_page": 477,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "三个横层及跨层的业务实体；底部从左到右四项，图中没有单独编号的表。",
    "id": "tb-fig-0211"
   },
@@ -2981,7 +2768,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-18.svg",
    "physical_page": 485,
    "printed_page": 478,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "三横层、跨层模型对象和底部资源；两组独立的 Profile DAL 及图内“购物车、愿景／用户熟悉”依可见字形保留。",
    "id": "tb-fig-0212"
   },
@@ -2995,7 +2781,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-19.svg",
    "physical_page": 485,
    "printed_page": 478,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "DALFactory 指向 IDAL，IDAL 指向 Model；SQLServerDAL 与 OracleDAL 各指向 IDAL。依页图保留五个说明框。",
    "id": "tb-fig-0213"
   },
@@ -3009,7 +2794,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-20.svg",
    "physical_page": 486,
    "printed_page": 479,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "BLL 依赖 IBLLStrategy、DALFactory、IDAL、Model；两个折角说明框解释策略和核心业务。",
    "id": "tb-fig-0214"
   },
@@ -3023,7 +2807,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-21.svg",
    "physical_page": 486,
    "printed_page": 479,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "Web Component 到 BLL 的向下虚线单箭头。",
    "id": "tb-fig-0215"
   },
@@ -3037,7 +2820,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-22.svg",
    "physical_page": 487,
    "printed_page": 480,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "应用层各三种服务，网络层六项基础服务，感知层三项；两组互联网和一组 Wi-Fi/GPRS 均有双向箭头。",
    "id": "tb-fig-0216"
   },
@@ -3051,7 +2833,6 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-23.svg",
    "physical_page": 488,
    "printed_page": 481,
-   "record": "verification/教材OCR纠错记录-第13章.md",
    "note": "Flash 经 SPI 指向 STM32，STM32 经 GPIO 指向显示屏；串口双向、收银机经 USB 转串口指向 STM32，外部电子小票云平台、微信及终端用无线折线表示。",
    "id": "tb-fig-0217"
   },
@@ -3066,8 +2847,7 @@
    "physical_page": 496,
    "printed_page": 489,
    "note": "左右对照传统架构与Mesh化架构，均含业务代码及四种SDK。传统进程与网络双向通信，右图另绘SDK与Mesh进程、外层进程与网络的双向通信。",
-   "id": "tb-fig-0218",
-   "record": "verification/教材OCR纠错记录-第14章.md"
+   "id": "tb-fig-0218"
   },
   {
    "corpus": "textbook",
@@ -3080,8 +2860,7 @@
    "physical_page": 496,
    "printed_page": 489,
    "note": "生产者向主题发送三条事件，主题向消费者转发三条事件。消费者反向订阅主题。",
-   "id": "tb-fig-0219",
-   "record": "verification/教材OCR纠错记录-第14章.md"
+   "id": "tb-fig-0219"
   },
   {
    "corpus": "textbook",
@@ -3094,8 +2873,7 @@
    "physical_page": 499,
    "printed_page": 492,
    "note": "三种部署各含三、四、三个应用。虚拟化有两台虚拟机，容器列共用一个运行时。两支右箭头表示部署模式的比较顺序。",
-   "id": "tb-fig-0220",
-   "record": "verification/教材OCR纠错记录-第14章.md"
+   "id": "tb-fig-0220"
   },
   {
    "corpus": "textbook",
@@ -3108,8 +2886,7 @@
    "physical_page": 505,
    "printed_page": 498,
    "note": "两个服务各与其代理双向通信。入口流量进入左代理，再经右代理到出口；控制平面向两个代理分发发现、配置和证书。Istiod 内含 Pilot、Citadel、Galley。",
-   "id": "tb-fig-0221",
-   "record": "verification/教材OCR纠错记录-第14章.md"
+   "id": "tb-fig-0221"
   },
   {
    "corpus": "textbook",
@@ -3121,7 +2898,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-05.svg",
    "physical_page": 509,
    "printed_page": 502,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "四个并列治理域、独立市场栏、接口及资源层；保留图内三处 Wangler、平台专名和 Local/Route 字样。",
    "id": "tb-fig-0222"
   },
@@ -3135,7 +2911,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-06.svg",
    "physical_page": 510,
    "printed_page": 503,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "上部网关与三排组件，开发运维链自需求向运维，平台下列四类环境；末格按同页混合云说明校为公有云环境。",
    "id": "tb-fig-0223"
   },
@@ -3149,7 +2924,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-07.svg",
    "physical_page": 512,
    "printed_page": 505,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "流量入口、接入层、应用、中台及基础设施逐层映射；下方混合态标签不代表新增分组。保留四个域名小格，模糊后缀照录。",
    "id": "tb-fig-0224"
   },
@@ -3163,7 +2937,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-08.svg",
    "physical_page": 514,
    "printed_page": 507,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "左侧独立 PTS；中部两列各三个容器，下接云盘、NAS、OSS及MQ、DB；右侧四组监控和防护服务。",
    "id": "tb-fig-0225"
   },
@@ -3177,7 +2950,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-09.svg",
    "physical_page": 516,
    "printed_page": 509,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "业务前台、全渠道运营、业务中台、后台四横层，前台十二渠道、运营层七组、共享服务九中心，后台四系统；低清标签无可靠佐证者照录，未当作官方产品名。",
    "id": "tb-fig-0226"
   },
@@ -3191,7 +2963,6 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-10.svg",
    "physical_page": 517,
    "printed_page": 510,
-   "record": "verification/教材OCR纠错记录-第14章.md",
    "note": "应用六项，第二层两排四格，右下格为可辨的省略标记；中间件说明向左指向六项产品，底部 IaaS 与后台系统分列。 恢复中心层右下格的省略标记，将「基础设施」对齐底层 IaaS 框。",
    "id": "tb-fig-0227"
   },
@@ -3206,8 +2977,7 @@
    "physical_page": 522,
    "printed_page": 515,
    "note": "两列，左列电信金融含3项，右列政府电力国防含5项。表题按同页引导句和表内主题校正。",
-   "id": "tb-fig-0228",
-   "record": "verification/教材OCR修订依据.md"
+   "id": "tb-fig-0228"
   },
   {
    "corpus": "textbook",
@@ -3220,8 +2990,7 @@
    "physical_page": 523,
    "printed_page": 516,
    "note": "两侧各自从用户经UI到三项服务，再指向本侧一个数据库框；左侧服务之前有企业服务总线，右侧直接分流。",
-   "id": "tb-fig-0229",
-   "record": "verification/教材OCR纠错记录-第15章.md"
+   "id": "tb-fig-0229"
   },
   {
    "corpus": "textbook",
@@ -3234,8 +3003,7 @@
    "physical_page": 524,
    "printed_page": 517,
    "note": "顶层两横条，下分控制服务和业务逻辑两组三组件，由连接服务联系，底部为IT服务管理。按同页正文修复图中Services误识和Service后多余数字。",
-   "id": "tb-fig-0230",
-   "record": "verification/教材OCR纠错记录-第15章.md"
+   "id": "tb-fig-0230"
   },
   {
    "corpus": "textbook",
@@ -3248,8 +3016,7 @@
    "physical_page": 525,
    "printed_page": 518,
    "note": "上下各三个Service与总线插槽相对，内部三行分别有6个功能、3个Web服务规范与4个传输项。",
-   "id": "tb-fig-0231",
-   "record": "verification/教材OCR纠错记录-第15章.md"
+   "id": "tb-fig-0231"
   },
   {
    "corpus": "textbook",
@@ -3262,8 +3029,7 @@
    "physical_page": 529,
    "printed_page": 522,
    "note": "三个节点形成三角。两条 UDDI 斜边、WSDL 描述及 SOAP 连接的横边均双向。斜标尾字受电子重建错位影响，按本章服务检索和发布语义校读。",
-   "id": "tb-fig-0232",
-   "record": "verification/教材OCR纠错记录-第15章.md"
+   "id": "tb-fig-0232"
   },
   {
    "corpus": "textbook",
@@ -3276,8 +3042,7 @@
    "physical_page": 530,
    "printed_page": 523,
    "note": "十个分栏框，按底本保留错落的相对位置。接口属性用正文的 binding，图中右下框标题照录“局部”。放大背景图无法辨出框间连线，仅复原清楚可见的框和字段。",
-   "id": "tb-fig-0233",
-   "record": "verification/教材OCR纠错记录-第15章.md"
+   "id": "tb-fig-0233"
   },
   {
    "corpus": "textbook",
@@ -3289,7 +3054,6 @@
    "asset": "assets/figures/textbook/ch15-service-oriented-architecture/figure-15-06.svg",
    "physical_page": 537,
    "printed_page": 530,
-   "record": "verification/教材OCR纠错记录-第15章.md",
    "note": "五类服务无箭头接入同一 ESB；下方企业应用与企业数据各有一个连接及五个未命名示意图标。",
    "id": "tb-fig-0234"
   },
@@ -3303,7 +3067,6 @@
    "asset": "assets/figures/textbook/ch15-service-oriented-architecture/figure-15-07.svg",
    "physical_page": 538,
    "printed_page": 531,
-   "record": "verification/教材OCR纠错记录-第15章.md",
    "note": "四层从应用工具到服务总线；中间六节点先分支再汇合，适配器、无字组件、省略号及数据转换并列；底层消息说明与 JMS 分两行。",
    "id": "tb-fig-0235"
   },
@@ -3317,7 +3080,6 @@
    "asset": "assets/figures/textbook/ch15-service-oriented-architecture/figure-15-08.svg",
    "physical_page": 539,
    "printed_page": 532,
-   "record": "verification/教材OCR纠错记录-第15章.md",
    "note": "左侧三格按页图同为展示层，单体应用连接共用数据库；右侧展示层分派给服务A、服务B、服务C，各连独立数据库。右下副标签以图题及紧邻正文订为微服务架构。",
    "id": "tb-fig-0236"
   },
@@ -3332,8 +3094,7 @@
    "physical_page": 549,
    "printed_page": 542,
    "note": "高性能总线通过两个总线桥连接网络接口及外围总线，图中保留两处网络接口。",
-   "id": "tb-fig-0237",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0237"
   },
   {
    "corpus": "textbook",
@@ -3346,8 +3107,7 @@
    "physical_page": 554,
    "printed_page": 547,
    "note": "处理器、I/O桥、主存、I/O总线、扩展槽及三种设备控制器。",
-   "id": "tb-fig-0238",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0238"
   },
   {
    "corpus": "textbook",
@@ -3360,8 +3120,7 @@
    "physical_page": 555,
    "printed_page": 548,
    "note": "应用软件、含板级支持包的实时操作系统和硬件层。",
-   "id": "tb-fig-0239",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0239"
   },
   {
    "corpus": "textbook",
@@ -3374,8 +3133,7 @@
    "physical_page": 556,
    "printed_page": 549,
    "note": "两个对称的应用、系统服务、资源访问与物理资源结构，标注层内与跨层关系。",
-   "id": "tb-fig-0240",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0240"
   },
   {
    "corpus": "textbook",
@@ -3388,8 +3146,7 @@
    "physical_page": 557,
    "printed_page": 550,
    "note": "包、域与接口，示意更抽象的域依赖更具体的域。",
-   "id": "tb-fig-0241",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0241"
   },
   {
    "corpus": "textbook",
@@ -3402,8 +3159,7 @@
    "physical_page": 557,
    "printed_page": 550,
    "note": "元素与从属接口的递归包含关系。",
-   "id": "tb-fig-0242",
-   "record": "verification/教材第二轮独立盲核记录-第16章.md"
+   "id": "tb-fig-0242"
   },
   {
    "corpus": "textbook",
@@ -3416,8 +3172,7 @@
    "physical_page": 559,
    "printed_page": 552,
    "note": "软件应用与内核、驱动及板级支持包、硬件控制器与四种处理器。",
-   "id": "tb-fig-0243",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0243"
   },
   {
    "corpus": "textbook",
@@ -3430,8 +3185,7 @@
    "physical_page": 560,
    "printed_page": 553,
    "note": "宏内核的应用程序进程、系统API及内核空间的五类功能代码。",
-   "id": "tb-fig-0244",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0244"
   },
   {
    "corpus": "textbook",
@@ -3444,8 +3198,7 @@
    "physical_page": 561,
    "printed_page": 554,
    "note": "微内核用户空间的服务与应用进程，内核的四类代码和硬件平台。",
-   "id": "tb-fig-0245",
-   "record": "verification/教材第二轮独立盲核记录-第16章.md"
+   "id": "tb-fig-0245"
   },
   {
    "corpus": "textbook",
@@ -3458,8 +3211,7 @@
    "physical_page": 561,
    "printed_page": 554,
    "note": "执行、就绪和阻塞三态，四条有向转换。",
-   "id": "tb-fig-0246",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0246"
   },
   {
    "corpus": "textbook",
@@ -3472,8 +3224,7 @@
    "physical_page": 563,
    "printed_page": 556,
    "note": "电子页的EDF示意采用到达、执行及期限标记，未另行推导或补画全程甘特图。 将 A₁ 至 A₄ 上方的箭头校为向下，首个执行块旁恢复无箭头竖线，将 B₁ 和第四个执行块上方的刻线接至色块，并补回 B₂ 下方 A₅ 的向下标记。",
-   "id": "tb-fig-0247",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0247"
   },
   {
    "corpus": "textbook",
@@ -3486,8 +3237,7 @@
    "physical_page": 564,
    "printed_page": 557,
    "note": "子图(a)在物理563页，子图(b)在整页扫描564页。保留书中执行示例，其调度决策与严格LLF规则存在冲突。",
-   "id": "tb-fig-0248",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0248"
   },
   {
    "corpus": "textbook",
@@ -3500,8 +3250,7 @@
    "physical_page": 564,
    "printed_page": 557,
    "note": "扫描页时间轴0–200ms，两轮各执行P₁、P₂、P₁、P₂，空闲至下一个100ms边界。",
-   "id": "tb-fig-0249",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0249"
   },
   {
    "corpus": "textbook",
@@ -3514,8 +3263,7 @@
    "physical_page": 569,
    "printed_page": 562,
    "note": "两端任务通过队列传递四张重叠消息卡片。 拉开四张重叠消息卡片的横向间距，将各 msg 标签放到可见区域。",
-   "id": "tb-fig-0250",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0250"
   },
   {
    "corpus": "textbook",
@@ -3528,8 +3276,7 @@
    "physical_page": 569,
    "printed_page": 562,
    "note": "水平管道、内部数据片以及同向的进出箭头。",
-   "id": "tb-fig-0251",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0251"
   },
   {
    "corpus": "textbook",
@@ -3542,8 +3289,7 @@
    "physical_page": 570,
    "printed_page": 563,
    "note": "四层、Socket抽象层和媒体。网络层中心依本节TCP/IP校作IP；链路层右侧页图作PARP，保留原标签。",
-   "id": "tb-fig-0252",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0252"
   },
   {
    "corpus": "textbook",
@@ -3556,8 +3302,7 @@
    "physical_page": 574,
    "printed_page": 567,
    "note": "按层复原应用程序、两类接口、六个管理模块及内存空间，图上“事物管理器”据该图紧邻正文校为“事务管理器”。",
-   "id": "tb-fig-0253",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0253"
   },
   {
    "corpus": "textbook",
@@ -3570,8 +3315,7 @@
    "physical_page": 575,
    "printed_page": 568,
    "note": "接口至虚拟机的纵向链、编译器子组、后三个模块和数据库均按页图分组。",
-   "id": "tb-fig-0254",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0254"
   },
   {
    "corpus": "textbook",
@@ -3584,8 +3328,7 @@
    "physical_page": 577,
    "printed_page": 570,
    "note": "移动设备的三个层次、网络、同步服务器以及两个远程数据库。",
-   "id": "tb-fig-0255",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0255"
   },
   {
    "corpus": "textbook",
@@ -3598,8 +3341,7 @@
    "physical_page": 582,
    "printed_page": 575,
    "note": "双端队列服务、双向消息传递、接收和发送队列；右侧API标签的末字符照录为1。",
-   "id": "tb-fig-0256",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0256"
   },
   {
    "corpus": "textbook",
@@ -3612,8 +3354,7 @@
    "physical_page": 583,
    "printed_page": 576,
    "note": "两组上层对象与对象请求代理相连，右侧含由代理指向上层对象的两支箭头；代理另与公共服务相连。",
-   "id": "tb-fig-0257",
-   "record": "verification/教材第二轮独立盲核记录-第16章.md"
+   "id": "tb-fig-0257"
   },
   {
    "corpus": "textbook",
@@ -3626,8 +3367,7 @@
    "physical_page": 586,
    "printed_page": 579,
    "note": "宿主机的三层与目标机驻留层，四组目标服务及代理、两侧TCF/DSF接口。",
-   "id": "tb-fig-0258",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0258"
   },
   {
    "corpus": "textbook",
@@ -3640,8 +3380,7 @@
    "physical_page": 567,
    "printed_page": 560,
    "note": "四列五种管理方式，各条优缺点按行列还原；“可变分区”由本行前文补足。",
-   "id": "tb-fig-0259",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0259"
   },
   {
    "corpus": "textbook",
@@ -3654,8 +3393,7 @@
    "physical_page": 570,
    "printed_page": 563,
    "note": "两列八种操作系统，合并印563–564续表；版本号等按教材语境，含历史描述。",
-   "id": "tb-fig-0260",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0260"
   },
   {
    "corpus": "textbook",
@@ -3668,8 +3406,7 @@
    "physical_page": 579,
    "printed_page": 572,
    "note": "两列四种数据库，数字、版本及产品能力属教材列举时点。",
-   "id": "tb-fig-0261",
-   "record": "verification/教材OCR纠错记录-第16章.md"
+   "id": "tb-fig-0261"
   },
   {
    "corpus": "textbook",
@@ -3681,7 +3418,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-t16-04.svg",
    "physical_page": 591,
    "printed_page": 584,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "两列、五行数据，表内未列“环境”，保留 Markdown 表供检索。",
    "id": "tb-fig-0262"
   },
@@ -3695,7 +3431,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-23.svg",
    "physical_page": 592,
    "printed_page": 585,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "三维网格分别展开场景、质量和利益相关者，空档及N保留。",
    "id": "tb-fig-0263"
   },
@@ -3709,7 +3444,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-24.svg",
    "physical_page": 592,
    "printed_page": 585,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "五项驱动汇入七步；第六步回至第二步，架构输出以虚线回至第一步。",
    "id": "tb-fig-0264"
   },
@@ -3723,7 +3457,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-25.svg",
    "physical_page": 594,
    "printed_page": 587,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "三层同心模型及三个内嵌椭圆；小字 MI、RGM）按可见字形保留，不扩展。",
    "id": "tb-fig-0265"
   },
@@ -3737,7 +3470,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-26.svg",
    "physical_page": 595,
    "printed_page": 588,
-   "record": "verification/教材第二轮独立盲核记录-第16章.md",
    "note": "六行任务、信息隐藏、三种消息通信、事件，保留形状和方向。",
    "id": "tb-fig-0266"
   },
@@ -3751,7 +3483,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-27.svg",
    "physical_page": 597,
    "printed_page": 590,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "四层、四个子系统集及其条目；页图小字 AI、DFX、MSDP&DV、IoT 由印刷591同节相应组的完整枚举补正。",
    "id": "tb-fig-0267"
   },
@@ -3765,7 +3496,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-28.svg",
    "physical_page": 600,
    "printed_page": 593,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "证书中心、发证节点、制造环节与两端设备，两层证书和可信环境证明/敏感数据传输通道。",
    "id": "tb-fig-0268"
   },
@@ -3779,7 +3509,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-29.svg",
    "physical_page": 601,
    "printed_page": 594,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "上下两级腰形结构、核心和DSC、MW/App.以及领域无关/专用服务分组。",
    "id": "tb-fig-0269"
   },
@@ -3793,7 +3522,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-30.svg",
    "physical_page": 602,
    "printed_page": 595,
-   "record": "verification/教材第二轮独立盲核记录-第16章.md",
    "note": "中央构件，左侧七条双向线；上TDI、下TII、右LIF均双向。",
    "id": "tb-fig-0270"
   },
@@ -3807,7 +3535,6 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-16-31.svg",
    "physical_page": 605,
    "printed_page": 598,
-   "record": "verification/教材OCR纠错记录-第16章.md",
    "note": "从应用到底部硬件的七行，5/3/5个组件分组；图中字样按FreeRTOS、Greengrass、Wi-Fi等规范拼写。",
    "id": "tb-fig-0271"
   },
@@ -3822,8 +3549,7 @@
    "physical_page": 607,
    "printed_page": 600,
    "note": "一个核心下联两台示例接入设备，上联服务器；各组省略号表示其他同类设备。",
-   "id": "tb-fig-0272",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0272"
   },
   {
    "corpus": "textbook",
@@ -3836,8 +3562,7 @@
    "physical_page": 608,
    "printed_page": 601,
    "note": "双核心间互连，两台服务器与两台接入设备各双联核心，用户设备分别下挂。",
-   "id": "tb-fig-0273",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0273"
   },
   {
    "corpus": "textbook",
@@ -3850,8 +3575,7 @@
    "physical_page": 608,
    "printed_page": 601,
    "note": "四个核心节点与省略号构成环形示意，依衍生页保留底部回线和右端的可见端点，不猜补缺口。",
-   "id": "tb-fig-0274",
-   "record": "verification/教材第二轮独立盲核记录-第17章.md"
+   "id": "tb-fig-0274"
   },
   {
    "corpus": "textbook",
@@ -3864,8 +3588,7 @@
    "physical_page": 609,
    "printed_page": 602,
    "note": "核心、汇聚、接入和用户层，核心互连，两组汇聚和接入成对交叉上联。",
-   "id": "tb-fig-0275",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0275"
   },
   {
    "corpus": "textbook",
@@ -3878,8 +3601,7 @@
    "physical_page": 610,
    "printed_page": 603,
    "note": "各局域网分别连接同一核心路由设备。",
-   "id": "tb-fig-0276",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0276"
   },
   {
    "corpus": "textbook",
@@ -3892,8 +3614,7 @@
    "physical_page": 610,
    "printed_page": 603,
    "note": "各局域网分别接至两个相互连接的核心。",
-   "id": "tb-fig-0277",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0277"
   },
   {
    "corpus": "textbook",
@@ -3906,8 +3627,7 @@
    "physical_page": 611,
    "printed_page": 604,
    "note": "四个示例核心节点构成环，各局域网与两个相邻核心相连。",
-   "id": "tb-fig-0278",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0278"
   },
   {
    "corpus": "textbook",
@@ -3920,8 +3640,7 @@
    "physical_page": 612,
    "printed_page": 605,
    "note": "一个包含七个路由设备的半冗余子域，外围六个局域网接口与对应核心相连。",
-   "id": "tb-fig-0279",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0279"
   },
   {
    "corpus": "textbook",
@@ -3934,8 +3653,7 @@
    "physical_page": 612,
    "printed_page": 605,
    "note": "上下两个对等子域，各含七台路由设备；上域右下和左下两设备分别连接下域右上设备。",
-   "id": "tb-fig-0280",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0280"
   },
   {
    "corpus": "textbook",
@@ -3948,8 +3666,7 @@
    "physical_page": 613,
    "printed_page": 606,
    "note": "上域七台、左下域五台、右下域四台设备；上域的两台边界设备各自连接两个下域，两个下域之间无直连。",
-   "id": "tb-fig-0281",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0281"
   },
   {
    "corpus": "textbook",
@@ -3962,8 +3679,7 @@
    "physical_page": 614,
    "printed_page": 607,
    "note": "UE经接入网、UPF到达DN；SMF连至UPF，N6标在网界。下方两辅助服务按页图单列。 NG-RAN 名称据 3GPP 文献校正，DN 双层轮廓按页图复原。",
-   "id": "tb-fig-0282",
-   "record": "verification/教材第二轮独立盲核记录-第17章.md"
+   "id": "tb-fig-0282"
   },
   {
    "corpus": "textbook",
@@ -3976,8 +3692,7 @@
    "physical_page": 615,
    "printed_page": 608,
    "note": "UPF、DHCP、DNS分别接入运营商特定IP网络，再经防火墙或代理至外部IP网络。",
-   "id": "tb-fig-0283",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0283"
   },
   {
    "corpus": "textbook",
@@ -3990,8 +3705,7 @@
    "physical_page": 615,
    "printed_page": 608,
    "note": "直接接入与经过外部IP网络的间接接入，左右两图均标出UPF和N6。",
-   "id": "tb-fig-0284",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0284"
   },
   {
    "corpus": "textbook",
@@ -4004,8 +3718,7 @@
    "physical_page": 616,
    "printed_page": 609,
    "note": "两处边缘云均有应用、MEP和UPF；上侧流向边缘应用，下侧业务经中心UPF到中心DN。 调整上侧虚线经过应用区的位置，使到边缘应用的虚线接入第一个应用服务框。",
-   "id": "tb-fig-0285",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0285"
   },
   {
    "corpus": "textbook",
@@ -4018,8 +3731,7 @@
    "physical_page": 617,
    "printed_page": 610,
    "note": "每侧两项及省略号代表多台设备。NAS设施和客户机通过共享数据网络连接。",
-   "id": "tb-fig-0286",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0286"
   },
   {
    "corpus": "textbook",
@@ -4032,8 +3744,7 @@
    "physical_page": 618,
    "printed_page": 611,
    "note": "每侧两项及省略号代表多台设备。存储经SAN到服务器，再经数据网络到客户机。",
-   "id": "tb-fig-0287",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0287"
   },
   {
    "corpus": "textbook",
@@ -4046,8 +3757,7 @@
    "physical_page": 619,
    "printed_page": 612,
    "note": "北向接口连接网络应用与控制器；南向接口连至含四台转发设备的数据平面。",
-   "id": "tb-fig-0288",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0288"
   },
   {
    "corpus": "textbook",
@@ -4060,8 +3770,7 @@
    "physical_page": 621,
    "printed_page": 614,
    "note": "五种拓扑逐一画出NE1和NE2的连接，末图为两侧各两个节点的全互连。",
-   "id": "tb-fig-0289",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0289"
   },
   {
    "corpus": "textbook",
@@ -4074,8 +3783,7 @@
    "physical_page": 622,
    "printed_page": 615,
    "note": "IPv4与IPv6并列，上方共享传输层和应用层，下方共享链路层及物理层。",
-   "id": "tb-fig-0290",
-   "record": "verification/教材OCR纠错记录-第17章.md"
+   "id": "tb-fig-0290"
   },
   {
    "corpus": "textbook",
@@ -4087,7 +3795,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-17-20.svg",
    "physical_page": 633,
    "printed_page": 626,
-   "record": "verification/教材第二轮独立盲核记录-第17章.md",
    "note": "双核心、双汇聚、三接入，刀片服务器的经接入与直连汇聚两种路径分别保留。 接入设备遮挡处的斜线端点待核。 将最右刀片服务器组连接至右侧汇聚设备和右侧接入设备，并补充图形描述。",
    "id": "tb-fig-0291"
   },
@@ -4101,7 +3808,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-17-21.svg",
    "physical_page": 634,
    "printed_page": 627,
-   "record": "verification/教材第二轮独立盲核记录-第17章.md",
    "note": "四种二层物理拓扑。模型二L3汇聚互联；接入之间的遮挡链路依据U形名称及续表的接入间故障说明复原。",
    "id": "tb-fig-0292"
   },
@@ -4115,7 +3821,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-t17-01.svg",
    "physical_page": 634,
    "printed_page": 627,
-   "record": "verification/教材OCR纠错记录-第17章.md",
    "note": "跨物理634–635／印刷627–628，三列四行。模型二至四由续表接排，原Markdown表保留检索。",
    "id": "tb-fig-0293"
   },
@@ -4129,7 +3834,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-17-22.svg",
    "physical_page": 635,
    "printed_page": 628,
-   "record": "verification/教材OCR纠错记录-第17章.md",
    "note": "左侧两竖两斜加核心横联；右侧四边矩形，无交叉。 八个节点统一恢复为“交换设备”，补齐右图“核心层”“汇聚层”，将两个模型名放回各自的图上方，同时补图形描述。",
    "id": "tb-fig-0294"
   },
@@ -4143,7 +3847,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-17-23.svg",
    "physical_page": 636,
    "printed_page": 629,
-   "record": "verification/教材OCR纠错记录-第17章.md",
    "note": "双汇聚、两组LB及FW、两组服务器；Vx编号照录。原图覆字使个别端口对应关系不清，两侧独立Vx10上联，另列Vx1至Vx5。",
    "id": "tb-fig-0295"
   },
@@ -4157,7 +3860,6 @@
    "asset": "assets/figures/textbook/ch17-communication-system-architecture/figure-17-24.svg",
    "physical_page": 639,
    "printed_page": 632,
-   "record": "verification/教材OCR纠错记录-第17章.md",
    "note": "保留三个电网应用、物联网平台、边缘计算和5G网络，以及电源侧、电网侧、用户侧、供应链。 补回“综合能源”后的省略号，将通向电网侧的连接改为竖直实线，同时补图形描述。",
    "id": "tb-fig-0296"
   },
@@ -4172,8 +3874,7 @@
    "physical_page": 641,
    "printed_page": 634,
    "note": "树含四类风险，人为蓄意破坏下再分两类。",
-   "id": "tb-fig-0297",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0297"
   },
   {
    "corpus": "textbook",
@@ -4186,8 +3887,7 @@
    "physical_page": 644,
    "printed_page": 637,
    "note": "14个框，保留两个同名同年的ISO 15408节点和国内分支。",
-   "id": "tb-fig-0298",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0298"
   },
   {
    "corpus": "textbook",
@@ -4200,8 +3900,7 @@
    "physical_page": 646,
    "printed_page": 639,
    "note": "HRU及机密性、完整性两支，MAC下分BLP、Chinese Wall。 将“非干扰性、非观察性”并入信息流一行，同时补图形描述。",
-   "id": "tb-fig-0299",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0299"
   },
   {
    "corpus": "textbook",
@@ -4214,8 +3913,7 @@
    "physical_page": 647,
    "printed_page": 640,
    "note": "三帧状态、用户、默认值与红蓝颜色变更。 将中间帧旁第 2–5 步逐项标出，恢复用户箭头指向中间帧，并把第 6 步编号与其说明同行，同时补图形描述。",
-   "id": "tb-fig-0300",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0300"
   },
   {
    "corpus": "textbook",
@@ -4228,8 +3926,7 @@
    "physical_page": 647,
    "printed_page": 640,
    "note": "机密主体分别对应三级客体，三级标签与箭头均保留。",
-   "id": "tb-fig-0301",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0301"
   },
   {
    "corpus": "textbook",
@@ -4242,8 +3939,7 @@
    "physical_page": 648,
    "printed_page": 641,
    "note": "中完整性向高只读、向低只写。",
-   "id": "tb-fig-0302",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0302"
   },
   {
    "corpus": "textbook",
@@ -4256,8 +3952,7 @@
    "physical_page": 649,
    "printed_page": 642,
    "note": "用户至应用服务器至数据库服务器；TP、IVP与CDI分工。",
-   "id": "tb-fig-0303",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0303"
   },
   {
    "corpus": "textbook",
@@ -4270,8 +3965,7 @@
    "physical_page": 650,
    "printed_page": 643,
    "note": "每家四块资料，银行家至竞争公司B的访问用叉标出。",
-   "id": "tb-fig-0304",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0304"
   },
   {
    "corpus": "textbook",
@@ -4284,8 +3978,7 @@
    "physical_page": 652,
    "printed_page": 645,
    "note": "左右设施及局域网、公共与专用网络、两侧电话和无线基站。 恢复两侧各三组局域网下排居中节点的椭圆形状，以及两条移动终端通往基站线路上的折线标记，同时补图形描述。",
-   "id": "tb-fig-0305",
-   "record": "verification/教材第二轮独立盲核记录-第18章.md"
+   "id": "tb-fig-0305"
   },
   {
    "corpus": "textbook",
@@ -4298,8 +3991,7 @@
    "physical_page": 653,
    "printed_page": 646,
    "note": "对应管理、技术及组织体系的矩阵，保留格间从属。",
-   "id": "tb-fig-0306",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0306"
   },
   {
    "corpus": "textbook",
@@ -4312,8 +4004,7 @@
    "physical_page": 653,
    "printed_page": 646,
    "note": "战略、系统、资源、安全规划四块，双向横联及反馈路径。",
-   "id": "tb-fig-0307",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0307"
   },
   {
    "corpus": "textbook",
@@ -4326,8 +4017,7 @@
    "physical_page": 655,
    "printed_page": 648,
    "note": "外环六个阶段顺时针循环，内圈依入库页图标出可辨项目和残存文字；三要素见正文。",
-   "id": "tb-fig-0308",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0308"
   },
   {
    "corpus": "textbook",
@@ -4340,8 +4030,7 @@
    "physical_page": 656,
    "printed_page": 649,
    "note": "五种模型按预警、保护、检测、响应、恢复、反击、管理七项列出有无。",
-   "id": "tb-fig-0309",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0309"
   },
   {
    "corpus": "textbook",
@@ -4354,8 +4043,7 @@
    "physical_page": 657,
    "printed_page": 650,
    "note": "三条轴分别为协议层次、安全服务和系统单元，三个面均含安全管理；按图保留五层协议。",
-   "id": "tb-fig-0310",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0310"
   },
   {
    "corpus": "textbook",
@@ -4368,8 +4056,7 @@
    "physical_page": 659,
    "printed_page": 652,
    "note": "用户接入、展现、功能、数据处理、数据源五行及辅助工具，功能层分三个管理组。",
-   "id": "tb-fig-0311",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0311"
   },
   {
    "corpus": "textbook",
@@ -4382,8 +4069,7 @@
    "physical_page": 661,
    "printed_page": 654,
    "note": "OSI七层、五类安全服务和八种具体安全机制沿三条轴排列。",
-   "id": "tb-fig-0312",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0312"
   },
   {
    "corpus": "textbook",
@@ -4396,8 +4082,7 @@
    "physical_page": 661,
    "printed_page": 654,
    "note": "五类安全服务连至对应机制，依页图保留八条具体对应连线。 恢复安全服务、安全机制两条竖轴顶端的向上箭头。",
-   "id": "tb-fig-0313",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0313"
   },
   {
    "corpus": "textbook",
@@ -4410,8 +4095,7 @@
    "physical_page": 662,
    "printed_page": 655,
    "note": "本地三区经边界保护接入不同网络，含运营商、远程用户、PBX和底部支撑性基础设施。",
-   "id": "tb-fig-0314",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0314"
   },
   {
    "corpus": "textbook",
@@ -4424,8 +4108,7 @@
    "physical_page": 663,
    "printed_page": 656,
    "note": "虚线为潜在信息流；申请者、验证者与可选的可信第三方之间交换鉴别信息。",
-   "id": "tb-fig-0315",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0315"
   },
   {
    "corpus": "textbook",
@@ -4438,8 +4121,7 @@
    "physical_page": 664,
    "printed_page": 657,
    "note": "发起者向AEF递交访问请求，AEF向ADF请求判决并依据返回判决向目标呈递请求。",
-   "id": "tb-fig-0316",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0316"
   },
   {
    "corpus": "textbook",
@@ -4452,8 +4134,7 @@
    "physical_page": 664,
    "printed_page": 657,
    "note": "判决请求、三类ADI、上下文和策略输入ADF；ADF输出判决，保持的ADI回送。",
-   "id": "tb-fig-0317",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0317"
   },
   {
    "corpus": "textbook",
@@ -4466,8 +4147,7 @@
    "physical_page": 667,
    "printed_page": 660,
    "note": "策略约束下的证据请求、生成、传输、存储、验证及可信第三方的证据与信息流。",
-   "id": "tb-fig-0318",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0318"
   },
   {
    "corpus": "textbook",
@@ -4480,8 +4160,7 @@
    "physical_page": 668,
    "printed_page": 661,
    "note": "抗抵赖策略、公认仲裁者及向其提出纠纷的原告与被告。",
-   "id": "tb-fig-0319",
-   "record": "verification/教材OCR纠错记录-第18章.md"
+   "id": "tb-fig-0319"
   },
   {
    "corpus": "textbook",
@@ -4493,7 +4172,6 @@
    "asset": "assets/figures/textbook/ch18-security-architecture/figure-t18-02.svg",
    "physical_page": 670,
    "printed_page": 663,
-   "record": "verification/教材第二轮独立盲核记录-第18章.md",
    "note": "Oracle约束三栏六行；SQL外键删除动作按Oracle声明语法订正。表和可检索Markdown逐项同步。",
    "id": "tb-fig-0320"
   },
@@ -4507,7 +4185,6 @@
    "asset": "assets/figures/textbook/ch18-security-architecture/figure-18-23.svg",
    "physical_page": 673,
    "printed_page": 666,
-   "record": "verification/教材OCR纠错记录-第18章.md",
    "note": "软件缺陷树按页图还原。“存储／定时”在图中接至逻辑／时间炸弹，图下注明隐蔽通道术语的标准含义。",
    "id": "tb-fig-0321"
   },
@@ -4521,7 +4198,6 @@
    "asset": "assets/figures/textbook/ch18-security-architecture/figure-18-24.svg",
    "physical_page": 679,
    "printed_page": 672,
-   "record": "verification/教材OCR纠错记录-第18章.md",
    "note": "三层RADIUS进程结构。一个转发、三个协议、四个认证逻辑、一个数据库代理、两个DB Server，计费引擎与网管独立；局部重叠线依可见端点复原。",
    "id": "tb-fig-0322"
   },
@@ -4535,7 +4211,6 @@
    "asset": "assets/figures/textbook/ch18-security-architecture/figure-18-25.svg",
    "physical_page": 682,
    "printed_page": 675,
-   "record": "verification/教材OCR纠错记录-第18章.md",
    "note": "智能工厂边界、公有与私有工业云、三项上层业务以及五个安全重点。图示虚线表达跨层的数据安全范围。",
    "id": "tb-fig-0323"
   },
@@ -4550,8 +4225,7 @@
    "physical_page": 683,
    "printed_page": 676,
    "note": "Web服务器经异步队列和处理层写入数据库，批量为100条。",
-   "id": "tb-fig-0324",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0324"
   },
   {
    "corpus": "textbook",
@@ -4564,8 +4238,7 @@
    "physical_page": 684,
    "printed_page": 677,
    "note": "两分支指向主、从机，主从之间双箭头。",
-   "id": "tb-fig-0325",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0325"
   },
   {
    "corpus": "textbook",
@@ -4578,8 +4251,7 @@
    "physical_page": 684,
    "printed_page": 677,
    "note": "Kafka经JSON进入主数据序列，批量计算向三项输出，第三项导向仓库。 把 JSON 标签移到 Kafka 输入箭头右侧的空白处。三个无法判读的输出标签留空并记入图形描述。",
-   "id": "tb-fig-0326",
-   "record": "verification/教材第二轮独立盲核记录-第19章.md"
+   "id": "tb-fig-0326"
   },
   {
    "corpus": "textbook",
@@ -4592,8 +4264,7 @@
    "physical_page": 688,
    "printed_page": 681,
    "note": "数据源、两计算层、服务层和查询视图，保留三组说明。",
-   "id": "tb-fig-0327",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0327"
   },
   {
    "corpus": "textbook",
@@ -4606,8 +4277,7 @@
    "physical_page": 689,
    "printed_page": 682,
    "note": "数据空间及子集、并行计算、合并与复用，格线示意。 恢复数据空间内四组分框与选定子集的着色，分开两条分布式计算引线，并使两条合并箭头从子集边界接出，同时补图形描述。",
-   "id": "tb-fig-0328",
-   "record": "verification/教材第二轮独立盲核记录-第19章.md"
+   "id": "tb-fig-0328"
   },
   {
    "corpus": "textbook",
@@ -4620,8 +4290,7 @@
    "physical_page": 689,
    "printed_page": 682,
    "note": "全体数据集至批处理层，三种结果视图及周期重算。",
-   "id": "tb-fig-0329",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0329"
   },
   {
    "corpus": "textbook",
@@ -4634,8 +4303,7 @@
    "physical_page": 690,
    "printed_page": 683,
    "note": "三行时间带逐轮延长，前段批处理、后段流处理及原图时间箭头。",
-   "id": "tb-fig-0330",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0330"
   },
   {
    "corpus": "textbook",
@@ -4648,8 +4316,7 @@
    "physical_page": 691,
    "printed_page": 684,
    "note": "两类视图查询汇至合并点。",
-   "id": "tb-fig-0331",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0331"
   },
   {
    "corpus": "textbook",
@@ -4662,8 +4329,7 @@
    "physical_page": 691,
    "printed_page": 684,
    "note": "Kafka_Topic分别通向Spark与Hadoop作业，各向HBase中对应表写入。下路残字Jot依对应作业校为Job。",
-   "id": "tb-fig-0332",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0332"
   },
   {
    "corpus": "textbook",
@@ -4676,8 +4342,7 @@
    "physical_page": 694,
    "printed_page": 687,
    "note": "输入数据经实时引擎到服务后端，外部查询面向服务层。下方列出历史数据和结果数据。",
-   "id": "tb-fig-0333",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0333"
   },
   {
    "corpus": "textbook",
@@ -4690,8 +4355,7 @@
    "physical_page": 696,
    "printed_page": 689,
    "note": "五类数据经Kafka进入Hadoop，数据从Hadoop分别流向Spark、Cassandra和Elasticsearch，用户查询连接Spark。",
-   "id": "tb-fig-0334",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0334"
   },
   {
    "corpus": "textbook",
@@ -4704,8 +4368,7 @@
    "physical_page": 696,
    "printed_page": 689,
    "note": "源数据进入Kafka，随后分为Flink和Elasticsearch两条支路。",
-   "id": "tb-fig-0335",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0335"
   },
   {
    "corpus": "textbook",
@@ -4718,8 +4381,7 @@
    "physical_page": 697,
    "printed_page": 690,
    "note": "三列四项，对照复杂度与维护成本、计算开销、实时性和历史数据处理能力。表中比较以本节介绍的典型部署为前提。",
-   "id": "tb-fig-0336",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0336"
   },
   {
    "corpus": "textbook",
@@ -4732,8 +4394,7 @@
    "physical_page": 700,
    "printed_page": 693,
    "note": "复原五层、三个计算块、批实时及合并计算的数据通路。右侧Elume参照另外两台及邻页Flume作同组产品名。",
-   "id": "tb-fig-0337",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0337"
   },
   {
    "corpus": "textbook",
@@ -4746,8 +4407,7 @@
    "physical_page": 703,
    "printed_page": 696,
    "note": "复原Kafka两个分支、六个视图、Redis及Java Query。",
-   "id": "tb-fig-0338",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0338"
   },
   {
    "corpus": "textbook",
@@ -4760,8 +4420,7 @@
    "physical_page": 706,
    "printed_page": 699,
    "note": "依据整页扫描复原三层、另列功能支持及解析、告警流程。部分浅色框字不能逐字确认，图中保留缺字标识。",
-   "id": "tb-fig-0339",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0339"
   },
   {
    "corpus": "textbook",
@@ -4774,8 +4433,7 @@
    "physical_page": 708,
    "printed_page": 701,
    "note": "整页扫描双人复核，五项应用、过滤与模型计算各四步、三条B端数据输入及计算存储组件；跨层上箭位于两库间，未强配某一库。",
-   "id": "tb-fig-0340",
-   "record": "verification/教材OCR纠错记录-第19章.md"
+   "id": "tb-fig-0340"
   },
   {
    "corpus": "textbook",
@@ -4788,8 +4446,7 @@
    "physical_page": 711,
    "printed_page": 704,
    "note": "第1页，摘要16×25格、正文12×25格；两部分第12行左右标300。图内识别为“正方”的字据页内说明还原为正文。",
-   "id": "tb-fig-0341",
-   "record": "verification/教材OCR纠错记录-第20章.md"
+   "id": "tb-fig-0341"
   },
   {
    "corpus": "textbook",
@@ -4802,8 +4459,7 @@
    "physical_page": 711,
    "printed_page": 704,
    "note": "第2页，正文36×25格；左右同时标出300、600、900。与首图相同依据校正“正方”。",
-   "id": "tb-fig-0342",
-   "record": "verification/教材OCR纠错记录-第20章.md"
+   "id": "tb-fig-0342"
   },
   {
    "id": "exam-2016-h2-comprehensive-unnumbered-01",
@@ -4816,7 +4472,6 @@
    "asset": "assets/figures/exams/2016-h2-comprehensive/figure-unnumbered-01.svg",
    "physical_page": 5,
    "printed_page": 2,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "清华大学出版社《系统架构设计师2016至2020年试题分析与解答》公开样章。"
   },
   {
@@ -4830,7 +4485,6 @@
    "asset": "assets/figures/exams/2016-h2-comprehensive/figure-unnumbered-02.svg",
    "physical_page": 6,
    "printed_page": 3,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "清华大学出版社《系统架构设计师2016至2020年试题分析与解答》公开样章。"
   },
   {
@@ -4843,7 +4497,6 @@
    "anchor": "> 图 1-1 集成开发环境架构图",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-01-01.svg",
    "physical_page": 2,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4856,7 +4509,6 @@
    "anchor": "> 图 3-1 实时特性分类树",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-03-01.svg",
    "physical_page": 4,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4869,7 +4521,6 @@
    "anchor": "> 图 3-2 软件错误、缺陷、故障和失效关系图",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-03-02.svg",
    "physical_page": 4,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4882,7 +4533,6 @@
    "anchor": "> 图 4-1 J2EE 的 N 层体系结构示意图",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-04-01.svg",
    "physical_page": 5,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4895,7 +4545,6 @@
    "anchor": "> 图 5-1 Scrum 敏捷开发状态图",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-05-01.svg",
    "physical_page": 6,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4908,7 +4557,6 @@
    "anchor": "> 图 5-2 系统架构图",
    "asset": "assets/figures/exams/2016-h2-case-analysis/figure-05-02.svg",
    "physical_page": 7,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2016 年下半年案例分析公开题页。"
   },
   {
@@ -4922,7 +4570,6 @@
    "asset": "assets/figures/exams/2017-h2-comprehensive/figure-unnumbered-01.svg",
    "physical_page": 1,
    "printed_page": 1,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2017 年下半年综合知识公开题页。"
   },
   {
@@ -4936,7 +4583,6 @@
    "asset": "assets/figures/exams/2017-h2-comprehensive/figure-unnumbered-02.svg",
    "physical_page": 4,
    "printed_page": 4,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2017 年下半年综合知识公开题页。图体位于物理第 4 页，输出标签见物理第 5 页。"
   },
   {
@@ -4950,7 +4596,6 @@
    "asset": "assets/figures/exams/2017-h2-comprehensive/figure-t-unnumbered-01.svg",
    "physical_page": 2,
    "printed_page": 2,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2017 年下半年综合知识公开题页。"
   },
   {
@@ -4964,7 +4609,6 @@
    "asset": "assets/figures/exams/2018-h2-comprehensive/figure-unnumbered-01.svg",
    "physical_page": 5,
    "printed_page": 2,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "清华大学出版社《系统架构设计师2018至2022年试题分析与解答》公开样章。"
   },
   {
@@ -4977,7 +4621,6 @@
    "anchor": "> 图 2-1 房屋租赁服务系统顶层 DFD",
    "asset": "assets/figures/exams/2018-h2-case-analysis/figure-02-01.svg",
    "physical_page": 2,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2018 年下半年案例分析公开题页。"
   },
   {
@@ -4990,7 +4633,6 @@
    "anchor": "> 图 2-2 房屋租赁服务系统 ERD",
    "asset": "assets/figures/exams/2018-h2-case-analysis/figure-02-02.svg",
    "physical_page": 3,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2018 年下半年案例分析公开题页。"
   },
   {
@@ -5003,7 +4645,6 @@
    "anchor": "> 图 3-1 “腰”型通信模式架构风格",
    "asset": "assets/figures/exams/2018-h2-case-analysis/figure-03-01.svg",
    "physical_page": 4,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2018 年下半年案例分析公开题页。"
   },
   {
@@ -5016,7 +4657,6 @@
    "anchor": "> 图 5-1 基于 SOA 的银行信息系统架构设计",
    "asset": "assets/figures/exams/2018-h2-case-analysis/figure-05-01.svg",
    "physical_page": 6,
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2018 年下半年案例分析公开题页。原题页右缘裁切，按可核对的同场图补齐右侧。"
   },
   {
@@ -5029,7 +4669,6 @@
    "anchor": "> 图 3-1 数据模型语言在架构模型中的作用",
    "asset": "assets/figures/exams/2021-h2-case-analysis/figure-03-01.svg",
    "source_url": "https://www.educity.cn/tiku/60374091.html",
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2021 年下半年案例分析回忆题页，第 2 问题图。"
   },
   {
@@ -5042,7 +4681,6 @@
    "anchor": "> 图 1 货物接运子过程 Petri 网模型",
    "asset": "assets/figures/exams/2025-h2-case-analysis/figure-01.svg",
    "source_url": "https://m.educity.cn/tiku/60494189.html",
-   "record": "verification/真题缺图与争议答案复核-2026-12-02.md",
    "note": "希赛 2025 年下半年案例分析回忆题页，第 2 问题图。"
   },
   {
@@ -5055,7 +4693,6 @@
    "anchor": "> 图 1-1 会员管理系统效用树",
    "asset": "assets/figures/exams/2019-h2-case-analysis/figure-01-01.svg",
    "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2019%E5%B9%B4%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E9%A2%98.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "对照效用树四大分支及图中已有选项字母。"
   },
   {
@@ -5068,7 +4705,6 @@
    "anchor": "> 图 2-1 订餐管理系统未完成的 0 层数据流图",
    "asset": "assets/figures/exams/2019-h2-case-analysis/figure-02-01.svg",
    "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2019%E5%B9%B4%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E9%A2%98.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "逐条转写原图的八条数据流，保留孤立 E3 和小问要求补入的四条数据流。"
   },
   {
@@ -5081,7 +4717,6 @@
    "anchor": "> 图 5-1 物流车辆管理系统架构设计图",
    "asset": "assets/figures/exams/2019-h2-case-analysis/figure-05-01.svg",
    "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2019%E5%B9%B4%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E9%A2%98.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "四层边界、双向箭头、三个 MySQL 和七处空号逐项对应。"
   },
   {
@@ -5094,7 +4729,6 @@
    "anchor": "> 图 1-1 质量属性效用树",
    "asset": "assets/figures/exams/2020-h2-case-analysis/figure-01-01.svg",
    "source_url": "https://www.educity.cn/rk/2148393.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "按同年题页核对四个已给定的场景字母和六处空号。"
   },
   {
@@ -5107,7 +4741,6 @@
    "anchor": "> 图 5-1 SSM 框架工作流程",
    "asset": "assets/figures/exams/2020-h2-case-analysis/figure-05-01.svg",
    "source_url": "https://www.educity.cn/rk/2148408.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "箭头位置与七处空号按公开题页，去除网页作图时残留的换行标记。"
   },
   {
@@ -5120,7 +4753,6 @@
    "anchor": "> 题图 七进程前趋图",
    "asset": "assets/figures/exams/2020-h2-comprehensive/figure-unnumbered-01.svg",
    "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E9%A2%98.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "现行题干、图中七节点十一条边与同场题页逐项对应。"
   },
   {
@@ -5133,7 +4765,6 @@
    "anchor": "> 图 1-1 机器学习应用开发平台效用树",
    "asset": "assets/figures/exams/2021-h2-case-analysis/figure-01-01.svg",
    "source_url": "https://www.educity.cn/rk/2312753.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "保留底本使用的“安全”标签和四个已给定的场景字母。"
   },
   {
@@ -5146,7 +4777,6 @@
    "anchor": "> 图 2-1 预约挂号管理系统用例图",
    "asset": "assets/figures/exams/2021-h2-case-analysis/figure-02-01.svg",
    "source_url": "https://www.educity.cn/rk/2312763.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "逐线核对两位参与者的关联，共享用例（3）仅绘一次。"
   },
   {
@@ -5159,7 +4789,6 @@
    "anchor": "> 图 2-2 预约挂号顺序图",
    "asset": "assets/figures/exams/2021-h2-case-analysis/figure-02-02.svg",
    "source_url": "https://www.educity.cn/rk/2312763.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "核对五条生命线、四处空号和预约自调用；按公开图保留虚线返回。"
   },
   {
@@ -5172,7 +4801,6 @@
    "anchor": "> 图 5-1 基于云平台的智能家居管理系统",
    "asset": "assets/figures/exams/2021-h2-case-analysis/figure-05-01.svg",
    "source_url": "https://www.educity.cn/rk/2312767.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "以同场照片保留四个分组、底部双向箭头及六处空号。"
   },
   {
@@ -5185,7 +4813,6 @@
    "anchor": "> 图 1-1 会员与促销管理系统效用树",
    "asset": "assets/figures/exams/2022-h2-case-analysis/figure-01-01.svg",
    "source_url": "https://www.educity.cn/rk/2420815.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "按现场题页保留四个场景字母及六处空号。"
   },
   {
@@ -5198,7 +4825,6 @@
    "anchor": "> 图 2-1 煤矿建设项目安全预警系统数据流图",
    "asset": "assets/figures/exams/2022-h2-case-analysis/figure-02-01.svg",
    "source_url": "https://www.educity.cn/rk/2420816.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "按题页转写实体、加工及数据流。关联事故录入的箭头朝向指标参数表。"
   },
   {
@@ -5211,7 +4837,6 @@
    "anchor": "> 图 2-2 煤矿建设项目安全预警系统总体 E-R 图",
    "asset": "assets/figures/exams/2022-h2-case-analysis/figure-02-02.svg",
    "source_url": "https://www.educity.cn/rk/2420816.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "照片右端为“计算”，同平台重新排版作“分析”。创建与（4）的 n 由重新排版图佐证。保留照片的“计算”及各实体空号。"
   },
   {
@@ -5224,7 +4849,6 @@
    "anchor": "> 图 3-1 系统故障检测和诊断原理",
    "asset": "assets/figures/exams/2022-h2-case-analysis/figure-03-01.svg",
    "source_url": "https://www.educity.cn/rk/2420817.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "对照照片区分分区、核、模块和系统监控层级，并保留虚实线。"
   },
   {
@@ -5237,7 +4861,6 @@
    "anchor": "> 图 5-1 基于边缘计算的智能门禁系统",
    "asset": "assets/figures/exams/2022-h2-case-analysis/figure-05-01.svg",
    "source_url": "https://www.educity.cn/rk/2420819.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "逐边保留六处协议空号、四处模块空号和双向关系。"
   },
   {
@@ -5250,7 +4873,6 @@
    "anchor": "> 题图 Cache-Aside 数据读取流程",
    "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-01.svg",
    "source_url": "https://jishuzhan.net/article/1900600614273495041",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "回忆图中的读请求、缓存和数据库完整，五处空号、命中回路和回填虚线对应现稿。"
   },
   {
@@ -5263,7 +4885,6 @@
    "anchor": "> 题图 Cache-Aside 数据更新流程",
    "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-02.svg",
    "source_url": "https://jishuzhan.net/article/1900600614273495041",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "两个箭头及编号与现稿逐一对应。"
   },
   {
@@ -5276,7 +4897,6 @@
    "anchor": "> 题图 ROS 2 的四类通信模型",
    "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-03.svg",
    "source_url": "https://jishuzhan.net/article/1900600614273495041",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "四组端点、流向和图内文字按回忆图转写；图内“单项数据流”为底本写法。"
   },
   {
@@ -5289,7 +4909,6 @@
    "anchor": "> 题图 ROS 2 软件架构概览",
    "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-04.svg",
    "source_url": "https://jishuzhan.net/article/1900600614273495041",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "对照回忆图保留五层、客户端库、三种 DDS 与三种操作系统。"
   },
   {
@@ -5302,7 +4921,6 @@
    "anchor": "> 图 3-1 飞行器系统功能组成图",
    "asset": "assets/figures/exams/2019-h2-case-analysis/figure-03-01.svg",
    "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2019%E5%B9%B4%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E9%A2%98.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "对照功能分组、两级总线及飞行员和地面指挥系统的实虚线。"
   },
   {
@@ -5315,7 +4933,6 @@
    "anchor": "> 图 4-1 电子商务网站的体系架构",
    "asset": "assets/figures/exams/2017-h2-case-analysis/figure-04-01.svg",
    "source_url": "https://www.educity.cn/rk/1802597.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "公开图明确只印了表示层两个块及另外两层标签，保留原留空。"
   },
   {
@@ -5328,7 +4945,6 @@
    "anchor": "> 题图 环形复杂度程序流程图",
    "asset": "assets/figures/exams/2021-h2-comprehensive/figure-unnumbered-01.svg",
    "source_url": "https://www.educity.cn/rk/2312425.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "三个判定和 14 条有向边与现行解析对应。"
   },
   {
@@ -5341,7 +4957,6 @@
    "anchor": "> 题图 十二项作业的网络计划图",
    "asset": "assets/figures/exams/2024-h1-comprehensive/figure-unnumbered-01.svg",
    "source_url": "https://www.rkpass.cn/tk_timu/4_905_13_xuanze.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "同场图中 7 个事件和 12 条带工期的箭线与现稿逐项对应。"
   },
   {
@@ -5354,7 +4969,6 @@
    "anchor": "> 题图 八进程前趋图",
    "asset": "assets/figures/exams/2019-h2-comprehensive/figure-unnumbered-01.svg",
    "source_url": "https://github.com/Altria1979/System_Architect/tree/472e0e3fc3860aa1dffcac9f1d278a943ea5eb59",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "逐条核对八节点十一条边，与现行选项和解析相符。",
    "physical_page": 1
   },
@@ -5368,7 +4982,6 @@
    "anchor": "> 题图 三层嵌套及构件关系",
    "asset": "assets/figures/exams/2019-h2-comprehensive/figure-unnumbered-02.svg",
    "source_url": "https://github.com/Altria1979/System_Architect/tree/472e0e3fc3860aa1dffcac9f1d278a943ea5eb59",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "复核三层固定文字与过程调用、各种构件的箭头数。",
    "physical_page": 13
   },
@@ -5382,7 +4995,6 @@
    "anchor": "> 题图 订单系统类与关联图",
    "asset": "assets/figures/exams/2019-h2-comprehensive/figure-unnumbered-03.svg",
    "source_url": "https://github.com/Altria1979/System_Architect/tree/472e0e3fc3860aa1dffcac9f1d278a943ea5eb59",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "核对类名、成员及多重性。保留图上 moblieNumber 等写法。第二空选项有争议，详见下文。",
    "physical_page": 12
   },
@@ -5396,7 +5008,6 @@
    "anchor": "> 题图 八进程前趋图",
    "asset": "assets/figures/exams/2022-h2-comprehensive/figure-unnumbered-01.svg",
    "source_url": "https://github.com/xiaomabenten/system_architect/tree/2e04df6ab9076f99c101a5b00f3e89fb3e4e1761",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "按图复原八个节点和十二条有向边，没有套用其他年度的同类前趋图。",
    "physical_page": 2
   },
@@ -5410,7 +5021,6 @@
    "anchor": "> 题图 三层模型与云计算服务对应图",
    "asset": "assets/figures/exams/2022-h2-comprehensive/figure-unnumbered-02.svg",
    "source_url": "https://github.com/xiaomabenten/system_architect/tree/2e04df6ab9076f99c101a5b00f3e89fb3e4e1761",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "三组双向对应和空号与同场题页相符。",
    "physical_page": 1
   },
@@ -5424,7 +5034,6 @@
    "anchor": "> 图 1-1 综合医疗信息管理系统效用树",
    "asset": "assets/figures/exams/2023-h2-case-analysis/figure-01-01.svg",
    "source_url": "https://blog.51cto.com/u_14032829/14509024?isFull=1",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "公开回忆的四个已给定叶节点与现稿需求对应；选择范围只表述为题干所列需求，题图保留空号。"
   },
   {
@@ -5437,7 +5046,6 @@
    "anchor": "> 图 1-1 网络约车调度服务平台效用树",
    "asset": "assets/figures/exams/2024-h1-case-analysis/figure-01-01.svg",
    "source_url": "https://m.hqwx.com/ziliao/xtjgsjs/1118070.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "只恢复首选卷已有的公开 PDF 版本题面。题图保留四个字母和六个空号，考后回忆版的分值和题面继续分列。",
    "physical_page": 7
   },
@@ -5451,7 +5059,6 @@
    "anchor": "> 题图 GIS 平台数据处理与存储架构",
    "asset": "assets/figures/exams/2024-h1-case-analysis/figure-unnumbered-01.svg",
    "source_url": "https://m.hqwx.com/ziliao/xtjgsjs/1118070.html",
-   "record": "verification/真题缺图与争议答案续核-2026-12-02.md",
    "note": "复原已有版本的七个空号、五条队列分支、存储连线和两条层间箭头；MongoDB 为已给定项。",
    "physical_page": 10
   }

@@ -1,6 +1,6 @@
 # assets —— 图片与图表资产
 
-本目录存放根据仓库现有 PDF 页面或 OCR 文本整理的图片与 SVG 图表，供正文使用 Markdown 图片语法引用。教材 SVG 资产见[图表登记簿](../catalog/figures.json)。
+本目录存放根据仓库现有 PDF 页面或 OCR 文本整理的图片与 SVG 图表，供正文使用 Markdown 图片语法引用。教材与真题 SVG 资产见[图表登记簿](../catalog/figures.json)。
 
 ## 目录约定
 

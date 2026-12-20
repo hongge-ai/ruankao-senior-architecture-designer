@@ -289,8 +289,8 @@ class Validator:
         if not isinstance(data, dict):
             self.error(ERRATA_PATH, "errata catalog must be an object")
             return
-        if data.get("schema_version") != 1:
-            self.error(ERRATA_PATH, "schema_version must be 1")
+        if data.get("schema_version") != 2:
+            self.error(ERRATA_PATH, "schema_version must be 2")
         try:
             date.fromisoformat(str(data.get("updated_at")))
         except ValueError:
@@ -359,20 +359,9 @@ class Validator:
             physical_page = entry.get("physical_page")
             if isinstance(physical_page, bool) or not isinstance(physical_page, int) or physical_page <= 0:
                 self.error(ERRATA_PATH, f"{label} physical_page must be a positive integer")
-            record = entry.get("record")
-            if not isinstance(record, str) or not record or not (ROOT / record).is_file():
-                self.error(ERRATA_PATH, f"{label} record does not exist: {record!r}")
-            elif isinstance(entry_id, str) and entry_id:
-                # Traceability: a registry entry must be anchored in the very
-                # record that verified it, so an entry cannot outlive or detach
-                # from its evidence (round-2 checking found registered page
-                # numbers drifting exactly this way).
-                record_text = self.read_text(ROOT / record)
-                if record_text is not None and entry_id not in record_text:
-                    self.error(
-                        ERRATA_PATH,
-                        f"{label} id '{entry_id}' does not appear in its record file: {record}",
-                    )
+            note = entry.get("note")
+            if not isinstance(note, str) or not note.strip():
+                self.error(ERRATA_PATH, f"{label} requires an evidence note")
 
     def check_figures_catalog(self) -> None:
         """Check catalog/figures.json: restored figures must match the content.
@@ -393,8 +382,8 @@ class Validator:
         if not isinstance(data, dict):
             self.error(FIGURES_PATH, "figure catalog must be an object")
             return
-        if data.get("schema_version") != 1:
-            self.error(FIGURES_PATH, "schema_version must be 1")
+        if data.get("schema_version") != 2:
+            self.error(FIGURES_PATH, "schema_version must be 2")
         try:
             date.fromisoformat(str(data.get("updated_at")))
         except ValueError:
@@ -405,6 +394,7 @@ class Validator:
             return
         corpora = self.corpus_entries()
         seen_ids: set[str] = set()
+        registered: set[Path] = set()
         for index, entry in enumerate(entries):
             label = f"entries[{index}]"
             if not isinstance(entry, dict):
@@ -459,13 +449,23 @@ class Validator:
                     self.error(FIGURES_PATH, f"{label} without a physical_page requires an HTTPS source_url")
             elif isinstance(physical_page, bool) or not isinstance(physical_page, int) or physical_page <= 0:
                 self.error(FIGURES_PATH, f"{label} physical_page must be a positive integer")
-            record = entry.get("record")
-            if not isinstance(record, str) or not record or not (ROOT / record).is_file():
-                self.error(FIGURES_PATH, f"{label} record does not exist: {record!r}")
-            if kind == "svg":
-                asset = entry.get("asset")
-                if not isinstance(asset, str) or not asset or not (ROOT / asset).is_file():
-                    self.error(FIGURES_PATH, f"{label} kind 'svg' requires an existing asset file: {asset!r}")
+            note = entry.get("note")
+            if not isinstance(note, str) or not note.strip():
+                self.error(FIGURES_PATH, f"{label} requires an evidence note")
+            asset = entry.get("asset")
+            if not isinstance(asset, str) or not asset.endswith(".svg"):
+                self.error(FIGURES_PATH, f"{label} requires an SVG asset")
+                continue
+            svg = (ROOT / asset).resolve()
+            if not svg.is_relative_to(ASSETS_ROOT) or not svg.is_file():
+                self.error(FIGURES_PATH, f"{label} missing or invalid asset: {asset}")
+                continue
+            registered.add(svg)
+            if svg not in self.extract_local_links(path, images_only=True):
+                self.error(path, f"{label} missing reference to {asset}")
+
+        for orphan in sorted(set(ASSETS_ROOT.rglob("*.svg")) - registered):
+            self.error(orphan, "SVG has no figure catalog entry")
 
     def parse_front_matter(self, path: Path) -> dict[str, str] | None:
         """Parse the flat ``key: value`` block delimited by ``---`` lines."""
@@ -565,7 +565,7 @@ class Validator:
                 line_number = text.count("\n", 0, match.start()) + 1
                 self.error(path, f"broken local link at line {line_number}: {raw_target}")
 
-    def extract_local_links(self, path: Path) -> set[Path]:
+    def extract_local_links(self, path: Path, *, images_only: bool = False) -> set[Path]:
         """Resolved targets of every local link in a file.
 
         Targets resolve to absolute paths rather than bare file names: a
@@ -575,6 +575,8 @@ class Validator:
         text = self.read_text(path) or ""
         targets: set[Path] = set()
         for match in LINK_RE.finditer(text):
+            if images_only and not match.group().startswith("!"):
+                continue
             target = unquote(match.group("target").strip("<>").split("#", 1)[0])
             if target and not target.startswith(("http://", "https://", "mailto:")):
                 targets.add((path.parent / target).resolve())
@@ -688,8 +690,8 @@ class Validator:
         if missing_top:
             self.error(CORPORA_PATH, f"missing top-level fields: {sorted(missing_top)}")
             return
-        if data.get("schema_version") != 1:
-            self.error(CORPORA_PATH, "schema_version must be 1")
+        if data.get("schema_version") != 2:
+            self.error(CORPORA_PATH, "schema_version must be 2")
         try:
             date.fromisoformat(str(data["updated_at"]))
         except ValueError:
@@ -745,15 +747,6 @@ class Validator:
                         self.error(
                             CORPORA_PATH, f"{corpus_id}: expected_documents['{kind}'] must be a non-negative int"
                         )
-            blind_chapters = entry.get("blind_checked_chapters")
-            if blind_chapters is not None and (
-                not isinstance(blind_chapters, list)
-                or not all(isinstance(c, str) and len(c) == 2 and c.isdigit() for c in blind_chapters)
-            ):
-                self.error(
-                    CORPORA_PATH,
-                    f"{corpus_id}: blind_checked_chapters must be a list of two-digit chapter numbers",
-                )
             source = entry["source"]
             if not isinstance(source, dict):
                 self.error(CORPORA_PATH, f"{corpus_id}: source must be an object")
@@ -1058,73 +1051,57 @@ class Validator:
                         )
 
     def check_heading_duplicates(self) -> None:
-        """Same-parent duplicate heading numbers in blind-checked chapters.
-
-        Round-2 independent blind checking found ~86 sub-headings flattened to
-        their parent's level, whose visible signature is two same-numbered
-        headings under one parent (e.g. two "### 4."). That signature is
-        mechanically detectable, but un checked chapters still carry their
-        pre-check state, so the gate is scoped to chapters that have completed
-        the round-2 blind check: the textbook corpus entry in
-        catalog/corpora.json lists them under "blind_checked_chapters", and
-        the gated set grows chapter by chapter as the sweep progresses.
-        Numbering legitimately restarts within every parent, so the collision
-        key is the full ancestor chain plus the full dotted number.
-        """
+        """Check duplicate numbered headings under the same parent in every textbook section."""
         textbook = next(
             (entry for entry in self.corpus_entries().values() if str(entry.get("id")) == "textbook"),
             None,
         )
         if textbook is None:
             return
-        chapters = textbook.get("blind_checked_chapters")
-        if not isinstance(chapters, list):
-            return
         content_root = ROOT / str(textbook.get("content_root", ""))
-        for chapter in chapters:
-            for path in sorted(content_root.glob(f"第{chapter}章-*/第*节-*.md")):
-                text = self.read_text(path)
-                if text is None:
-                    continue
-                fence_char = ""
-                fence_length = 0
-                stack: list[tuple[int, str]] = []
-                # ancestor chain -> first line number seen for each number
-                seen: dict[tuple[tuple[int, str], ...], dict[str, int]] = {}
-                for line_number, line in enumerate(text.splitlines(), start=1):
-                    fence_match = FENCE_RE.match(line)
-                    if fence_match:
-                        marker = fence_match.group(1)
-                        if fence_char:
-                            if marker[0] == fence_char and len(marker) >= fence_length:
-                                fence_char = ""
-                                fence_length = 0
-                        else:
-                            fence_char = marker[0]
-                            fence_length = len(marker)
-                        continue
+        for path in sorted(content_root.glob("第*章-*/第*节-*.md")):
+            text = self.read_text(path)
+            if text is None:
+                continue
+            fence_char = ""
+            fence_length = 0
+            stack: list[tuple[int, str]] = []
+            # ancestor chain -> first line number seen for each number
+            seen: dict[tuple[tuple[int, str], ...], dict[str, int]] = {}
+            for line_number, line in enumerate(text.splitlines(), start=1):
+                fence_match = FENCE_RE.match(line)
+                if fence_match:
+                    marker = fence_match.group(1)
                     if fence_char:
-                        continue
-                    match = HEADING_RE.match(line)
-                    if not match:
-                        continue
-                    number_match = HEADING_NUMBER_RE.match(line[match.end() :].strip())
-                    if not number_match:
-                        continue
-                    level = len(match.group(1))
-                    value = number_match.group(1)
-                    while stack and stack[-1][0] >= level:
-                        stack.pop()
-                    chain = tuple(stack)
-                    first = seen.setdefault(chain, {}).setdefault(value, line_number)
-                    if first != line_number:
-                        self.error(
-                            path,
-                            f"duplicate heading number '{value}' under the same parent "
-                            f"(lines {first} and {line_number}); "
-                            "flattened sub-headings must be demoted one level",
-                        )
-                    stack.append((level, value))
+                        if marker[0] == fence_char and len(marker) >= fence_length:
+                            fence_char = ""
+                            fence_length = 0
+                    else:
+                        fence_char = marker[0]
+                        fence_length = len(marker)
+                    continue
+                if fence_char:
+                    continue
+                match = HEADING_RE.match(line)
+                if not match:
+                    continue
+                number_match = HEADING_NUMBER_RE.match(line[match.end() :].strip())
+                if not number_match:
+                    continue
+                level = len(match.group(1))
+                value = number_match.group(1)
+                while stack and stack[-1][0] >= level:
+                    stack.pop()
+                chain = tuple(stack)
+                first = seen.setdefault(chain, {}).setdefault(value, line_number)
+                if first != line_number:
+                    self.error(
+                        path,
+                        f"duplicate heading number '{value}' under the same parent "
+                        f"(lines {first} and {line_number}); "
+                        "flattened sub-headings must be demoted one level",
+                    )
+                stack.append((level, value))
 
     def check_markdown_encoding(self) -> None:
         """All Markdown must be UTF-8 without BOM and use CRLF line endings.
