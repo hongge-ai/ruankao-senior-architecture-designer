@@ -5061,6 +5061,18 @@
    "source_url": "https://m.hqwx.com/ziliao/xtjgsjs/1118070.html",
    "note": "复原已有版本的七个空号、五条队列分支、存储连线和两条层间箭头；MongoDB 为已给定项。",
    "physical_page": 10
+  },
+  {
+   "id": "exam-2021-h2-comprehensive-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2021年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "八进程前趋图（据解析重绘）",
+   "kind": "svg",
+   "anchor": "> 题图 八进程前趋图（据解析重绘）",
+   "asset": "assets/figures/exams/2021-h2-comprehensive/figure-unnumbered-02.svg",
+   "source_url": "https://www.educity.cn/rk/2312401.html",
+   "note": "现第 2 题据原始版第 4 题解析的完整有序对集合重绘。公开题页只佐证题干与选项，未确认原版布局。"
   }
  ]
 }

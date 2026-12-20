@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-21",
   "source_catalog": {
     "local_original": {
       "label": "本地原始版",
@@ -538,7 +538,7 @@
           "item_unit": "题"
         }
       ],
-      "notes": "75 题结构齐。"
+      "notes": "75 题结构齐。第 2 题按原始解析列出的 12 条有向边重绘，原图版式待核。"
     },
     {
       "id": "2022-h2-case-analysis",
