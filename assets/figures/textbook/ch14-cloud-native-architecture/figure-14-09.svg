@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1940 831" role="img" aria-labelledby="title desc">
 <title id="title">图 14-9 某体育用品公司全渠道业务中台总体规划示意图</title>
-<desc id="desc">业务前台、全渠道运营、业务中台、后台四横层，前台十二渠道、运营层七组、共享服务九中心，后台四系统；低清标签无可靠佐证者照录，未当作官方产品名。</desc>
+<desc id="desc">从上至下为业务前台、全渠道运营、业务中台和后台。十二个前台渠道下方是七组运营功能和九个共享服务中心。后台包括 SAP、PLM、MES 和 HR/OA。</desc>
 <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#446c78"/></marker></defs>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#19333d">
 <rect x="76" y="10" width="1850" height="88" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
@@ -15,18 +15,18 @@
 <rect x="392.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="465.5" y="59.3" font-size="16">天猫淘宝</text>
 <rect x="545.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="618.5" y="59.3" font-size="16">官方商膜</text>
+<text x="618.5" y="59.3" font-size="16">官方商城</text>
 <rect x="698.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="771.5" y="59.3" font-size="16">特跑族APP</text>
 <rect x="851.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="924.5" y="59.3" font-size="16">特购商摸</text>
+<text x="924.5" y="59.3" font-size="16">特购商城</text>
 <rect x="1004.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1077.5" y="59.3" font-size="16">CRM</text>
 <rect x="1157.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1230.5" y="49.3" font-size="16">分销商城</text>
 <text x="1230.5" y="69.3" font-size="16">B2B2C</text>
 <rect x="1310.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="1383.5" y="59.3" font-size="16">会员商坡</text>
+<text x="1383.5" y="59.3" font-size="16">会员商城</text>
 <rect x="1463.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1536.5" y="59.3" font-size="16">WMS</text>
 <rect x="1616.0" y="28" width="147.0" height="52" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -53,7 +53,7 @@
 <rect x="93.0" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="159.25" y="391.3" font-size="16">货权转移</text>
 <rect x="231.5" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="297.75" y="391.3" font-size="16">销博结算管理</text>
+<text x="297.75" y="391.3" font-size="16">销售结算管理</text>
 <rect x="379" y="160" width="285" height="275" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <text x="521.5" y="191.3" font-size="19">门店零售运营</text>
 <rect x="386.0" y="213" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -65,7 +65,7 @@
 <rect x="524.5" y="285" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="590.75" y="319.3" font-size="16">业绩管理</text>
 <rect x="386.0" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="452.25" y="391.3" font-size="16">词按管理</text>
+<text x="452.25" y="391.3" font-size="16">调拨管理</text>
 <rect x="524.5" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="590.75" y="391.3" font-size="16">发货管理</text>
 <rect x="672" y="160" width="285" height="275" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
@@ -81,7 +81,7 @@
 <rect x="679.0" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="745.25" y="391.3" font-size="16">订单接入</text>
 <rect x="817.5" y="357" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="883.75" y="391.3" font-size="16">020结算</text>
+<text x="883.75" y="391.3" font-size="16">O2O结算</text>
 <rect x="965" y="160" width="285" height="275" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <text x="1107.5" y="191.3" font-size="19">会员营销管理</text>
 <rect x="972.0" y="213" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -101,11 +101,11 @@
 <rect x="1265.0" y="213" width="161.0" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1345.5" y="247.3" font-size="16">库存管理</text>
 <rect x="1265.0" y="285" width="161.0" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="1345.5" y="319.3" font-size="16">库世管理</text>
+<text x="1345.5" y="319.3" font-size="16">库位管理</text>
 <rect x="1265.0" y="357" width="161.0" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1345.5" y="391.3" font-size="16">发货管理</text>
 <rect x="1441" y="160" width="285" height="275" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
-<text x="1583.5" y="191.3" font-size="19">智能配补树</text>
+<text x="1583.5" y="191.3" font-size="19">智能配补调</text>
 <rect x="1448.0" y="213" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1514.25" y="247.3" font-size="16">门店优先级</text>
 <rect x="1586.5" y="213" width="132.5" height="58" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -153,7 +153,7 @@
 <rect x="504" y="552" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="592.5" y="578.3" font-size="16">出入库服务</text>
 <rect x="504" y="602" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="592.5" y="628.3" font-size="16">量点服务</text>
+<text x="592.5" y="628.3" font-size="16">盘点服务</text>
 <rect x="504" y="652" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="592.5" y="678.3" font-size="16">库存可视</text>
 <rect x="700" y="510" width="193" height="196" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
@@ -169,7 +169,7 @@
 <rect x="912" y="552" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1000.5" y="578.3" font-size="16">销售结算服务</text>
 <rect x="912" y="602" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="1000.5" y="628.3" font-size="16">020结算服务</text>
+<text x="1000.5" y="628.3" font-size="16">O2O结算服务</text>
 <rect x="912" y="652" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1000.5" y="678.3" font-size="16">结算对账服务</text>
 <rect x="1108" y="510" width="193" height="196" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
@@ -179,7 +179,7 @@
 <rect x="1116" y="602" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1204.5" y="628.3" font-size="16">积分服务</text>
 <rect x="1116" y="652" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="1204.5" y="678.3" font-size="16">挫送服务</text>
+<text x="1204.5" y="678.3" font-size="16">推送服务</text>
 <rect x="1312" y="510" width="193" height="196" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <text x="1408" y="537.9" font-size="18">营销中心</text>
 <rect x="1320" y="552" width="177" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -214,5 +214,5 @@
 <rect x="1016.0" y="751" width="434.5" height="49" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1233.25" y="781.4" font-size="18">MES</text>
 <rect x="1480.5" y="751" width="434.5" height="49" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="1697.75" y="781.4" font-size="18">HR OA</text>
+<text x="1697.75" y="781.4" font-size="18">HR/OA</text>
 </g></svg>

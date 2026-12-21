@@ -2768,7 +2768,7 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-18.svg",
    "physical_page": 485,
    "printed_page": 478,
-   "note": "三横层、跨层模型对象和底部资源；两组独立的 Profile DAL 及图内“购物车、愿景／用户熟悉”依可见字形保留。",
+   "note": "表现层的 Profile 包含购物车、愿望清单和用户资料。业务逻辑层下方的数据访问层将 Profile DAL 与库存和订单数据访问分列，右侧为消息处理，模型对象跨越三层。",
    "id": "tb-fig-0212"
   },
   {
@@ -2898,7 +2898,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-05.svg",
    "physical_page": 509,
    "printed_page": 502,
-   "note": "四个并列治理域、独立市场栏、接口及资源层；保留图内三处 Wangler、平台专名和 Local/Route 字样。",
+   "note": "应用层下并列集群管理、安全隔离、监控报警和 DevOps，右侧为市场栏。下方三类 Wangler 共享计算、容器网络、存储和运行时资源。存储为 Local/Remote，容器网络为 Calico/Linux Route。",
    "id": "tb-fig-0222"
   },
   {
@@ -2924,7 +2924,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-07.svg",
    "physical_page": 512,
    "printed_page": 505,
-   "note": "流量入口、接入层、应用、中台及基础设施逐层映射；下方混合态标签不代表新增分组。保留四个域名小格，模糊后缀照录。",
+   "note": "左侧为原有环境，右侧为云上环境，均按流量入口、接入层、应用、中台、基础设施排列。两侧外部域名分别为 sto-express.cn、sto.cn，内部均为 stosystem.com。",
    "id": "tb-fig-0224"
   },
   {
@@ -2950,7 +2950,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-09.svg",
    "physical_page": 516,
    "printed_page": 509,
-   "note": "业务前台、全渠道运营、业务中台、后台四横层，前台十二渠道、运营层七组、共享服务九中心，后台四系统；低清标签无可靠佐证者照录，未当作官方产品名。",
+   "note": "从上至下为业务前台、全渠道运营、业务中台和后台。十二个前台渠道下方是七组运营功能和九个共享服务中心。后台包括 SAP、PLM、MES 和 HR/OA。",
    "id": "tb-fig-0226"
   },
   {
@@ -3392,7 +3392,7 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-t16-02.svg",
    "physical_page": 570,
    "printed_page": 563,
-   "note": "两列八种操作系统，合并印563–564续表；版本号等按教材语境，含历史描述。",
+   "note": "名称、简介两列，合并印刷页 563–564 八种嵌入式操作系统。Android 的 78.1% 对应 2013 年第四季度全球智能手机出货量占比。VRTX 版本号沿用底本，分隔方式待核。",
    "id": "tb-fig-0260"
   },
   {
@@ -4250,7 +4250,7 @@
    "asset": "assets/figures/textbook/ch19-big-data-architecture/figure-19-03.svg",
    "physical_page": 684,
    "printed_page": 677,
-   "note": "Kafka经JSON进入主数据序列，批量计算向三项输出，第三项导向仓库。 把 JSON 标签移到 Kafka 输入箭头右侧的空白处。三个无法判读的输出标签留空并记入图形描述。",
+   "note": "Kafka 通过 JSON 输入不可变主数据序列，批量重新计算产生预处理视图。三个并列的输出均为 CSV 文件，最右侧输出连到 Amazon Redshift。",
    "id": "tb-fig-0326"
   },
   {

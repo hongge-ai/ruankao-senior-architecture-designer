@@ -32,7 +32,13 @@
 
 - 大纲按入库 69 页扫描件的物理页复核。正文单元的现行页码参见[大纲页码映射](sources/00-系统架构设计师考试大纲/README.md#大纲页码映射)。
 
-教材勘误和图表直接按登记的页码、图题与说明回查。涉及模型版本、论文、组织和产品沿革的外部对照资料，见[教材 OCR 修订依据](verification/教材OCR修订依据.md)，只用于核定对应事实，不能证明纸书原字形。对照术语或技术规范时，如需复查早期引用的外部资料，可在[固定版本的来源明细](https://github.com/hongge-ai/ruankao-senior-architecture-designer/tree/e8e226fb898c4164f0fb8e86c3952d5a7b70333d/verification)按章和原文检索 sources 字段。外部资料仅作旁证，不能据此推定纸书字形。
+教材勘误和图表直接按登记的页码、图题与说明回查。涉及模型版本、论文、组织、产品沿革及案例图表的外部资料，逐项出处和采用范围见[教材 OCR 修订依据](verification/教材OCR修订依据.md)。对照术语或技术规范时，如需复查早期引用的外部资料，可在[固定版本的来源明细](https://github.com/hongge-ai/ruankao-senior-architecture-designer/tree/e8e226fb898c4164f0fb8e86c3952d5a7b70333d/verification)按章和原文检索 sources 字段。外部资料仅作旁证，不能据此推定纸书字形。
+
+2026-12-21 核对的案例及图表资料包括以下几组。
+
+- 中国信息物理系统发展论坛《信息物理系统白皮书（2017）》（2017 年 3 月 1 日）第 4.2.4 节，印刷页 53、56，用于核对企业用户与工业产品的关系及“单调角色”原词。
+- [张逸的 PetShop 架构分析](https://www.cnblogs.com/wayfarer/archive/2006/04/14/375382.html)、[InfoQ 对同程旅行彭涛的访谈](https://www.infoq.cn/article/4hvcpzwmbgsubyongzju)、阿里云的[申通](https://developer.aliyun.com/article/765558)和[特步](https://developer.aliyun.com/article/771012)案例，用于核对图 13-18、14-5、14-7、14-9、14-10 的同位标签。Matyashovskyy 的 [DZone 文章](https://dzone.com/articles/lambda-architecture-with-apache-spark)所附[管道图](https://dz2cdn1.dzone.com/storage/temp/3361695-modern-pipeline.png)仅用于识别图 19-3 中三个文件图标的 CSV 格式。
+- 表 16-2 对照[西门子回顾](https://blogs.sw.siemens.com/embedded-software/2018/01/04/james-f-ready-rip/)、[开放手机联盟成立公告](https://www.openhandsetalliance.com/press_110507.html)及 [2014 年报道的 IDC 季度出货量](https://mobilesyrup.com/2014/02/12/idc-says-android-had-78-1-of-the-q4-market-share/)。后者用于给出 78.1% 的可核统计口径，教材未注明数据来源。
 
 ### 源文件与可追溯性限制
 
@@ -89,6 +95,7 @@
 - 2024 年上半年使用 beingod0 的[访客回忆](https://blog.csdn.net/beingod0/article/details/139228143)、[车载回忆](https://blog.csdn.net/beingod0/article/details/139226411)及[另一访客图预览](https://github.com/xxlllq/system_architect/blob/9e64d3d3ced55fafc2b4feac59d326538694d4f1/%E9%A1%B9%E7%9B%AE%E5%9B%BE%E7%89%87/2024%E5%B9%B4%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88%E8%80%83%E8%AF%95%E7%A7%91%E7%9B%AE%E4%BA%8C%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.jpg)。后者与同版培训整理稿物理第 23 页图形一致。
 - 2024 年下半年对照软考诸葛老师的[案例回忆图](https://jishuzhan.net/article/1900600614273495041)、[后期 Web 图](https://i-blog.csdnimg.cn/direct/666a184c097c4f8981ef8474b762041b.png)与[另一份故障树文字答案](https://www.cnblogs.com/yangykaifa/p/19328433)。另据[里斯本大学课程图](https://web.tecnico.ulisboa.pt/~joaofernandoferreira/2021/SoftSpec/jff/img/diag-fault-tree2.png)翻译故障树，单列在解析中。
 - 2025 年上半年题图取自[梦回大唐的回忆卷](https://www.cnblogs.com/BitX/p/19045006)，另核对[智能体开发者社区回忆版](https://adg.csdn.net/694de2b65b9f5f31781ad631.html)；下半年餐饮题图取自[希赛第四题](https://m.educity.cn/tiku/60494187.html)。
+- 综合知识对照[码农卿哥](https://blog.csdn.net/qq_36268452/article/details/146291127)和 [ProcessOn](https://www.processon.com/view/6732ec25be9d2e22e510e6ad) 的 2024 下半年回忆，以及[尚大教育](https://cloud.tencent.com/developer/news/2604467)和[小志](https://blog.csdn.net/li1325169021/article/details/148701484)的 2025 上半年回忆。仅核对建模、效用树、治理框架和半双工题的选项差异。
 
 ## 4. AI 辅助学习手册
 
