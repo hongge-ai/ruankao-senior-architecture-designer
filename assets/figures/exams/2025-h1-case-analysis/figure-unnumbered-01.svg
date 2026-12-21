@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="554" viewBox="0 0 900 554" role="img" aria-labelledby="title desc">
+  <title id="title">题图 解释器体系结构风格</title>
+  <desc id="desc">输入指向左上的矩形 1。1 与左下的圆形 3 双向相连，同时指向右下的矩形 2。被解释执行的程序也指向 2。2 将选择的指令和数据交给 3，由 3 输出。粗箭头标出存储器、计算状态机和数据存储。右下角标有获取/存储。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="900" height="554" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <defs><marker id="wide" markerWidth="21" markerHeight="19" refX="14" refY="9.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 21 9.5 0 19Z" fill="#6789a5"/></marker></defs>
+    <path d="M412 48 353 108" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <path d="M470 48 547 116" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <path d="M442 51 610 304" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <path d="M93 302 186 353" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <path d="M401 470 295 264" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <path d="M423 470 455 443" fill="none" stroke="#6789a5" stroke-width="8" marker-end="url(#wide)"/>
+    <rect x="158" y="124" width="190" height="108" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="253.0" y="186.4" font-size="24" text-anchor="middle" fill="#233c50">1</text>
+    <rect x="589" y="90" width="260" height="142" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="719" y="153.35" font-size="21" text-anchor="middle" fill="#233c50">被解释执行</text>
+    <text x="719" y="183.35" font-size="21" text-anchor="middle" fill="#233c50">的程序</text>
+    <rect x="630" y="331" width="180" height="137" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="720.0" y="407.9" font-size="24" text-anchor="middle" fill="#233c50">2</text>
+    <ellipse cx="253" cy="399" rx="72" ry="72" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <text x="253" y="407.4" font-size="24" text-anchor="middle" fill="#233c50">3</text>
+    <path d="M30 181H158" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M181 399H30" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M240 327V232" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M268 232V328" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M348 174 625 342" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M720 232V331" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M630 399H325" stroke="#233c50" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="442" y="32" font-size="20" text-anchor="middle" fill="#1c5d82">存储器</text>
+    <text x="87" y="166" font-size="20" text-anchor="middle" fill="#1c5d82">输入</text>
+    <text x="95" y="382" font-size="20" text-anchor="middle" fill="#1c5d82">输出</text>
+    <text x="84" y="278" font-size="20" text-anchor="middle" fill="#1c5d82">计算状态机</text>
+    <text x="478" y="379" font-size="20" text-anchor="middle" fill="#1c5d82">选择的指令</text>
+    <text x="478" y="428" font-size="20" text-anchor="middle" fill="#1c5d82">选择的数据</text>
+    <text x="409" y="512" font-size="20" text-anchor="middle" fill="#1c5d82">数据存储</text>
+    <text x="579" y="491" font-size="20" text-anchor="middle" fill="#1c5d82">获取/存储</text>
+  </g>
+</svg>

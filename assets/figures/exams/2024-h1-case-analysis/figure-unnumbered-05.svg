@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1354" height="506" viewBox="0 0 1354 506" role="img" aria-labelledby="title desc">
+  <title id="title">题图 规控模块 AP 通信拓扑（已标注协议的参考图）</title>
+  <desc id="desc">Host 内 Vsomeipd 经 GPSAbstract 指向 Gps_localization，均用 SOME/IP。定位向 MissionPlan、BehaviorPlan、MotionPlan 和 Transform 发送 DDS，MissionPlan 也指向 BehaviorPlan。融合分别指向 BehaviorPlan 和 MotionPlan，二者双向相连。MotionPlan 经 Transform 指向 Control。VehicleAbstract 指向 BehaviorPlan、MotionPlan、Transform，与 Control 双向通信。VehicleAbstract 与 Vsomeipd、Vsomeipd 与 Host 外 MCU 分别通过 SOME/IP 双向通信。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1354" height="506" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="13" y="12" width="1146" height="477" rx="9" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="585" y="46.35" font-size="21" text-anchor="middle" fill="#1c5d82" font-weight="bold">Host</text>
+    <rect x="32" y="235" width="89" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="76.5" y="266.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">融合</text>
+    <rect x="179" y="235" width="155" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="256.5" y="266.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">BehaviorPlan</text>
+    <rect x="409" y="235" width="170" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="494.0" y="266.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">MotionPlan</text>
+    <rect x="658" y="235" width="145" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="730.5" y="266.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">Transform</text>
+    <rect x="882" y="235" width="142" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="953.0" y="266.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">Control</text>
+    <rect x="179" y="83" width="155" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="256.5" y="114.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">MissionPlan</text>
+    <rect x="409" y="83" width="170" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="494.0" y="114.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">Gps_localization</text>
+    <rect x="658" y="83" width="145" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="730.5" y="114.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">GPSAbstract</text>
+    <rect x="868" y="404" width="170" height="51" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="953.0" y="435.8" font-size="18" text-anchor="middle" fill="#233c50" font-weight="bold">VehicleAbstract</text>
+    <rect x="1102" y="83" width="44" height="382" rx="10" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text transform="translate(1124 274) rotate(90)" font-size="18" dominant-baseline="middle">Vsomeipd</text>
+    <rect x="1245" y="235" width="97" height="51" rx="9" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="1293.5" y="266.8" font-size="18" text-anchor="middle" fill="#233c50">MCU</text>
+    <path d="M1102 109H803" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M658 109H579" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M409 109H334" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M256 134V235" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M427 134Q313 153 298 235" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M494 134V235" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M559 134Q681 144 700 235" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M121 261H179" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M334 252H409" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M409 272H334" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M579 261H658" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M803 261H882" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M77 286Q241 398 443 286" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M868 429H256V286" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M494 429V286" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M731 429V286" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M935 286V404" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M971 404V286" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1038 420H1102" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1102 443H1038" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1146 252H1245" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1245 271H1146" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="933" y="94.25" font-size="15" text-anchor="middle" fill="#1c5d82">SOME/IP</text>
+    <text x="618" y="94.25" font-size="15" text-anchor="middle" fill="#1c5d82">SOME/IP</text>
+    <text x="1069" y="405.25" font-size="15" text-anchor="middle" fill="#1c5d82">SOME/IP</text>
+    <text x="1201" y="236.25" font-size="15" text-anchor="middle" fill="#1c5d82">SOME/IP</text>
+    <text x="371" y="94.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="230" y="188.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="327" y="159.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="518" y="186.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="672" y="160.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="150" y="249.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="371" y="239.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="619" y="249.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="843" y="249.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="344" y="315.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="373" y="416.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="615" y="416.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="755" y="359.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+    <text x="998" y="353.6" font-size="16" text-anchor="middle" fill="#1c5d82">DDS</text>
+  </g>
+</svg>

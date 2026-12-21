@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="553" viewBox="0 0 985 553" role="img" aria-labelledby="title desc">
+  <title id="title">题图 预约系统时序图（结构 B1，考后回忆版）</title>
+  <desc id="desc">五条生命线从左至右为（1）、预约信息、预约审核、预约请求、（9）。消息（2）至（5）依次向右，（6）至（8）依次向左，均为实线。最后（1）向预约信息发送“预约信息查询”。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="985" height="553" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="17" y="20" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="92.0" y="52" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">（1）</text>
+    <path d="M92 70V523" stroke="#60798c" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <rect x="217" y="20" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="292.0" y="52" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">预约信息</text>
+    <path d="M292 70V523" stroke="#60798c" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <rect x="417" y="20" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="492.0" y="52" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">预约审核</text>
+    <path d="M492 70V523" stroke="#60798c" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <rect x="617" y="20" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="692.0" y="52" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">预约请求</text>
+    <path d="M692 70V523" stroke="#60798c" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <rect x="817" y="20" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="892.0" y="52" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">（9）</text>
+    <path d="M892 70V523" stroke="#60798c" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <text x="192.0" y="124.3" font-size="18" text-anchor="middle" fill="#233c50">（2）</text>
+    <path d="M97 136H287" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="392.0" y="170.3" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M297 182H487" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="592.0" y="216.3" font-size="18" text-anchor="middle" fill="#233c50">（4）</text>
+    <path d="M497 228H687" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="792.0" y="262.3" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+    <path d="M697 274H887" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="792.0" y="343.3" font-size="18" text-anchor="middle" fill="#233c50">（6）</text>
+    <path d="M887 355H697" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="592.0" y="389.3" font-size="18" text-anchor="middle" fill="#233c50">（7）</text>
+    <path d="M687 401H497" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="392.0" y="435.3" font-size="18" text-anchor="middle" fill="#233c50">（8）</text>
+    <path d="M487 447H297" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="192.0" y="483.3" font-size="18" text-anchor="middle" fill="#233c50">预约信息查询</text>
+    <path d="M97 495H287" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

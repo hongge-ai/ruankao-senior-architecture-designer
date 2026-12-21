@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="808" height="513" viewBox="0 0 808 513" role="img" aria-labelledby="title desc">
+  <title id="title">题图 Redis 首次全量同步</title>
+  <desc id="desc">从向主发送（1），客户端向主写入，主执行 BGSAVE，依次执行自调用（2）、（3）。主向从发送（4），从自调用并同步到主库执行 BGSAVE 前状态。主再向从发送（5），同步到主库执行 BGSAVE 后状态。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="808" height="513" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <text x="71" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">客户端</text>
+    <path d="M71 55V490" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <text x="308" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">主</text>
+    <path d="M308 55V490" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <text x="562" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">从</text>
+    <path d="M562 55V490" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <path d="M558 86H477M393 86H312" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="435" y="92.65" font-size="19" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M75 118H164M214 118H304" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="189" y="124.65" font-size="19" text-anchor="middle" fill="#233c50">写</text>
+    <text x="388" y="158.3" font-size="18" text-anchor="middle" fill="#233c50">执行BGSAVE</text>
+    <path d="M308 185c64 0 64 53 0 53" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="395" y="217.65" font-size="19" text-anchor="middle" fill="#233c50">（2）</text>
+    <path d="M308 273c64 0 64 53 0 53" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="395" y="305.65" font-size="19" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M312 362H393M477 362H558" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="435" y="368.65" font-size="19" text-anchor="middle" fill="#233c50">（4）</text>
+    <path d="M562 362c64 0 64 53 0 53" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M312 453H393M477 453H558" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="435" y="459.65" font-size="19" text-anchor="middle" fill="#233c50">（5）</text>
+    <text x="708" y="378.95" font-size="17" text-anchor="middle" fill="#233c50">同步到主库执行</text>
+    <text x="708" y="402.95" font-size="17" text-anchor="middle" fill="#233c50">BGSAVE前状态</text>
+    <text x="708" y="454.95" font-size="17" text-anchor="middle" fill="#233c50">同步到主库执行</text>
+    <text x="708" y="478.95" font-size="17" text-anchor="middle" fill="#233c50">BGSAVE后状态</text>
+  </g>
+</svg>

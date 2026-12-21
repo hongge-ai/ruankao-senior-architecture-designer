@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="886" viewBox="0 0 894 886" role="img" aria-labelledby="title desc">
+  <title id="title">图 1 基于知识图谱的医药领域智能问答系统的架构设计方案</title>
+  <desc id="desc">终端 Webchat 向（1）提交问题并接收答案。（1）中（10）含命名实体识别、（8）、文本向量化和实体链指，右侧答案检索含（9）和语义填充。（2）下方（4）中虚线框含（3）、半结构化数据、领域知识，指向（5）。上方知识图谱构建包含 schema 定义、（6）、知识存储，以及知识图谱和（7）。箭头从下层经（6）所在区域、知识图谱所在区域逐层向上。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="894" height="886" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="122" y="18" width="748" height="49" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="496.0" y="49.5" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">终端（Webchat）</text>
+    <text x="62" y="49.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">应用层</text>
+    <text x="348" y="96.3" font-size="18" text-anchor="middle" fill="#233c50">问题</text>
+    <text x="734" y="96.3" font-size="18" text-anchor="middle" fill="#233c50">答案</text>
+    <path d="M309 67V130" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M695 130V67" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="62" y="165.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（1）</text>
+    <rect x="122" y="130" width="748" height="201" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="147" y="145" width="341" height="157" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="565" y="153" width="281" height="154" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="318" y="172.65" font-size="19" text-anchor="middle" fill="#233c50">（10）</text>
+    <text x="705" y="182.3" font-size="18" text-anchor="middle" fill="#233c50">答案检索</text>
+    <rect x="161" y="185" width="148" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="235.0" y="210.3" font-size="18" text-anchor="middle" fill="#233c50">命名实体识别</text>
+    <rect x="327" y="185" width="146" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="400.0" y="210.3" font-size="18" text-anchor="middle" fill="#233c50">（8）</text>
+    <rect x="161" y="249" width="148" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="235.0" y="274.3" font-size="18" text-anchor="middle" fill="#233c50">文本向量化</text>
+    <rect x="327" y="249" width="146" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="400.0" y="274.3" font-size="18" text-anchor="middle" fill="#233c50">实体链指</text>
+    <rect x="582" y="249" width="117" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="640.5" y="274.3" font-size="18" text-anchor="middle" fill="#233c50">（9）</text>
+    <rect x="705" y="249" width="126" height="38" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="768.0" y="274.3" font-size="18" text-anchor="middle" fill="#233c50">语义填充</text>
+    <path d="M496 380V331" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="62" y="411.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（2）</text>
+    <rect x="122" y="380" width="748" height="485" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="160" y="398" width="672" height="222" rx="0" fill="#f7fafc" stroke="#233c50" stroke-width="1.6"/>
+    <text x="253" y="510.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">知识图谱构建</text>
+    <rect x="393" y="413" width="416" height="83" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M454 432v44a56.0 10 0 0 0 112 0v-44" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="510.0" cy="432" rx="56.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="510.0" y="464.95" font-size="17" text-anchor="middle" fill="#233c50">知识图谱</text>
+    <rect x="625" y="436" width="141" height="39" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="695.5" y="461.8" font-size="18" text-anchor="middle" fill="#233c50">（7）</text>
+    <rect x="320" y="539" width="489" height="63" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M598 539V496" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="331" y="551" width="147" height="38" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="404.5" y="576.3" font-size="18" text-anchor="middle" fill="#233c50">schema定义</text>
+    <rect x="490" y="551" width="147" height="38" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="563.5" y="576.3" font-size="18" text-anchor="middle" fill="#233c50">（6）</text>
+    <rect x="649" y="551" width="147" height="38" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="722.5" y="576.3" font-size="18" text-anchor="middle" fill="#233c50">知识存储</text>
+    <rect x="160" y="657" width="672" height="190" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M563 657V590" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="299" y="701.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（4）</text>
+    <rect x="172" y="720" width="357" height="91" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <rect x="617" y="720" width="168" height="91" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="701.0" y="771.8" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+    <path d="M529 765H617" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="190" y="738" width="93" height="56" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="236" y="771.95" font-size="17" text-anchor="middle" fill="#233c50">（3）</text>
+    <rect x="303" y="738" width="93" height="56" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="349" y="760.45" font-size="17" text-anchor="middle" fill="#233c50">半结构</text>
+    <text x="349" y="783.45" font-size="17" text-anchor="middle" fill="#233c50">化数据</text>
+    <rect x="416" y="738" width="93" height="56" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="462" y="760.45" font-size="17" text-anchor="middle" fill="#233c50">领域</text>
+    <text x="462" y="783.45" font-size="17" text-anchor="middle" fill="#233c50">知识</text>
+  </g>
+</svg>

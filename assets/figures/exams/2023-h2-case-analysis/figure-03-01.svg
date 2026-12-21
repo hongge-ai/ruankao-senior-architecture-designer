@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="857" height="395" viewBox="0 0 857 395" role="img" aria-labelledby="title desc">
+  <title id="title">图 3-1 恢复块方法（2015 年同题对照）</title>
+  <desc id="desc">（1）、后备块 1 至后备块 n 执行后分别进入（2）。合格时三条路径汇合后进入（3）。不合格则转入下一后备块，最后一个后备块仍不合格时转入（4）。中间的后备块和相应的（2）用省略号表示。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="857" height="395" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="12" y="18" width="158" height="48" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="91.0" y="48.65" font-size="19" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M91 66V175" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="12" y="175" width="158" height="48" rx="2" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="91.0" y="205.65" font-size="19" text-anchor="middle" fill="#233c50">（2）</text>
+    <text x="133" y="253.95" font-size="17" text-anchor="middle" fill="#233c50">合格</text>
+    <rect x="334" y="18" width="158" height="48" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="413.0" y="48.65" font-size="19" text-anchor="middle" fill="#233c50">后备块1</text>
+    <path d="M413 66V175" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="334" y="175" width="158" height="48" rx="2" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="413.0" y="205.65" font-size="19" text-anchor="middle" fill="#233c50">（2）</text>
+    <text x="371" y="253.95" font-size="17" text-anchor="middle" fill="#233c50">合格</text>
+    <rect x="656" y="18" width="158" height="48" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="735.0" y="48.65" font-size="19" text-anchor="middle" fill="#233c50">后备块n</text>
+    <path d="M735 66V175" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="656" y="175" width="158" height="48" rx="2" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="735.0" y="205.65" font-size="19" text-anchor="middle" fill="#233c50">（2）</text>
+    <text x="643" y="253.95" font-size="17" text-anchor="middle" fill="#233c50">合格</text>
+    <path d="M91 223V284H679V223" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <path d="M413 223V323" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M735 223V323" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="790" y="279.95" font-size="17" text-anchor="middle" fill="#233c50">不合格</text>
+    <rect x="334" y="323" width="158" height="49" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="413.0" y="354.15" font-size="19" text-anchor="middle" fill="#233c50">（3）</text>
+    <rect x="656" y="323" width="158" height="49" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="735.0" y="354.15" font-size="19" text-anchor="middle" fill="#233c50">（4）</text>
+    <path d="M170 199H249V42H334" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M562 199H596V42H656" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="542" y="205.7" font-size="22" text-anchor="middle" fill="#233c50">…</text>
+    <text x="541" y="52.7" font-size="22" text-anchor="middle" fill="#233c50">…</text>
+    <text x="221" y="104.95" font-size="17" text-anchor="middle" fill="#233c50">不</text>
+    <text x="221" y="127.95" font-size="17" text-anchor="middle" fill="#233c50">合</text>
+    <text x="221" y="150.95" font-size="17" text-anchor="middle" fill="#233c50">格</text>
+    <text x="541" y="104.95" font-size="17" text-anchor="middle" fill="#233c50">不</text>
+    <text x="541" y="127.95" font-size="17" text-anchor="middle" fill="#233c50">合</text>
+    <text x="541" y="150.95" font-size="17" text-anchor="middle" fill="#233c50">格</text>
+  </g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1142" height="652" viewBox="0 0 1142 652" role="img" aria-labelledby="title desc">
+  <title id="title">图 1 云端-终端混合的餐饮服务系统架构设计示意图</title>
+  <desc id="desc">（1）包含移动端的 iOS、Android、（2）和网页端的 HTML5、JavaScript、CSS3、Vue、（3）。下一行（4）内为（5）。下部左侧（6）包含餐厅、员工、报表、菜品、桌台、订单和支付管理，（7）包含跨平台支持、交易数据同步、配置数据同步和（8）。（10）包含 Mysql、（9）、Redis。右侧数据实体依次是餐饮企业、用户、员工、订单、支付、菜单、（11）。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1142" height="652" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="12" y="12" width="1118" height="181" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="570" y="43.35" font-size="21" text-anchor="middle" fill="#1c5d82" font-weight="bold">（1）</text>
+    <rect x="24" y="62" width="420" height="118" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="234.0" y="92.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">移动端（Android&amp;iOS）</text>
+    <rect x="37" y="115" width="125" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="99.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">iOS</text>
+    <rect x="172" y="115" width="125" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="234.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">Android</text>
+    <rect x="306" y="115" width="125" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="368.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">（2）</text>
+    <rect x="456" y="62" width="662" height="118" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="787.0" y="92.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">网页端</text>
+    <rect x="469" y="115" width="119" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="528.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">HTML5</text>
+    <rect x="598" y="115" width="119" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="657.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">JavaScript</text>
+    <rect x="727" y="115" width="119" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="786.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">CSS3</text>
+    <rect x="857" y="115" width="119" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="916.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">Vue</text>
+    <rect x="986" y="115" width="119" height="46" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1045.5" y="144.3" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <rect x="12" y="204" width="1118" height="83" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="571" y="230.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（4）</text>
+    <rect x="517" y="241" width="108" height="35" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="571.0" y="264.8" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+    <rect x="12" y="300" width="908" height="338" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M12 407H920M12 511H920" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="932" y="300" width="198" height="338" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031" y="331.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">数据实体</text>
+    <rect x="957" y="344" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="368.3" font-size="18" text-anchor="middle" fill="#233c50">餐饮企业</text>
+    <rect x="957" y="385" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="409.3" font-size="18" text-anchor="middle" fill="#233c50">用户</text>
+    <rect x="957" y="426" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="450.3" font-size="18" text-anchor="middle" fill="#233c50">员工</text>
+    <rect x="957" y="467" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="491.3" font-size="18" text-anchor="middle" fill="#233c50">订单</text>
+    <rect x="957" y="508" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="532.3" font-size="18" text-anchor="middle" fill="#233c50">支付</text>
+    <rect x="957" y="549" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="573.3" font-size="18" text-anchor="middle" fill="#233c50">菜单</text>
+    <rect x="957" y="590" width="148" height="36" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1031.0" y="614.3" font-size="18" text-anchor="middle" fill="#233c50">（11）</text>
+    <text x="466" y="332.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（6）</text>
+    <text x="466" y="436.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（7）</text>
+    <rect x="40" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="96.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">餐厅管理</text>
+    <rect x="163" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="219.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">员工管理</text>
+    <rect x="286" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="342.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">报表管理</text>
+    <rect x="409" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="465.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">菜品管理</text>
+    <rect x="532" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="588.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">桌台管理</text>
+    <rect x="655" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="711.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">订单管理</text>
+    <rect x="778" y="351" width="113" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="834.5" y="378.8" font-size="18" text-anchor="middle" fill="#233c50">支付管理</text>
+    <rect x="84" y="453" width="150" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="159.0" y="480.8" font-size="18" text-anchor="middle" fill="#233c50">跨平台支持</text>
+    <rect x="291" y="453" width="150" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="366.0" y="480.8" font-size="18" text-anchor="middle" fill="#233c50">交易数据同步</text>
+    <rect x="498" y="453" width="150" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="573.0" y="480.8" font-size="18" text-anchor="middle" fill="#233c50">配置数据同步</text>
+    <rect x="705" y="453" width="150" height="43" rx="1" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="780.0" y="480.8" font-size="18" text-anchor="middle" fill="#233c50">（8）</text>
+    <text x="92" y="550.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">（10）</text>
+    <path d="M217 541v67a59.5 10 0 0 0 119 0v-67" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="276.5" cy="541" rx="59.5" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="276.5" y="585.45" font-size="17" text-anchor="middle" fill="#233c50">Mysql</text>
+    <path d="M410 541v67a59.5 10 0 0 0 119 0v-67" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="469.5" cy="541" rx="59.5" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="469.5" y="585.45" font-size="17" text-anchor="middle" fill="#233c50">（9）</text>
+    <path d="M603 541v67a59.5 10 0 0 0 119 0v-67" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="662.5" cy="541" rx="59.5" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="662.5" y="585.45" font-size="17" text-anchor="middle" fill="#233c50">Redis</text>
+  </g>
+</svg>

@@ -83,6 +83,13 @@
 
 2026-12-21 核对豆萁程序员 [2017 年下午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html)、[上午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E7%9C%9F%E9%A2%98.html)和 [2020 年案例卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E6%A1%88%E4%BE%8B%E9%A2%98.html)、[上午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E9%A2%98.html)。2017 年据图复原并补录部分参考答案，2020 年据案例图复原 FACE，与[希赛案例题](https://www.educity.cn/tiku/60008689.html)互证。[希赛分页题](https://www.educity.cn/tiku/60008694.html)用于核对查表路径及答案，示意图以首选卷题干和页表为准。
 
+2026-12-21 另核对下列图文。各题的版本差异和采用范围见对应年度核查记录。
+
+- [希赛 2015 年试题三](https://www.educity.cn/rk/1786969.html)只作恢复块同题对照。[医院效用树](https://ruankaodaren.com/info/601d27d6bb5c11efba330c42a13201a6.html)只核题面，不能确认年份和六空答案。
+- 2024 年上半年使用 beingod0 的[访客回忆](https://blog.csdn.net/beingod0/article/details/139228143)、[车载回忆](https://blog.csdn.net/beingod0/article/details/139226411)及[另一访客图预览](https://github.com/xxlllq/system_architect/blob/9e64d3d3ced55fafc2b4feac59d326538694d4f1/%E9%A1%B9%E7%9B%AE%E5%9B%BE%E7%89%87/2024%E5%B9%B4%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88%E8%80%83%E8%AF%95%E7%A7%91%E7%9B%AE%E4%BA%8C%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.jpg)。后者与同版培训整理稿物理第 23 页图形一致。
+- 2024 年下半年对照软考诸葛老师的[案例回忆图](https://jishuzhan.net/article/1900600614273495041)、[后期 Web 图](https://i-blog.csdnimg.cn/direct/666a184c097c4f8981ef8474b762041b.png)与[另一份故障树文字答案](https://www.cnblogs.com/yangykaifa/p/19328433)。另据[里斯本大学课程图](https://web.tecnico.ulisboa.pt/~joaofernandoferreira/2021/SoftSpec/jff/img/diag-fault-tree2.png)翻译故障树，单列在解析中。
+- 2025 年上半年题图取自[梦回大唐的回忆卷](https://www.cnblogs.com/BitX/p/19045006)，另核对[智能体开发者社区回忆版](https://adg.csdn.net/694de2b65b9f5f31781ad631.html)；下半年餐饮题图取自[希赛第四题](https://m.educity.cn/tiku/60494187.html)。
+
 ## 4. AI 辅助学习手册
 
 `content/03-核心考点精要/`（[索引](content/03-核心考点精要/INDEX.md)）是依据仓库已登记语料和公开技术资料编写的学习摘要。来源形式为 Markdown，派生类型为 `ai-assisted`；不是扫描件转录、教材修订版、官方考点、官方答案或考试通知。

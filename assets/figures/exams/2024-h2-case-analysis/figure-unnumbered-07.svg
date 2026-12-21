@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="866" height="465" viewBox="0 0 866 465" role="img" aria-labelledby="title desc">
+  <title id="title">题图 胰岛素泵故障树（考后回忆版）</title>
+  <desc id="desc">根节点为“胰岛素不准..”。左分支“血糖计算不准”下有（8）、（9），（9）再分为算法错误和计算不准。中间分支（1）下为（3），右分支（2）下为（4）和（5），（5）下为（6）和（7）。该回忆图未画逻辑门。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="866" height="465" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="320" y="15" width="226" height="57" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="433.0" y="50.5" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">胰岛素不准..</text>
+    <path d="M433 72V99H185V134M433 99H680V134M433 99V134M185 181V224H74V265M185 224H274V265M433 181V265M680 181V224H541V265M680 224H742V265M274 312V350H196V390M274 350H352V390M742 312V350H644V390M742 350H796V390" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="94.5" y="134" width="181" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="185.0" y="163.8" font-size="18" text-anchor="middle" fill="#233c50">血糖计算不准</text>
+    <rect x="385.0" y="134" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="433.0" y="163.8" font-size="18" text-anchor="middle" fill="#233c50">（1）</text>
+    <rect x="632.0" y="134" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="680.0" y="163.8" font-size="18" text-anchor="middle" fill="#233c50">（2）</text>
+    <rect x="26.0" y="265" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="74.0" y="294.8" font-size="18" text-anchor="middle" fill="#233c50">（8）</text>
+    <rect x="226.0" y="265" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="274.0" y="294.8" font-size="18" text-anchor="middle" fill="#233c50">（9）</text>
+    <rect x="385.0" y="265" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="433.0" y="294.8" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <rect x="493.0" y="265" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="541.0" y="294.8" font-size="18" text-anchor="middle" fill="#233c50">（4）</text>
+    <rect x="694.0" y="265" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="742.0" y="294.8" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+    <rect x="132.0" y="390" width="128" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="196.0" y="419.8" font-size="18" text-anchor="middle" fill="#233c50">算法错误</text>
+    <rect x="288.0" y="390" width="128" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="352.0" y="419.8" font-size="18" text-anchor="middle" fill="#233c50">计算不准</text>
+    <rect x="596.0" y="390" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="644.0" y="419.8" font-size="18" text-anchor="middle" fill="#233c50">（6）</text>
+    <rect x="748.0" y="390" width="96" height="47" rx="23" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="796.0" y="419.8" font-size="18" text-anchor="middle" fill="#233c50">（7）</text>
+  </g>
+</svg>
