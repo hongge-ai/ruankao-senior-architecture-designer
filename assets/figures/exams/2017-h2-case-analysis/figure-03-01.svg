@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="570" viewBox="0 0 836 570" role="img" aria-labelledby="title desc">
+  <title id="title">图 3-1 机器人结构实例</title>
+  <desc id="desc">机器人计算机内，ROS Master 通过标有 Registration 的连线与 Camera Node 和 Image Processing Node 相连。笔记本的 Image Display Node 与 ROS Master 之间的双向箭头为（1）。Camera 到 Camera Node 为（2），Camera Node 到 /image_data Message 为（3），该消息到 Image Processing Node 和 Image Display Node 分别为（4）和（5）。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="836" height="570" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <text x="312.0" y="32" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">Computer on the Robot</text>
+    <rect x="72" y="52" width="480" height="344" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="694.0" y="32" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">Laptop</text>
+    <rect x="580" y="52" width="228" height="344" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <rect x="210" y="76" width="190" height="68" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="305.0" y="117" font-size="20" text-anchor="middle" fill="#233c50">ROS Master</text>
+    <path d="M309 184V146" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M309 184H177V214" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M309 184H454V214" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="224" y="172.6" font-size="16" text-anchor="middle" fill="#233c50">Registration</text>
+    <text x="408" y="172.6" font-size="16" text-anchor="middle" fill="#233c50">Registration</text>
+    <ellipse cx="177" cy="290" rx="74" ry="74" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <text x="177" y="285.15" font-size="19" text-anchor="middle" fill="#233c50">Camera</text>
+    <text x="177" y="308.15" font-size="19" text-anchor="middle" fill="#233c50">Node</text>
+    <ellipse cx="454" cy="290" rx="74" ry="74" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <text x="454" y="273.65" font-size="19" text-anchor="middle" fill="#233c50">Image</text>
+    <text x="454" y="296.65" font-size="19" text-anchor="middle" fill="#233c50">Processing</text>
+    <text x="454" y="319.65" font-size="19" text-anchor="middle" fill="#233c50">Node</text>
+    <ellipse cx="690" cy="215" rx="74" ry="74" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <text x="690" y="198.65" font-size="19" text-anchor="middle" fill="#233c50">Image</text>
+    <text x="690" y="221.65" font-size="19" text-anchor="middle" fill="#233c50">Display</text>
+    <text x="690" y="244.65" font-size="19" text-anchor="middle" fill="#233c50">Node</text>
+    <path d="M402 109H690V139" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <text x="628" y="90.3" font-size="18" text-anchor="middle" fill="#233c50">（1）</text>
+    <rect x="102" y="475" width="150" height="72" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="177.0" y="517.3" font-size="18" text-anchor="middle" fill="#233c50">Camera</text>
+    <path d="M18 475 100 511 18 547Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="374" y="475" width="165" height="72" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="456" y="504.3" font-size="18" text-anchor="middle" fill="#233c50">/image_data</text>
+    <text x="456" y="528.3" font-size="18" text-anchor="middle" fill="#233c50">Message</text>
+    <path d="M177 475V366" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="139" y="443.3" font-size="18" text-anchor="middle" fill="#233c50">（2）</text>
+    <path d="M251 290H317V511H372" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="284" y="443.3" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M454 475V366" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="418" y="443.3" font-size="18" text-anchor="middle" fill="#233c50">（4）</text>
+    <path d="M539 511H690V291" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="656" y="443.3" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+  </g>
+</svg>

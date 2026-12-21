@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="488" viewBox="0 0 630 488" role="img" aria-labelledby="title desc">
+  <title id="title">图 1-1 公路桥梁在线管理系统效用树</title>
+  <desc id="desc">效用根节点的四个分支自上而下为性能、（1）、可用性、（2）。各分支的两个叶节点分别为（c）和（3）、（b）和（4）、（g）和（5）、（i）和（6）。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="630" height="488" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="25" y="219" width="114" height="50" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="82.0" y="251.35" font-size="21" text-anchor="middle" fill="#233c50" font-weight="bold">效用</text>
+    <path d="M82 219V64H246" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="248" y="40" width="134" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="315.0" y="71" font-size="20" text-anchor="middle" fill="#233c50">性能</text>
+    <path d="M382 64L482 37" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="16" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="44" font-size="20" text-anchor="middle" fill="#233c50">（c）</text>
+    <path d="M382 64L482 91" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="70" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="98" font-size="20" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M115 219V184H246" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="248" y="160" width="134" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="315.0" y="191" font-size="20" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M382 184L482 157" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="136" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="164" font-size="20" text-anchor="middle" fill="#233c50">（b）</text>
+    <path d="M382 184L482 211" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="190" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="218" font-size="20" text-anchor="middle" fill="#233c50">（4）</text>
+    <path d="M115 269V304H246" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="248" y="280" width="134" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="315.0" y="311" font-size="20" text-anchor="middle" fill="#233c50">可用性</text>
+    <path d="M382 304L482 277" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="256" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="284" font-size="20" text-anchor="middle" fill="#233c50">（g）</text>
+    <path d="M382 304L482 331" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="310" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="338" font-size="20" text-anchor="middle" fill="#233c50">（5）</text>
+    <path d="M82 269V424H246" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="248" y="400" width="134" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="315.0" y="431" font-size="20" text-anchor="middle" fill="#233c50">（2）</text>
+    <path d="M382 424L482 397" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="376" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="404" font-size="20" text-anchor="middle" fill="#233c50">（i）</text>
+    <path d="M382 424L482 451" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="484" y="430" width="116" height="42" rx="3" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="542.0" y="458" font-size="20" text-anchor="middle" fill="#233c50">（6）</text>
+  </g>
+</svg>

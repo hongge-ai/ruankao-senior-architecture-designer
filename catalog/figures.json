@@ -5073,6 +5073,102 @@
    "asset": "assets/figures/exams/2021-h2-comprehensive/figure-unnumbered-02.svg",
    "source_url": "https://www.educity.cn/rk/2312401.html",
    "note": "现第 2 题据原始版第 4 题解析的完整有序对集合重绘。公开题页只佐证题干与选项，未确认原版布局。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-01-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 1-1",
+   "title": "公路桥梁在线管理系统效用树",
+   "kind": "svg",
+   "anchor": "> 图 1-1 公路桥梁在线管理系统效用树",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-01-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "试题一问题 1。四个分支分别给出 c、b、g、i，保留六处空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-05-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 5-1",
+   "title": "支持高并发的 Web 应用系统架构",
+   "kind": "svg",
+   "anchor": "> 图 5-1 支持高并发的 Web 应用系统架构",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-05-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题三问题 2，原试题五。保留缓存区（3）、数据库层读写箭头与八处空号，参考答案异文分别列出。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-t03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "表 3-1",
+   "title": "ROS 三类通信的主要特点",
+   "kind": "svg",
+   "anchor": "> 表 3-1 ROS 三类通信的主要特点",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-t03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题四问题 2，原试题三。三组特点共十一行，保留原有六个字母和五个空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 3-1",
+   "title": "机器人结构实例",
+   "kind": "svg",
+   "anchor": "> 图 3-1 机器人结构实例",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题四问题 3，原试题三。保留两台计算机的边界、注册与消息路径及五处空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-02-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 2-1",
+   "title": "资源共享平台软件架构",
+   "kind": "svg",
+   "anchor": "> 图 2-1 资源共享平台软件架构",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-02-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题五，原试题二。两条浏览器连线均依图标作 HttpResponse，保留服务器端五处空号。"
+  },
+  {
+   "id": "exam-2017-h2-comprehensive-unnumbered-03",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "政府内外网网络部署",
+   "kind": "svg",
+   "anchor": "> 题图 政府内外网网络部署",
+   "asset": "assets/figures/exams/2017-h2-comprehensive/figure-unnumbered-03.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现第 66、67 题共用。保留两侧认证中心、文件级交换、应用协议中断和设备 A。"
+  },
+  {
+   "id": "exam-2020-h2-case-analysis-03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2020年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 3-1",
+   "title": "FACE 架构",
+   "kind": "svg",
+   "anchor": "> 图 3-1 FACE 架构",
+   "asset": "assets/figures/exams/2020-h2-case-analysis/figure-03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E6%A1%88%E4%BE%8B%E9%A2%98.html",
+   "note": "现试题五问题 2，原试题三。依扫描图保留五段、三处接口标记、跨线桥和 GLX 服务器直连 GPU 驱动的路径。"
+  },
+  {
+   "id": "exam-2020-h2-comprehensive-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2020年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "分页地址转换（据题干和页表重绘）",
+   "kind": "svg",
+   "anchor": "> 题图 分页地址转换（据题干和页表重绘）",
+   "asset": "assets/figures/exams/2020-h2-comprehensive/figure-unnumbered-02.svg",
+   "source_url": "https://www.educity.cn/tiku/60008694.html",
+   "note": "现第 5 题据首选卷 16 位题干和十行页表重绘，沿用第 0 页有效位 0。希赛题页佐证页号 2 的查表路径和待求页框位置，原图字段宽度未采纳。"
   }
  ]
 }

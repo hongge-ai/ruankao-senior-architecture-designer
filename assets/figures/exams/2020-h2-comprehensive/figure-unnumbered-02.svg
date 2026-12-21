@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="586" viewBox="0 0 824 586" role="img" aria-labelledby="title desc">
+  <title id="title">题图 分页地址转换（据题干和页表重绘）</title>
+  <desc id="desc">虚拟地址分成页号 0010 和页内偏移 000000000100。页号指向虚拟页号为 2 的表项，查得的页框号进入物理地址的高位，页内偏移直接复制到低 12 位。问号表示待求字段。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="824" height="586" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <text x="108" y="36.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">虚拟页号</text>
+    <text x="234" y="36.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">物理页框</text>
+    <text x="344" y="36.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">有效位</text>
+    <text x="551" y="36.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">物理地址</text>
+    <rect x="171" y="65" width="226" height="380" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="171" y="331" width="226" height="38" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M292 65V445" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="90.65" font-size="19" text-anchor="middle" fill="#233c50">9</text>
+    <text x="233" y="90.65" font-size="19" text-anchor="middle" fill="#233c50">111</text>
+    <text x="344" y="90.65" font-size="19" text-anchor="middle" fill="#233c50">1</text>
+    <path d="M171 103H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="128.65" font-size="19" text-anchor="middle" fill="#233c50">8</text>
+    <text x="233" y="128.65" font-size="19" text-anchor="middle" fill="#233c50">001</text>
+    <text x="344" y="128.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <path d="M171 141H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="166.65" font-size="19" text-anchor="middle" fill="#233c50">7</text>
+    <text x="233" y="166.65" font-size="19" text-anchor="middle" fill="#233c50">000</text>
+    <text x="344" y="166.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <path d="M171 179H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="204.65" font-size="19" text-anchor="middle" fill="#233c50">6</text>
+    <text x="233" y="204.65" font-size="19" text-anchor="middle" fill="#233c50">000</text>
+    <text x="344" y="204.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <path d="M171 217H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="242.65" font-size="19" text-anchor="middle" fill="#233c50">5</text>
+    <text x="233" y="242.65" font-size="19" text-anchor="middle" fill="#233c50">110</text>
+    <text x="344" y="242.65" font-size="19" text-anchor="middle" fill="#233c50">1</text>
+    <path d="M171 255H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="280.65" font-size="19" text-anchor="middle" fill="#233c50">4</text>
+    <text x="233" y="280.65" font-size="19" text-anchor="middle" fill="#233c50">100</text>
+    <text x="344" y="280.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <path d="M171 293H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="318.65" font-size="19" text-anchor="middle" fill="#233c50">3</text>
+    <text x="233" y="318.65" font-size="19" text-anchor="middle" fill="#233c50">000</text>
+    <text x="344" y="318.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <path d="M171 331H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="356.65" font-size="19" text-anchor="middle" fill="#233c50" font-weight="bold">2</text>
+    <text x="233" y="356.65" font-size="19" text-anchor="middle" fill="#233c50" font-weight="bold">110</text>
+    <text x="344" y="356.65" font-size="19" text-anchor="middle" fill="#233c50" font-weight="bold">1</text>
+    <path d="M171 369H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="394.65" font-size="19" text-anchor="middle" fill="#233c50">1</text>
+    <text x="233" y="394.65" font-size="19" text-anchor="middle" fill="#233c50">010</text>
+    <text x="344" y="394.65" font-size="19" text-anchor="middle" fill="#233c50">1</text>
+    <path d="M171 407H397" stroke="#233c50" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <text x="108" y="432.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <text x="233" y="432.65" font-size="19" text-anchor="middle" fill="#233c50">000</text>
+    <text x="344" y="432.65" font-size="19" text-anchor="middle" fill="#233c50">0</text>
+    <rect x="475" y="65" width="313" height="45" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M571 65V110" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="523" y="94.35" font-size="21" text-anchor="middle" fill="#233c50">???</text>
+    <text x="679" y="94" font-size="20" text-anchor="middle" fill="#233c50">000000000100</text>
+    <rect x="475" y="328" width="96" height="44" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="523.0" y="357.35" font-size="21" text-anchor="middle" fill="#233c50">???</text>
+    <path d="M397 350H474" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M523 328V111" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="16" y="481" width="753" height="46" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M364 481V527" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="190" y="511.35" font-size="21" text-anchor="middle" fill="#233c50">0010</text>
+    <text x="567" y="511.35" font-size="21" text-anchor="middle" fill="#233c50">000000000100</text>
+    <text x="190" y="559.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">虚拟页号</text>
+    <text x="567" y="559.65" font-size="19" text-anchor="middle" fill="#1c5d82" font-weight="bold">页内偏移</text>
+    <path d="M56 481V350H85M128 350H170" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M679 481V111" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

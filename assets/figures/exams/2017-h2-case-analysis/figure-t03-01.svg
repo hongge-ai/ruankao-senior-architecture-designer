@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="666" height="510" viewBox="0 0 666 510" role="img" aria-labelledby="title desc">
+  <title id="title">表 3-1 ROS 三类通信的主要特点</title>
+  <desc id="desc">主题（Topic）的特点依次为（a）适合用于传输传感器信息（数据流）、（1）、（2）、（h）可能让系统过载（数据太多）。服务（Service）为（b）能够知道是否调用成功、（3）、（e）服务执行完会有反馈、（4）。动作（Action）为（5）、（g）较复杂、（d）有握手信号。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="666" height="510" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="13" y="15" width="640" height="480" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="13" y="15" width="640" height="40" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M230 15V495" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="121" y="41.65" font-size="19" text-anchor="middle" fill="#233c50" font-weight="bold">类型</text>
+    <text x="441" y="41.65" font-size="19" text-anchor="middle" fill="#233c50" font-weight="bold">特点</text>
+    <text x="246" y="81.3" font-size="18" text-anchor="start" fill="#233c50">（a）适合用于传输传感器信息（数据流）</text>
+    <path d="M230 95H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="121.3" font-size="18" text-anchor="start" fill="#233c50">（1）</text>
+    <path d="M230 135H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="161.3" font-size="18" text-anchor="start" fill="#233c50">（2）</text>
+    <path d="M230 175H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="201.3" font-size="18" text-anchor="start" fill="#233c50">（h）可能让系统过载（数据太多）</text>
+    <path d="M13 215H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="241.3" font-size="18" text-anchor="start" fill="#233c50">（b）能够知道是否调用成功</text>
+    <path d="M230 255H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="281.3" font-size="18" text-anchor="start" fill="#233c50">（3）</text>
+    <path d="M230 295H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="321.3" font-size="18" text-anchor="start" fill="#233c50">（e）服务执行完会有反馈</text>
+    <path d="M230 335H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="361.3" font-size="18" text-anchor="start" fill="#233c50">（4）</text>
+    <path d="M13 375H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="401.3" font-size="18" text-anchor="start" fill="#233c50">（5）</text>
+    <path d="M230 415H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="441.3" font-size="18" text-anchor="start" fill="#233c50">（g）较复杂</text>
+    <path d="M230 455H653" stroke="#233c50" stroke-width="1.25" stroke-linejoin="round" fill="none"/>
+    <text x="246" y="481.3" font-size="18" text-anchor="start" fill="#233c50">（d）有握手信号</text>
+    <text x="121" y="141.65" font-size="19" text-anchor="middle" fill="#233c50">主题（Topic）</text>
+    <text x="121" y="301.65" font-size="19" text-anchor="middle" fill="#233c50">服务（Service）</text>
+    <text x="121" y="441.65" font-size="19" text-anchor="middle" fill="#233c50">动作（Action）</text>
+  </g>
+</svg>

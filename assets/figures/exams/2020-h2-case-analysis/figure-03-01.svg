@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="816" viewBox="0 0 1290 816" role="img" aria-labelledby="title desc">
+  <title id="title">图 3-1 FACE 架构</title>
+  <desc id="desc">顶层是可移植组件段，分别连接传输服务段和操作系统服务段。平台服务段通过 TS 接入传输服务段，通过 IO 连接 I/O 服务段。GLX 服务器直接连 GPU 驱动。各段与操作系统服务段通过 OS/RT/FW 接口相连，计算机硬件在下方。配置箭头指向平台公共服务中的配置服务。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1290" height="816" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="106" y="12" width="1056" height="710" rx="15" fill="#f2f6f9" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="126" y="34" width="1014" height="170" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="140" y="67.7" font-size="22" text-anchor="start" fill="#1c5d82" font-weight="bold">可移植组件段</text>
+    <rect x="158" y="94" width="450" height="88" rx="16" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="169" y="123.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">公共服务</text>
+    <rect x="325" y="134" width="119" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="384.5" y="156.6" font-size="16" text-anchor="middle" fill="#233c50">数据融合</text>
+    <rect x="461" y="134" width="119" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="520.5" y="156.6" font-size="16" text-anchor="middle" fill="#233c50">燃油服务</text>
+    <rect x="656" y="94" width="450" height="88" rx="16" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="667" y="123.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">可移植组件</text>
+    <rect x="823" y="134" width="119" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="882.5" y="156.6" font-size="16" text-anchor="middle" fill="#233c50">组件1</text>
+    <rect x="959" y="134" width="119" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1018.5" y="156.6" font-size="16" text-anchor="middle" fill="#233c50">组件2</text>
+    <rect x="126" y="231" width="478" height="224" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="139" y="263.7" font-size="22" text-anchor="start" fill="#1c5d82" font-weight="bold">平台服务段</text>
+    <rect x="143" y="291" width="239" height="77" rx="18" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="155" y="314.95" font-size="17" text-anchor="start" fill="#1c5d82" font-weight="bold">平台公共服务</text>
+    <rect x="154" y="328" width="105" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="206.5" y="350.6" font-size="16" text-anchor="middle" fill="#233c50">配置服务</text>
+    <rect x="266" y="328" width="105" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="318.5" y="350.6" font-size="16" text-anchor="middle" fill="#233c50">系统HM</text>
+    <rect x="143" y="373" width="239" height="77" rx="18" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="155" y="396.95" font-size="17" text-anchor="start" fill="#1c5d82" font-weight="bold">平台设备服务</text>
+    <rect x="154" y="410" width="105" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="206.5" y="432.6" font-size="16" text-anchor="middle" fill="#233c50">GPS</text>
+    <rect x="266" y="410" width="105" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="318.5" y="432.6" font-size="16" text-anchor="middle" fill="#233c50">EGI</text>
+    <rect x="400" y="279" width="191" height="171" rx="17" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="414" y="307.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">平台图形</text>
+    <text x="414" y="331.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">图像服务</text>
+    <rect x="407" y="358" width="83" height="58" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="448.5" y="383.1" font-size="16" text-anchor="middle" fill="#233c50">ARINC</text>
+    <text x="448.5" y="402.1" font-size="16" text-anchor="middle" fill="#233c50">739</text>
+    <rect x="500" y="358" width="83" height="58" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="541.5" y="383.1" font-size="16" text-anchor="middle" fill="#233c50">GLX服</text>
+    <text x="541.5" y="402.1" font-size="16" text-anchor="middle" fill="#233c50">务器</text>
+    <rect x="125" y="476" width="343" height="71" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="132" y="501.6" font-size="16" text-anchor="start" fill="#1c5d82" font-weight="bold">I/O服务段</text>
+    <rect x="229" y="500" width="111" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="284.5" y="522.6" font-size="16" text-anchor="middle" fill="#233c50">1553服务</text>
+    <rect x="351" y="500" width="103" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="402.5" y="522.6" font-size="16" text-anchor="middle" fill="#233c50">429服务</text>
+    <rect x="126" y="617" width="1014" height="82" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="137" y="653.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">操作系统服务段</text>
+    <rect x="157" y="566" width="447" height="55" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="166" y="598.95" font-size="17" text-anchor="start" fill="#1c5d82" font-weight="bold">驱动</text>
+    <rect x="229" y="577" width="111" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="284.5" y="599.6" font-size="16" text-anchor="middle" fill="#233c50">1553驱动</text>
+    <rect x="351" y="577" width="103" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="402.5" y="599.6" font-size="16" text-anchor="middle" fill="#233c50">429驱动</text>
+    <rect x="488" y="577" width="107" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="541.5" y="599.6" font-size="16" text-anchor="middle" fill="#233c50">GPU驱动</text>
+    <rect x="594" y="639" width="122" height="42" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="655.0" y="665.6" font-size="16" text-anchor="middle" fill="#233c50">OSGi框架</text>
+    <rect x="729" y="639" width="122" height="42" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="790.0" y="665.6" font-size="16" text-anchor="middle" fill="#233c50">运行时</text>
+    <rect x="864" y="639" width="122" height="42" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="925.0" y="665.6" font-size="16" text-anchor="middle" fill="#233c50">操作系统</text>
+    <rect x="999" y="639" width="122" height="42" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1060.0" y="665.6" font-size="16" text-anchor="middle" fill="#233c50">OS级HM</text>
+    <rect x="676" y="291" width="468" height="203" rx="0" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="689" y="323.7" font-size="22" text-anchor="start" fill="#1c5d82" font-weight="bold">传输服务段</text>
+    <rect x="692" y="343" width="438" height="85" rx="18" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="705" y="370.65" font-size="19" text-anchor="start" fill="#1c5d82" font-weight="bold">发布能力</text>
+    <rect x="1011" y="346" width="107" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1064.5" y="368.6" font-size="16" text-anchor="middle" fill="#233c50">转换服务</text>
+    <rect x="701" y="385" width="99" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="750.5" y="407.6" font-size="16" text-anchor="middle" fill="#233c50">Dist</text>
+    <rect x="701" y="436" width="99" height="50" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="750.5" y="466.6" font-size="16" text-anchor="middle" fill="#233c50">CORBA</text>
+    <rect x="808" y="385" width="99" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="857.5" y="407.6" font-size="16" text-anchor="middle" fill="#233c50">Paradom</text>
+    <rect x="808" y="436" width="99" height="50" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="857.5" y="466.6" font-size="16" text-anchor="middle" fill="#233c50">DDS</text>
+    <rect x="916" y="385" width="88" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="960.0" y="407.6" font-size="16" text-anchor="middle" fill="#233c50">QoS</text>
+    <rect x="916" y="436" width="88" height="50" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="960.0" y="457.1" font-size="16" text-anchor="middle" fill="#233c50">ARINC/</text>
+    <text x="960.0" y="476.1" font-size="16" text-anchor="middle" fill="#233c50">POSIX</text>
+    <rect x="1011" y="385" width="107" height="34" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1064.5" y="407.6" font-size="16" text-anchor="middle" fill="#233c50">配置能力</text>
+    <rect x="1011" y="436" width="107" height="50" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1064.5" y="466.6" font-size="16" text-anchor="middle" fill="#233c50">……</text>
+    <path d="M696 263H1095" stroke="#6d8495" stroke-width="8" stroke-linejoin="round" fill="none"/>
+    <path d="M115 466H467" stroke="#6d8495" stroke-width="8" stroke-linejoin="round" fill="none"/>
+    <path d="M593 562H700" stroke="#6d8495" stroke-width="8" stroke-linejoin="round" fill="none"/>
+    <path d="M634 204V617M1041 204V291M604 250H627Q634 236 641 250H795V291M604 413H634M468 516H534Q541.5 502 549 516H634M634 529H904V494" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <path d="M206.5 444V476M318.5 444V476M448.5 416V476M541.5 416V577M284.5 534V577M402.5 534V577" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <path d="M14 156H88V206Q70 194 51 206T14 206Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="51" y="185.3" font-size="18" text-anchor="middle" fill="#233c50">配置</text>
+    <path d="M79 212 154 344" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="15" y="537" width="72" height="58" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="51.0" y="571.6" font-size="16" text-anchor="middle" fill="#233c50">IO</text>
+    <path d="M73 537 127 472" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="1181" y="292" width="86" height="54" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1224.0" y="324.6" font-size="16" text-anchor="middle" fill="#233c50">TS</text>
+    <path d="M1213 292 1104 264" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="1171" y="597" width="109" height="76" rx="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="1225.5" y="631.1" font-size="16" text-anchor="middle" fill="#233c50">OS/RT/</text>
+    <text x="1225.5" y="650.1" font-size="16" text-anchor="middle" fill="#233c50">FW</text>
+    <path d="M1171 614 712 564" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <rect x="115" y="742" width="1041" height="58" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="635.5" y="778.35" font-size="21" text-anchor="middle" fill="#233c50" font-weight="bold">计算机硬件</text>
+  </g>
+</svg>

@@ -81,6 +81,8 @@
 
 题图依据出版社样章、公开题页和注明版本的 PDF 绘制。详见[题图底本与答案差异](verification/真题图表与答案依据.md)。
 
+2026-12-21 核对豆萁程序员 [2017 年下午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html)、[上午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E7%9C%9F%E9%A2%98.html)和 [2020 年案例卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E6%A1%88%E4%BE%8B%E9%A2%98.html)、[上午卷](https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E9%A2%98.html)。2017 年据图复原并补录部分参考答案，2020 年据案例图复原 FACE，与[希赛案例题](https://www.educity.cn/tiku/60008689.html)互证。[希赛分页题](https://www.educity.cn/tiku/60008694.html)用于核对查表路径及答案，示意图以首选卷题干和页表为准。
+
 ## 4. AI 辅助学习手册
 
 `content/03-核心考点精要/`（[索引](content/03-核心考点精要/INDEX.md)）是依据仓库已登记语料和公开技术资料编写的学习摘要。来源形式为 Markdown，派生类型为 `ai-assisted`；不是扫描件转录、教材修订版、官方考点、官方答案或考试通知。
