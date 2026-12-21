@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="641" viewBox="0 0 1024 641" role="img" aria-labelledby="title desc">
+  <title id="title">解析图 胰岛素泵故障树（课程示例）</title>
+  <desc id="desc">输送的胰岛素剂量不正确可由血糖水平测量不正确、在错误时间输送正确剂量、输送系统失效中任一事件引起。第一支下为血糖传感器失效或血糖计算错误，中间为定时器失效，右支为胰岛素计算错误或泵信号不正确。两处计算错误又各分为算法错误或算术错误。共五个 OR 门，示例不含考试空号。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1024" height="641" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="386.0" y="14" width="252" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="512" y="49.3" font-size="18" text-anchor="middle" fill="#233c50">输送的胰岛素剂量不正确</text>
+    <path d="M512 72V91M493 139V170H192V205M512 138V205M531 139V170H832V205" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="61.5" y="205" width="261" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="192" y="240.3" font-size="18" text-anchor="middle" fill="#233c50">血糖水平测量不正确</text>
+    <rect x="381.5" y="205" width="261" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="512" y="240.3" font-size="18" text-anchor="middle" fill="#233c50">在错误时间输送正确剂量</text>
+    <rect x="701.5" y="205" width="261" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="832" y="240.3" font-size="18" text-anchor="middle" fill="#233c50">输送系统失效</text>
+    <path d="M192 263V285M832 263V285M512 263V393M173 334V365H107V393M211 334V365H325V393M813 334V365H699V393M851 334V365H917V393" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="19.0" y="393" width="176" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="107" y="428.3" font-size="18" text-anchor="middle" fill="#233c50">血糖传感器失效</text>
+    <rect x="239.0" y="393" width="172" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="325" y="428.3" font-size="18" text-anchor="middle" fill="#233c50">血糖计算错误</text>
+    <rect x="440.0" y="393" width="144" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="512" y="428.3" font-size="18" text-anchor="middle" fill="#233c50">定时器失效</text>
+    <rect x="613.0" y="393" width="172" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="699" y="428.3" font-size="18" text-anchor="middle" fill="#233c50">胰岛素计算错误</text>
+    <rect x="829.0" y="393" width="176" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="917" y="428.3" font-size="18" text-anchor="middle" fill="#233c50">泵信号不正确</text>
+    <path d="M325 451V465M306 514V538H236V565M344 514V538H414V565" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="159.5" y="565" width="153" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="236" y="600.3" font-size="18" text-anchor="middle" fill="#233c50">算法错误</text>
+    <rect x="337.5" y="565" width="153" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="414" y="600.3" font-size="18" text-anchor="middle" fill="#233c50">算术错误</text>
+    <path d="M699 451V465M680 514V538H610V565M718 514V538H788V565" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="533.5" y="565" width="153" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="610" y="600.3" font-size="18" text-anchor="middle" fill="#233c50">算法错误</text>
+    <rect x="711.5" y="565" width="153" height="58" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="788" y="600.3" font-size="18" text-anchor="middle" fill="#233c50">算术错误</text>
+    <path d="M477 150C478 70 546 70 547 150Q512 126 477 150Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="512" y="126.95" font-size="17" text-anchor="middle" fill="#1c5d82" font-weight="bold">OR</text>
+    <path d="M157 344C158 264 226 264 227 344Q192 320 157 344Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="192" y="320.95" font-size="17" text-anchor="middle" fill="#1c5d82" font-weight="bold">OR</text>
+    <path d="M797 344C798 264 866 264 867 344Q832 320 797 344Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="832" y="320.95" font-size="17" text-anchor="middle" fill="#1c5d82" font-weight="bold">OR</text>
+    <path d="M290 524C291 444 359 444 360 524Q325 500 290 524Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="325" y="500.95" font-size="17" text-anchor="middle" fill="#1c5d82" font-weight="bold">OR</text>
+    <path d="M664 524C665 444 733 444 734 524Q699 500 664 524Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#ffffff"/>
+    <text x="699" y="500.95" font-size="17" text-anchor="middle" fill="#1c5d82" font-weight="bold">OR</text>
+  </g>
+</svg>

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="532" viewBox="0 0 1220 532" role="img" aria-labelledby="title desc">
+  <title id="title">图 5-1 支持高并发的 Web 应用系统架构</title>
+  <desc id="desc">五列从左至右为用户访问、（2）、缓存加速区、（4）、数据库应用层。三台终端与（1）云相连。第二列含 Keepalived 与 LVS 四层交换，接入缓存区（3）的三台服务器。缓存经路由设备连接下方文件服务器集群，集群与上方 Web/应用服务器集群相连。Web/应用服务器集群与 Memcached 双向相连，另指向上方 Mysql（5）。其右标（6），向下分别指向三台数据库，三台均指向 LVS+Keepalived 服务器，后者指回 Web/应用服务器集群。下方标 Mysql（7）、（8）。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1220" height="532" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <path d="M202 18V514" stroke="#60798c" stroke-width="1.3" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M376 18V514" stroke="#60798c" stroke-width="1.3" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M507 18V514" stroke="#60798c" stroke-width="1.3" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M858 18V514" stroke="#60798c" stroke-width="1.3" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <text x="107" y="44.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">用户访问</text>
+    <text x="289" y="44.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">（2）</text>
+    <text x="441" y="44.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">缓存加速区</text>
+    <text x="681" y="44.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">（4）</text>
+    <text x="1042" y="44.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">数据库应用层</text>
+    <rect x="12" y="98" width="53" height="40" rx="3" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M39 138v9m-19 0h38" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="12" y="230" width="53" height="40" rx="3" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M39 270v9m-19 0h38" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="12" y="362" width="53" height="40" rx="3" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M39 402v9m-19 0h38" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <path d="M68 119H141V217" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <path d="M68 251H95" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <path d="M68 383H141V283" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <path d="M116 273C91 273 89 238 109 234C108 214 137 204 152 221C168 212 185 225 181 239C203 250 188 276 171 273C162 289 132 289 128 275Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <text x="144" y="256.3" font-size="18" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M170 219V169H220" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <rect x="222" y="84" width="134" height="294" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="289" y="115.95" font-size="17" text-anchor="middle" fill="#233c50">Keepalived</text>
+    <rect x="266" y="140" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M274 151h30M274 160h30M274 169h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="300" cy="183" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="266" y="256" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M274 267h30M274 276h30M274 285h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="300" cy="299" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <path d="M289 194V254" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="289" y="337.3" font-size="18" text-anchor="middle" fill="#233c50">LVS</text>
+    <text x="289" y="360.95" font-size="17" text-anchor="middle" fill="#233c50">四层交换</text>
+    <text x="440" y="96.3" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M356 230H394" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M417 146H394V418H417M463 146H487V418H463M394 282H417M463 282H487" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="417" y="119" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M425 130h30M425 139h30M425 148h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="451" cy="162" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="417" y="255" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M425 266h30M425 275h30M425 284h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="451" cy="298" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="417" y="391" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M425 402h30M425 411h30M425 420h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="451" cy="434" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="575" y="100" width="257" height="117" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="703" y="83.95" font-size="17" text-anchor="middle" fill="#233c50">Web/应用服务器集群</text>
+    <text x="653" y="247.6" font-size="16" text-anchor="middle" fill="#233c50">Nginx负载均衡</text>
+    <rect x="575" y="300" width="257" height="135" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <path d="M748 217V300" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="596" y="131" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M604 142h30M604 151h30M604 160h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="630" cy="174" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="596" y="316" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M604 327h30M604 336h30M604 345h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="630" cy="359" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <text x="619" y="393.6" font-size="16" text-anchor="middle" fill="#233c50">图片</text>
+    <text x="619" y="416.6" font-size="16" text-anchor="middle" fill="#233c50">服务器</text>
+    <rect x="680" y="131" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M688 142h30M688 151h30M688 160h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="714" cy="174" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="680" y="316" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M688 327h30M688 336h30M688 345h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="714" cy="359" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <text x="703" y="393.6" font-size="16" text-anchor="middle" fill="#233c50">CSS</text>
+    <text x="703" y="416.6" font-size="16" text-anchor="middle" fill="#233c50">服务器</text>
+    <rect x="764" y="131" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M772 142h30M772 151h30M772 160h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="798" cy="174" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <rect x="764" y="316" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M772 327h30M772 336h30M772 345h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="798" cy="359" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <text x="787" y="393.6" font-size="16" text-anchor="middle" fill="#233c50">其他</text>
+    <text x="787" y="416.6" font-size="16" text-anchor="middle" fill="#233c50">服务器</text>
+    <text x="704" y="465.95" font-size="17" text-anchor="middle" fill="#233c50">Nginx集群/FastDFS</text>
+    <text x="704" y="490.95" font-size="17" text-anchor="middle" fill="#233c50">文件系统</text>
+    <path d="M489 357H573" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <ellipse cx="533" cy="357" rx="22" ry="17" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <path d="M521 350 545 364M521 364 545 350" stroke="#233c50" stroke-width="2.4" stroke-linejoin="round" fill="none"/>
+    <rect x="1130" y="82" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M1138 93h30M1138 102h30M1138 111h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="1164" cy="125" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <text x="1153" y="161.6" font-size="16" text-anchor="middle" fill="#233c50">Memcached</text>
+    <path d="M834 109H1128" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <rect x="1060" y="173" width="46" height="54" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M1068 184h30M1068 193h30M1068 202h30" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <ellipse cx="1094" cy="216" rx="3" ry="3" fill="#1c5d82" stroke="#233c50" stroke-width="1.7"/>
+    <path d="M1060 178H811" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="964" y="160.6" font-size="16" text-anchor="middle" fill="#233c50">LVS+Keepalived</text>
+    <path d="M832 132H873V236H895" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M896 202v62a49.0 10 0 0 0 98 0v-62" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="945.0" cy="202" rx="49.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="945.0" y="243.95" font-size="17" text-anchor="middle" fill="#233c50">Mysql (5)</text>
+    <text x="1014" y="252.6" font-size="16" text-anchor="middle" fill="#233c50">（6）</text>
+    <path d="M879 377v54a39.0 10 0 0 0 78 0v-54" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="918.0" cy="377" rx="39.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="918.0" y="414.95" font-size="17" text-anchor="middle" fill="#233c50"></text>
+    <path d="M993 377v54a39.0 10 0 0 0 78 0v-54" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="1032.0" cy="377" rx="39.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="1032.0" y="414.95" font-size="17" text-anchor="middle" fill="#233c50"></text>
+    <path d="M1107 377v54a39.0 10 0 0 0 78 0v-54" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="1146.0" cy="377" rx="39.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="1146.0" y="414.95" font-size="17" text-anchor="middle" fill="#233c50"></text>
+    <path d="M939 274 916 365" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M960 274 1028 365" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M994 257 1131 365" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M928 367 1067 229" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1037 367 1083 229" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M1150 367 1101 229" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="1032" y="478.3" font-size="18" text-anchor="middle" fill="#233c50">Mysql（7）、（8）</text>
+  </g>
+</svg>

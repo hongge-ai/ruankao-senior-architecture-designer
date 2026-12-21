@@ -2768,7 +2768,7 @@
    "asset": "assets/figures/textbook/ch13-layered-architecture/figure-13-18.svg",
    "physical_page": 485,
    "printed_page": 478,
-   "note": "三横层、跨层模型对象和底部资源；两组独立的 Profile DAL 及图内“购物车、愿景／用户熟悉”依可见字形保留。",
+   "note": "表现层的 Profile 包含购物车、愿望清单和用户资料。业务逻辑层下方的数据访问层将 Profile DAL 与库存和订单数据访问分列，右侧为消息处理，模型对象跨越三层。",
    "id": "tb-fig-0212"
   },
   {
@@ -2898,7 +2898,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-05.svg",
    "physical_page": 509,
    "printed_page": 502,
-   "note": "四个并列治理域、独立市场栏、接口及资源层；保留图内三处 Wangler、平台专名和 Local/Route 字样。",
+   "note": "应用层下并列集群管理、安全隔离、监控报警和 DevOps，右侧为市场栏。下方三类 Wangler 共享计算、容器网络、存储和运行时资源。存储为 Local/Remote，容器网络为 Calico/Linux Route。",
    "id": "tb-fig-0222"
   },
   {
@@ -2924,7 +2924,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-07.svg",
    "physical_page": 512,
    "printed_page": 505,
-   "note": "流量入口、接入层、应用、中台及基础设施逐层映射；下方混合态标签不代表新增分组。保留四个域名小格，模糊后缀照录。",
+   "note": "左侧为原有环境，右侧为云上环境，均按流量入口、接入层、应用、中台、基础设施排列。两侧外部域名分别为 sto-express.cn、sto.cn，内部均为 stosystem.com。",
    "id": "tb-fig-0224"
   },
   {
@@ -2950,7 +2950,7 @@
    "asset": "assets/figures/textbook/ch14-cloud-native-architecture/figure-14-09.svg",
    "physical_page": 516,
    "printed_page": 509,
-   "note": "业务前台、全渠道运营、业务中台、后台四横层，前台十二渠道、运营层七组、共享服务九中心，后台四系统；低清标签无可靠佐证者照录，未当作官方产品名。",
+   "note": "从上至下为业务前台、全渠道运营、业务中台和后台。十二个前台渠道下方是七组运营功能和九个共享服务中心。后台包括 SAP、PLM、MES 和 HR/OA。",
    "id": "tb-fig-0226"
   },
   {
@@ -3392,7 +3392,7 @@
    "asset": "assets/figures/textbook/ch16-embedded-system-architecture/figure-t16-02.svg",
    "physical_page": 570,
    "printed_page": 563,
-   "note": "两列八种操作系统，合并印563–564续表；版本号等按教材语境，含历史描述。",
+   "note": "名称、简介两列，合并印刷页 563–564 八种嵌入式操作系统。Android 的 78.1% 对应 2013 年第四季度全球智能手机出货量占比。VRTX 版本号沿用底本，分隔方式待核。",
    "id": "tb-fig-0260"
   },
   {
@@ -4250,7 +4250,7 @@
    "asset": "assets/figures/textbook/ch19-big-data-architecture/figure-19-03.svg",
    "physical_page": 684,
    "printed_page": 677,
-   "note": "Kafka经JSON进入主数据序列，批量计算向三项输出，第三项导向仓库。 把 JSON 标签移到 Kafka 输入箭头右侧的空白处。三个无法判读的输出标签留空并记入图形描述。",
+   "note": "Kafka 通过 JSON 输入不可变主数据序列，批量重新计算产生预处理视图。三个并列的输出均为 CSV 文件，最右侧输出连到 Amazon Redshift。",
    "id": "tb-fig-0326"
   },
   {
@@ -5061,6 +5061,294 @@
    "source_url": "https://m.hqwx.com/ziliao/xtjgsjs/1118070.html",
    "note": "复原已有版本的七个空号、五条队列分支、存储连线和两条层间箭头；MongoDB 为已给定项。",
    "physical_page": 10
+  },
+  {
+   "id": "exam-2021-h2-comprehensive-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2021年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "八进程前趋图（据解析重绘）",
+   "kind": "svg",
+   "anchor": "> 题图 八进程前趋图（据解析重绘）",
+   "asset": "assets/figures/exams/2021-h2-comprehensive/figure-unnumbered-02.svg",
+   "source_url": "https://www.educity.cn/rk/2312401.html",
+   "note": "现第 2 题据原始版第 4 题解析的完整有序对集合重绘。公开题页只佐证题干与选项，未确认原版布局。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-01-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 1-1",
+   "title": "公路桥梁在线管理系统效用树",
+   "kind": "svg",
+   "anchor": "> 图 1-1 公路桥梁在线管理系统效用树",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-01-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "试题一问题 1。四个分支分别给出 c、b、g、i，保留六处空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-05-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 5-1",
+   "title": "支持高并发的 Web 应用系统架构",
+   "kind": "svg",
+   "anchor": "> 图 5-1 支持高并发的 Web 应用系统架构",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-05-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题三问题 2，原试题五。保留缓存区（3）、数据库层读写箭头与八处空号，参考答案异文分别列出。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-t03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "表 3-1",
+   "title": "ROS 三类通信的主要特点",
+   "kind": "svg",
+   "anchor": "> 表 3-1 ROS 三类通信的主要特点",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-t03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题四问题 2，原试题三。三组特点共十一行，保留原有六个字母和五个空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 3-1",
+   "title": "机器人结构实例",
+   "kind": "svg",
+   "anchor": "> 图 3-1 机器人结构实例",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题四问题 3，原试题三。保留两台计算机的边界、注册与消息路径及五处空号。"
+  },
+  {
+   "id": "exam-2017-h2-case-analysis-02-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 2-1",
+   "title": "资源共享平台软件架构",
+   "kind": "svg",
+   "anchor": "> 图 2-1 资源共享平台软件架构",
+   "asset": "assets/figures/exams/2017-h2-case-analysis/figure-02-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现试题五，原试题二。两条浏览器连线均依图标作 HttpResponse，保留服务器端五处空号。"
+  },
+  {
+   "id": "exam-2017-h2-comprehensive-unnumbered-03",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2017年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "政府内外网网络部署",
+   "kind": "svg",
+   "anchor": "> 题图 政府内外网网络部署",
+   "asset": "assets/figures/exams/2017-h2-comprehensive/figure-unnumbered-03.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/201711%E6%9E%B6%E6%9E%84%E4%B8%8A%E5%8D%88%E7%9C%9F%E9%A2%98.html",
+   "note": "现第 66、67 题共用。保留两侧认证中心、文件级交换、应用协议中断和设备 A。"
+  },
+  {
+   "id": "exam-2020-h2-case-analysis-03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2020年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 3-1",
+   "title": "FACE 架构",
+   "kind": "svg",
+   "anchor": "> 图 3-1 FACE 架构",
+   "asset": "assets/figures/exams/2020-h2-case-analysis/figure-03-01.svg",
+   "source_url": "https://ebook.qicoder.com/%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E8%AE%BE%E8%AE%A1%E5%B8%88/notes/2020%E6%9E%B6%E6%9E%84%E4%B8%8B%E5%8D%88%E6%A1%88%E4%BE%8B%E9%A2%98.html",
+   "note": "现试题五问题 2，原试题三。依扫描图保留五段、三处接口标记、跨线桥和 GLX 服务器直连 GPU 驱动的路径。"
+  },
+  {
+   "id": "exam-2020-h2-comprehensive-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2020年下半年-系统架构设计师-综合知识.md",
+   "figure": "题图",
+   "title": "分页地址转换（据题干和页表重绘）",
+   "kind": "svg",
+   "anchor": "> 题图 分页地址转换（据题干和页表重绘）",
+   "asset": "assets/figures/exams/2020-h2-comprehensive/figure-unnumbered-02.svg",
+   "source_url": "https://www.educity.cn/tiku/60008694.html",
+   "note": "现第 5 题据首选卷 16 位题干和十行页表重绘，沿用第 0 页有效位 0。希赛题页佐证页号 2 的查表路径和待求页框位置，原图字段宽度未采纳。"
+  },
+  {
+   "id": "exam-2024-h1-case-analysis-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "预约系统时序图（结构 B1，考后回忆版）",
+   "kind": "svg",
+   "anchor": "> 题图 预约系统时序图（结构 B1，考后回忆版）",
+   "asset": "assets/figures/exams/2024-h1-case-analysis/figure-unnumbered-02.svg",
+   "source_url": "https://blog.csdn.net/beingod0/article/details/139228143",
+   "note": "试题二结构 B1。2024-05-27 访客流程回忆图，参与者为（1）（9），末行为预约信息查询。"
+  },
+  {
+   "id": "exam-2024-h1-case-analysis-unnumbered-03",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "预约系统时序图（结构 B2，培训整理版）",
+   "kind": "svg",
+   "anchor": "> 题图 预约系统时序图（结构 B2，培训整理版）",
+   "asset": "assets/figures/exams/2024-h1-case-analysis/figure-unnumbered-03.svg",
+   "source_url": "https://github.com/xxlllq/system_architect/blob/9e64d3d3ced55fafc2b4feac59d326538694d4f1/%E9%A1%B9%E7%9B%AE%E5%9B%BE%E7%89%87/2024%E5%B9%B4%E7%B3%BB%E7%BB%9F%E6%9E%B6%E6%9E%84%E5%B8%88%E8%80%83%E8%AF%95%E7%A7%91%E7%9B%AE%E4%BA%8C%E6%A1%88%E4%BE%8B%E5%88%86%E6%9E%90%E7%9C%9F%E9%A2%98%E5%8F%8A%E8%A7%A3%E6%9E%90.jpg",
+   "note": "试题二结构 B2。固定提交的预览页与培训整理版物理第 23 页一致。两端为 1 和 2，第三段返回消息 9 与查询预约信息同高。"
+  },
+  {
+   "id": "exam-2024-h1-case-analysis-unnumbered-04",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "自动驾驶 AP 规划与控制（考后回忆版）",
+   "kind": "svg",
+   "anchor": "> 题图 自动驾驶 AP 规划与控制（考后回忆版）",
+   "asset": "assets/figures/exams/2024-h1-case-analysis/figure-unnumbered-04.svg",
+   "source_url": "https://blog.csdn.net/beingod0/article/details/139226411",
+   "note": "试题四问题 3。作者重绘的六空框图可辨九条有向边，图中没有编号。"
+  },
+  {
+   "id": "exam-2024-h1-case-analysis-unnumbered-05",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "规控模块 AP 通信拓扑（已标注协议的参考图）",
+   "kind": "svg",
+   "anchor": "> 题图 规控模块 AP 通信拓扑（已标注协议的参考图）",
+   "asset": "assets/figures/exams/2024-h1-case-analysis/figure-unnumbered-05.svg",
+   "source_url": "https://blog.csdn.net/beingod0/article/details/139226411",
+   "note": "试题四问题 2 解析，原题页标作图 4 规控模块 AP 框架。图中已给协议，仅用作参考，不据此推定六处协议空位。"
+  },
+  {
+   "id": "exam-2024-h2-case-analysis-unnumbered-05",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "Web 商品推荐系统架构（2025 年 3 月重构版）",
+   "kind": "svg",
+   "anchor": "> 题图 Web 商品推荐系统架构（2025 年 3 月重构版）",
+   "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-05.svg",
+   "source_url": "https://jishuzhan.net/article/1900600614273495041",
+   "note": "现试题五问题 2。2025 年 3 月空白图与已填图配对，前端服务提供者顶部为（3），后端 Nginx 已给出。"
+  },
+  {
+   "id": "exam-2024-h2-case-analysis-unnumbered-06",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "Web 商品推荐系统架构（后期完整重构版）",
+   "kind": "svg",
+   "anchor": "> 题图 Web 商品推荐系统架构（后期完整重构版）",
+   "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-06.svg",
+   "source_url": "https://i-blog.csdnimg.cn/direct/666a184c097c4f8981ef8474b762041b.png",
+   "note": "后期公开重构，前端服务提供者顶部空号为 8。按该图单独保留八处空号和数据层 redis 写法。"
+  },
+  {
+   "id": "exam-2024-h2-case-analysis-unnumbered-07",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "胰岛素泵故障树（考后回忆版）",
+   "kind": "svg",
+   "anchor": "> 题图 胰岛素泵故障树（考后回忆版）",
+   "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-07.svg",
+   "source_url": "https://i-blog.csdnimg.cn/direct/387eb67d9fe14384bd231480148f2d6d.png",
+   "note": "现试题二问题 2。按该回忆图保留九处空号、两处已给文字和三个顶层分支。图片未画逻辑门，勿按课程示例补线。"
+  },
+  {
+   "id": "exam-2024-h2-case-analysis-unnumbered-08",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2024年下半年-系统架构设计师-案例分析.md",
+   "figure": "解析图",
+   "title": "胰岛素泵故障树（课程示例）",
+   "kind": "svg",
+   "anchor": "> 解析图 胰岛素泵故障树（课程示例）",
+   "asset": "assets/figures/exams/2024-h2-case-analysis/figure-unnumbered-08.svg",
+   "source_url": "https://web.tecnico.ulisboa.pt/~joaofernandoferreira/2021/SoftSpec/jff/img/diag-fault-tree2.png",
+   "note": "里斯本大学课程故障树示例，中文转写。五个 OR 门，两处计算错误均可由算法错误或算术错误引起。此图用于解析，不给考试空号。"
+  },
+  {
+   "id": "exam-2025-h2-case-analysis-01-restaurant",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 1",
+   "title": "云端-终端混合的餐饮服务系统架构设计示意图",
+   "kind": "svg",
+   "anchor": "> 图 1 云端-终端混合的餐饮服务系统架构设计示意图",
+   "asset": "assets/figures/exams/2025-h2-case-analysis/figure-01-restaurant.svg",
+   "source_url": "https://m.educity.cn/tiku/60494187.html",
+   "note": "现试题五问题 2，希赛回忆版原第四题。11 个空、20 个候选项和题后参考答案均对应；保留题页图号 1，与 Petri 网题分开。"
+  },
+  {
+   "id": "exam-2023-h2-case-analysis-03-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2023年下半年-系统架构设计师-案例分析.md",
+   "figure": "图 3-1",
+   "title": "恢复块方法（2015 年同题对照）",
+   "kind": "svg",
+   "anchor": "> 图 3-1 恢复块方法（2015 年同题对照）",
+   "asset": "assets/figures/exams/2023-h2-case-analysis/figure-03-01.svg",
+   "source_url": "https://www.educity.cn/rk/1786969.html",
+   "note": "现试题四问题 3 仅作同题对照。希赛 2015 年原试题三图 3-1 的提问、空号和表 3-2 与现稿相符，不能据此确认 2023 年考题归属。"
+  },
+  {
+   "id": "exam-2025-h1-case-analysis-unnumbered-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "解释器体系结构风格",
+   "kind": "svg",
+   "anchor": "> 题图 解释器体系结构风格",
+   "asset": "assets/figures/exams/2025-h1-case-analysis/figure-unnumbered-01.svg",
+   "source_url": "https://www.cnblogs.com/BitX/p/19045006",
+   "note": "试题一问题 2。保留左上 1、左下圆形 3、右下矩形 2。该编号匹配补充版答案，节点关系与教材图 7-15 对应。"
+  },
+  {
+   "id": "exam-2025-h1-case-analysis-01",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
+   "figure": "图 1",
+   "title": "基于知识图谱的医药领域智能问答系统的架构设计方案",
+   "kind": "svg",
+   "anchor": "> 图 1 基于知识图谱的医药领域智能问答系统的架构设计方案",
+   "asset": "assets/figures/exams/2025-h1-case-analysis/figure-01.svg",
+   "source_url": "https://www.cnblogs.com/BitX/p/19045006",
+   "note": "试题二问题 1。保留十空、应用层终端 Webchat、实体链指、语义填充等底图文字；不从异图补问题处理与答案检索之间的箭头。"
+  },
+  {
+   "id": "exam-2025-h1-case-analysis-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
+   "figure": "图 2",
+   "title": "Scrapy 框架架构图",
+   "kind": "svg",
+   "anchor": "> 图 2 Scrapy 框架架构图",
+   "asset": "assets/figures/exams/2025-h1-case-analysis/figure-02.svg",
+   "source_url": "https://www.cnblogs.com/BitX/p/19045006",
+   "note": "试题二问题 2。按回忆图核对三空与请求、响应、数据方向。"
+  },
+  {
+   "id": "exam-2025-h1-case-analysis-unnumbered-02",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "Redis 首次全量同步",
+   "kind": "svg",
+   "anchor": "> 题图 Redis 首次全量同步",
+   "asset": "assets/figures/exams/2025-h1-case-analysis/figure-unnumbered-02.svg",
+   "source_url": "https://www.cnblogs.com/BitX/p/19045006",
+   "note": "试题三问题 1。按首次同步题图重绘五空和主从库自调用，保留 BGSAVE 前后两种状态。"
+  },
+  {
+   "id": "exam-2025-h1-case-analysis-unnumbered-03",
+   "corpus": "exams",
+   "file": "content/02-历年真题-清洗版/2025年上半年-系统架构设计师-案例分析.md",
+   "figure": "题图",
+   "title": "Redis 增量同步",
+   "kind": "svg",
+   "anchor": "> 题图 Redis 增量同步",
+   "asset": "assets/figures/exams/2025-h1-case-analysis/figure-unnumbered-03.svg",
+   "source_url": "https://www.cnblogs.com/BitX/p/19045006",
+   "note": "试题三问题 2。保留三处空位、写操作和两处自调用。图右侧空号末尾截断，依同页答案核对为（3）。"
   }
  ]
 }

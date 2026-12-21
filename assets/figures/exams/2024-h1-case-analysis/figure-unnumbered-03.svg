@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="644" viewBox="0 0 985 644" role="img" aria-labelledby="title desc">
+  <title id="title">题图 预约系统时序图（结构 B2，培训整理版）</title>
+  <desc id="desc">角色位于第一列上方。生命线从左至右为 1、预约信息、预约审核、请求处理、2。实线消息 3 至 6 依次向右，虚线消息 7 至 9 依次向左。9 与第一列指向第二列的“查询预约信息”同高。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="985" height="644" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <ellipse cx="92" cy="22" rx="12" ry="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <path d="M92 34V56M74 42H110M76 73 92 56 108 73" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="92" y="95.6" font-size="16" text-anchor="middle" fill="#233c50">角色</text>
+    <rect x="17" y="114" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="92.0" y="146" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">1</text>
+    <rect x="84" y="190" width="16" height="425" rx="3" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="217" y="114" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="292.0" y="146" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">预约信息</text>
+    <rect x="284" y="190" width="16" height="425" rx="3" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="417" y="114" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="492.0" y="146" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">预约审核</text>
+    <rect x="484" y="190" width="16" height="425" rx="3" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="617" y="114" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="692.0" y="146" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">请求处理</text>
+    <rect x="684" y="190" width="16" height="425" rx="3" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="817" y="114" width="150" height="50" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="892.0" y="146" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">2</text>
+    <rect x="884" y="190" width="16" height="425" rx="3" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <text x="192.0" y="218.3" font-size="18" text-anchor="middle" fill="#233c50">3</text>
+    <path d="M107 230H277" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="392.0" y="264.3" font-size="18" text-anchor="middle" fill="#233c50">4</text>
+    <path d="M307 276H477" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="592.0" y="310.3" font-size="18" text-anchor="middle" fill="#233c50">5</text>
+    <path d="M507 322H677" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="792.0" y="356.3" font-size="18" text-anchor="middle" fill="#233c50">6</text>
+    <path d="M707 368H877" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="792.0" y="437.3" font-size="18" text-anchor="middle" fill="#233c50">7</text>
+    <path d="M877 449H707" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M716 442L707 449L716 456" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="592.0" y="483.3" font-size="18" text-anchor="middle" fill="#233c50">8</text>
+    <path d="M677 495H507" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M516 488L507 495L516 502" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="392.0" y="529.3" font-size="18" text-anchor="middle" fill="#233c50">9</text>
+    <path d="M477 541H307" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" stroke-dasharray="8 6"/>
+    <path d="M316 534L307 541L316 548" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="192.0" y="529.3" font-size="18" text-anchor="middle" fill="#233c50">查询预约信息</text>
+    <path d="M107 541H277" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

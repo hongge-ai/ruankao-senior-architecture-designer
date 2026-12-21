@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="916" height="424" viewBox="0 0 916 424" role="img" aria-labelledby="title desc">
+  <title id="title">题图 自动驾驶 AP 规划与控制（考后回忆版）</title>
+  <desc id="desc">上排两个空框依次相连，右框向下指向中排第二框。中排四个空框自左向右依次相连。高精地图分别指向上排左框与中排前三框。六个空框均无编号。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="916" height="424" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="78" y="30" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="298" y="30" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="78" y="173" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="298" y="173" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="518" y="173" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="738" y="173" width="150" height="68" rx="12" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="298" y="323" width="150" height="68" rx="12" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="373.0" y="364.35" font-size="21" text-anchor="middle" fill="#233c50" font-weight="bold">高精地图</text>
+    <path d="M228 64H298" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M373 98V173" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M228 207H298" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M448 207H518" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M668 207H738" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M298 357H24V64H78" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M373 323V280H48V207H78" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M373 323V241" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M448 357H593V241" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

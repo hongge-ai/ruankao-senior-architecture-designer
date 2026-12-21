@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="320" viewBox="0 0 910 320" role="img" aria-labelledby="title desc">
+  <title id="title">题图 政府内外网网络部署</title>
+  <desc id="desc">内网用户接入内网，外网用户接入外网，两网分别连接内网认证中心和外网认证中心。设备 A 位于内外网之间。图中标有应用协议中断、文件级交换，以及内网要交换的文件和外网要交换的文件。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="910" height="320" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="10" y="10" width="890" height="300" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <text x="455" y="46" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">应用协议中断</text>
+    <path d="M455 58V124" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" stroke-dasharray="8 6"/>
+    <text x="455" y="148.65" font-size="19" text-anchor="middle" fill="#233c50">文件级交换</text>
+    <path d="M409 167H501" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)"/>
+    <path d="M244 166V239" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="181" y="120" width="126" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="244.0" y="151" font-size="20" text-anchor="middle" fill="#233c50">内网</text>
+    <rect x="154" y="239" width="180" height="46" rx="23" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="244.0" y="268.3" font-size="18" text-anchor="middle" fill="#233c50">内网认证中心</text>
+    <path d="M666 166V239" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="603" y="120" width="126" height="48" rx="4" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="666.0" y="151" font-size="20" text-anchor="middle" fill="#233c50">外网</text>
+    <rect x="576" y="239" width="180" height="46" rx="23" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="666.0" y="268.3" font-size="18" text-anchor="middle" fill="#233c50">外网认证中心</text>
+    <rect x="62" y="122" width="56" height="38" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M90 160v8m-16 0h32" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="90" y="206.3" font-size="18" text-anchor="middle" fill="#233c50">内网用户</text>
+    <rect x="792" y="122" width="56" height="38" rx="2" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <path d="M820 160v8m-16 0h32" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <text x="820" y="206.3" font-size="18" text-anchor="middle" fill="#233c50">外网用户</text>
+    <path d="M118 144H181M729 144H792M307 167 377 193M603 167 533 193" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="377" y="192" width="156" height="52" rx="1" fill="#ffffff" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="447" y="192" width="16" height="52" rx="0" fill="#233c50" stroke="#233c50" stroke-width="1.6"/>
+    <text x="455" y="277" font-size="20" text-anchor="middle" fill="#233c50" font-weight="bold">设备 A</text>
+    <path d="M120 101Q275 38 379 141" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)" stroke-dasharray="8 6"/>
+    <path d="M790 101Q635 38 531 141" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)" marker-start="url(#arr)" stroke-dasharray="8 6"/>
+    <text x="241" y="55.95" font-size="17" text-anchor="middle" fill="#233c50">内网要交换的文件</text>
+    <text x="669" y="55.95" font-size="17" text-anchor="middle" fill="#233c50">外网要交换的文件</text>
+  </g>
+</svg>

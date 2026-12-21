@@ -40,7 +40,6 @@
 | [图 17-23](../assets/figures/textbook/ch17-communication-system-architecture/figure-17-23.svg) | 636／629 | 两侧 Vx10 上联与 Vx1 至 Vx5 的编号可辨，交叠处部分端口对应仍待核。 |
 | [图 18-9](../assets/figures/textbook/ch18-security-architecture/figure-18-09.svg) | 652／645 | 便携设备的独立连线仍待核。 |
 | [图 18-24](../assets/figures/textbook/ch18-security-architecture/figure-18-24.svg) | 679／672 | 局部叠线仍待核，SVG 沿用按可见端点复原的线段。 |
-| [图 19-3](../assets/figures/textbook/ch19-big-data-architecture/figure-19-03.svg) | 684／677 | 三条输出线的标签无法判读，SVG 中保留空框。 |
 | [图 19-15](../assets/figures/textbook/ch19-big-data-architecture/figure-19-15.svg) | 706／699 | 部分浅色框内字形不可辨，SVG 保留缺字标识。 |
 | [图 19-16](../assets/figures/textbook/ch19-big-data-architecture/figure-19-16.svg) | 708／701 | 跨层上箭位于两库之间，箭头对应哪一库仍无法判定。 |
 | [图 3-10](../assets/figures/textbook/ch03-information-system-fundamentals/figure-03-10.svg) | 132／123 | 物理页 132 的功能列标题在「生」后只有淡影，保留可辨的「生」。 |

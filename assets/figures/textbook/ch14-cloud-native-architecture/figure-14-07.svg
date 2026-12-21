@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1175 728" role="img" aria-labelledby="title desc">
 <title id="title">图 14-7 某快递公司核心业务上云架构示意图</title>
-<desc id="desc">流量入口、接入层、应用、中台及基础设施逐层映射；下方混合态标签不代表新增分组。保留四个域名小格，模糊后缀照录。</desc>
+<desc id="desc">左侧为原有环境，右侧为云上环境，均按流量入口、接入层、应用、中台、基础设施排列。两侧外部域名分别为 sto-express.cn、sto.cn，内部均为 stosystem.com。</desc>
 <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#446c78"/></marker></defs>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#19333d">
 <text x="35" y="74.9" font-size="18">流</text>
@@ -28,12 +28,12 @@
 <rect x="350.0" y="82" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="475.5" y="110.1" font-size="17">F5-内部VIP</text>
 <rect x="89.0" y="142" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="214.5" y="170.1" font-size="17">外部：sto-express.cr</text>
+<text x="214.5" y="170.1" font-size="17">外部：sto-express.cn</text>
 <rect x="350.0" y="142" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="475.5" y="170.1" font-size="17">内部：stosystem.com</text>
 <rect x="627" y="10" width="536" height="189" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
 <rect x="639.0" y="22" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="764.5" y="50.1" font-size="17">阿里DNS</text>
+<text x="764.5" y="50.1" font-size="17">阿里云DNS</text>
 <rect x="900.0" y="22" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1025.5" y="50.1" font-size="17">PrivateZone</text>
 <rect x="639.0" y="82" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -41,7 +41,7 @@
 <rect x="900.0" y="82" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1025.5" y="110.1" font-size="17">SLB-内部VIP</text>
 <rect x="639.0" y="142" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="764.5" y="170.1" font-size="17">外部：sto.cr</text>
+<text x="764.5" y="170.1" font-size="17">外部：sto.cn</text>
 <rect x="900.0" y="142" width="251.0" height="45" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="1025.5" y="170.1" font-size="17">内部：stosystem.com</text>
 <rect x="77" y="214" width="261" height="102" fill="#fff" stroke="#577a87" stroke-width="1.45"/>

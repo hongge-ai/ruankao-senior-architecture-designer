@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="936" height="652" viewBox="0 0 936 652" role="img" aria-labelledby="title desc">
+  <title id="title">图 2 Scrapy 框架架构图</title>
+  <desc id="desc">中心（1）左接（2），上接（3），右经下载器中间件连接 Download 下载器和 Internet 网络数据，下经爬虫中间件连接 Spider 爬虫。Request 箭头向上及右下，Response 箭头弯向左下，Items 箭头向左上。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="936" height="652" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="18" y="216" width="146" height="61" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="91.0" y="253.5" font-size="20" text-anchor="middle" fill="#233c50">（2）</text>
+    <rect x="261" y="22" width="232" height="67" rx="33" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="377.0" y="62.5" font-size="20" text-anchor="middle" fill="#233c50">（3）</text>
+    <path d="M377 164 434 249 377 334 320 249Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <text x="377" y="256" font-size="20" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M164 249H320M377 89V164M434 249H690M377 334V519M798 128V216" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none"/>
+    <rect x="690" y="216" width="217" height="66" rx="32" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="798" y="243.3" font-size="18" text-anchor="middle" fill="#233c50">Download</text>
+    <text x="798" y="269.3" font-size="18" text-anchor="middle" fill="#233c50">下载器</text>
+    <path d="M711 73C684 47 712 25 739 35C748 11 777 16 794 24C805 5 841 16 848 29C885 14 898 47 890 57C921 70 898 96 881 98C872 130 831 115 820 117C804 136 775 127 759 114C719 118 695 96 711 73Z" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <text x="798" y="64.65" font-size="19" text-anchor="middle" fill="#233c50">Internet</text>
+    <text x="798" y="92.3" font-size="18" text-anchor="middle" fill="#233c50">（网络数据）</text>
+    <ellipse cx="598" cy="249" rx="17" ry="34" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="377" cy="448" rx="35" ry="16" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="587" cy="249" rx="17" ry="34" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="377" cy="433" rx="35" ry="16" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="576" cy="249" rx="17" ry="34" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="377" cy="418" rx="35" ry="16" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="565" cy="249" rx="17" ry="34" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <ellipse cx="377" cy="403" rx="35" ry="16" fill="#eef5fa" stroke="#233c50" stroke-width="1.7"/>
+    <path d="M377 379V477M545 249H617" stroke="#60798c" stroke-width="1.2" stroke-linejoin="round" fill="none"/>
+    <rect x="304" y="519" width="147" height="78" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="314" y="534" width="147" height="78" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <rect x="324" y="549" width="147" height="78" rx="0" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="398" y="582" font-size="20" text-anchor="middle" fill="#233c50">Spider</text>
+    <text x="398" y="608.3" font-size="18" text-anchor="middle" fill="#233c50">爬虫</text>
+    <text x="576" y="312.3" font-size="18" text-anchor="middle" fill="#233c50">Download</text>
+    <text x="576" y="337.3" font-size="18" text-anchor="middle" fill="#233c50">Middlewares</text>
+    <text x="576" y="362.3" font-size="18" text-anchor="middle" fill="#233c50">（下载器中间件）</text>
+    <text x="551" y="417.3" font-size="18" text-anchor="middle" fill="#233c50">SpiderMiddlewares</text>
+    <text x="551" y="442.3" font-size="18" text-anchor="middle" fill="#233c50">（爬虫中间件）</text>
+    <text x="198" y="180.3" font-size="18" text-anchor="middle" fill="#233c50">Request</text>
+    <text x="198" y="204.3" font-size="18" text-anchor="middle" fill="#233c50">（请求）</text>
+    <text x="553" y="132.3" font-size="18" text-anchor="middle" fill="#233c50">Request</text>
+    <text x="553" y="157.3" font-size="18" text-anchor="middle" fill="#233c50">（请求）</text>
+    <text x="604" y="516.3" font-size="18" text-anchor="middle" fill="#233c50">Response</text>
+    <text x="604" y="542.3" font-size="18" text-anchor="middle" fill="#233c50">（响应）</text>
+    <text x="217" y="500.3" font-size="18" text-anchor="middle" fill="#233c50">Items</text>
+    <text x="217" y="527.3" font-size="18" text-anchor="middle" fill="#233c50">（数据）</text>
+    <path d="M269 374V142" stroke="#1c5d82" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M505 91Q470 168 582 181" stroke="#1c5d82" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M634 465Q551 432 505 544" stroke="#1c5d82" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M286 498Q279 412 193 432" stroke="#1c5d82" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

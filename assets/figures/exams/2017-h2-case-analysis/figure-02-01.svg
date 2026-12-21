@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="284" viewBox="0 0 1070 284" role="img" aria-labelledby="title desc">
+  <title id="title">图 2-1 资源共享平台软件架构</title>
+  <desc id="desc">客户端浏览器接收（1）的连线并指向（2），两条线在公开题图中均标为 HttpResponse。（2）指向（1）且与（3）双向相连。（4）分别指向（3）和（5），（5）与数据库双向相连。五个空均在服务器中。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="1070" height="284" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <rect x="14" y="12" width="136" height="258" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <rect x="265" y="12" width="589" height="258" rx="4" fill="#ffffff" stroke="#233c50" stroke-width="1.6" stroke-dasharray="10 7"/>
+    <text x="89" y="252.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">客户端</text>
+    <text x="554" y="252.3" font-size="18" text-anchor="middle" fill="#1c5d82" font-weight="bold">服务器</text>
+    <rect x="30" y="110" width="116" height="46" rx="23" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="88.0" y="139.3" font-size="18" text-anchor="middle" fill="#233c50">浏览器</text>
+    <rect x="275" y="40" width="95" height="48" rx="24" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="322.5" y="70.3" font-size="18" text-anchor="middle" fill="#233c50">（1）</text>
+    <rect x="275" y="177" width="95" height="48" rx="24" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="322.5" y="207.3" font-size="18" text-anchor="middle" fill="#233c50">（2）</text>
+    <rect x="441" y="105" width="95" height="48" rx="24" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="488.5" y="135.3" font-size="18" text-anchor="middle" fill="#233c50">（3）</text>
+    <rect x="588" y="105" width="95" height="48" rx="24" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="635.5" y="135.3" font-size="18" text-anchor="middle" fill="#233c50">（4）</text>
+    <rect x="735" y="105" width="95" height="48" rx="24" fill="#eef5fa" stroke="#233c50" stroke-width="1.6"/>
+    <text x="782.5" y="135.3" font-size="18" text-anchor="middle" fill="#233c50">（5）</text>
+    <path d="M276 64 147 122" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M147 144 275 201" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="209" y="62.9" font-size="14" text-anchor="middle" fill="#233c50">HttpResponse</text>
+    <text x="209" y="215.9" font-size="14" text-anchor="middle" fill="#233c50">HttpResponse</text>
+    <path d="M322 177V90" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M443 121 367 192" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M369 207 445 139" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M588 129H538" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M683 129H733" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M928 75v106a60.0 10 0 0 0 120 0v-106" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="#eef5fa"/>
+    <ellipse cx="988.0" cy="75" rx="60.0" ry="10" fill="#ffffff" stroke="#233c50" stroke-width="1.7"/>
+    <text x="988.0" y="138.95" font-size="17" text-anchor="middle" fill="#233c50">数据库</text>
+    <path d="M928 117H830" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <path d="M830 141H926" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+  </g>
+</svg>

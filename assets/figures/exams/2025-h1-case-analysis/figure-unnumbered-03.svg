@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="709" height="375" viewBox="0 0 709 375" role="img" aria-labelledby="title desc">
+  <title id="title">题图 Redis 增量同步</title>
+  <desc id="desc">客户端向主发送写操作，主自调用（1），主向从发送（2），从自调用（3）。</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="8" refX="10" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 10 4 0 8Z" fill="#233c50"/></marker>
+  </defs>
+  <rect width="709" height="375" fill="white"/>
+  <g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" text-anchor="middle" fill="#233c50">
+    <text x="71" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">客户端</text>
+    <path d="M71 55V355" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <text x="308" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">主</text>
+    <path d="M308 55V355" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <text x="562" y="37" font-size="20" text-anchor="middle" fill="#1c5d82" font-weight="bold">从</text>
+    <path d="M562 55V355" stroke="#233c50" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+    <path d="M75 100H147M231 100H304" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="189" y="106.65" font-size="19" text-anchor="middle" fill="#233c50">写操作</text>
+    <path d="M308 131c64 0 64 53 0 53" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="395" y="163.65" font-size="19" text-anchor="middle" fill="#233c50">（1）</text>
+    <path d="M308 214H558" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="477" y="201.65" font-size="19" text-anchor="middle" fill="#233c50">（2）</text>
+    <path d="M562 235c64 0 64 53 0 53" stroke="#233c50" stroke-width="1.8" stroke-linejoin="round" fill="none" marker-end="url(#arr)"/>
+    <text x="649" y="267.65" font-size="19" text-anchor="middle" fill="#233c50">（3）</text>
+  </g>
+</svg>

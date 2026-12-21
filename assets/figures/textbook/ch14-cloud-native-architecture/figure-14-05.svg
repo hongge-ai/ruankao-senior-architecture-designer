@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1241 783" role="img" aria-labelledby="title desc">
 <title id="title">图 14-5 某旅行公司云原生平台架构图</title>
-<desc id="desc">四个并列治理域、独立市场栏、接口及资源层；保留图内三处 Wangler、平台专名和 Local/Route 字样。</desc>
+<desc id="desc">应用层下并列集群管理、安全隔离、监控报警和 DevOps，右侧为市场栏。下方三类 Wangler 共享计算、容器网络、存储和运行时资源。存储为 Local/Remote，容器网络为 Calico/Linux Route。</desc>
 <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#446c78"/></marker></defs>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#19333d">
 <rect x="8" y="8" width="990" height="377" fill="#fff" stroke="#577a87" stroke-width="1.45"/>
@@ -49,7 +49,7 @@
 <rect x="768" y="96" width="213" height="198" fill="white" stroke="#577a87" stroke-width="1.45" stroke-dasharray="6 4"/>
 <text x="874" y="125.6" font-size="20">DevOps</text>
 <rect x="774" y="140" width="201" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
-<text x="874.5" y="166.6" font-size="17">CICD</text>
+<text x="874.5" y="166.6" font-size="17">CI/CD</text>
 <rect x="774" y="190" width="201" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="874.5" y="216.6" font-size="17">资源利用率优化</text>
 <rect x="774" y="240" width="201" height="42" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
@@ -72,7 +72,7 @@
 <text x="422.5" y="589.4" font-size="18">Calico/Linux Route</text>
 <rect x="572" y="531" width="202" height="83" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="673.0" y="567.4" font-size="18">存储</text>
-<text x="673.0" y="589.4" font-size="18">Local/Route</text>
+<text x="673.0" y="589.4" font-size="18">Local/Remote</text>
 <rect x="788" y="531" width="210" height="83" fill="#f4f9fb" stroke="#577a87" stroke-width="1.45"/>
 <text x="893.0" y="567.4" font-size="18">运行时</text>
 <text x="893.0" y="589.4" font-size="18">Docker/Kata</text>
