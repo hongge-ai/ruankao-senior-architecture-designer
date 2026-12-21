@@ -2,6 +2,27 @@
 
 以下列出词句、公式或图表可据入库教材定位的修订。仍需核对的问题见[教材 OCR 未决清单](./教材OCR未决清单.md)。
 
+## 术语、版本与史实
+
+下表页码指入库教材物理页。外部文献按各自标注的页码或章节定位，核对日期为 2026-12-21。
+
+| 编号 | PDF 物理页 | 处置依据 |
+|---|---:|---|
+| ch1a-038 | 18 | [首届 WICSA 论文集](https://link.springer.com/book/10.1007/978-0-387-35563-4)标明 1999 年 2 月。[IFIP 公报第 36 期](https://www.ifip.org/images/stories/ifip/public/Archive/Bulletins/bullno36.pdf)物理页 39 将软件架构工作组列为 WG 2.10，成立于 2000 年。协会名称另待核。 |
+| ch2b-031 | 64 | SEI [软件 CMM 1.1 技术报告](https://www.sei.cmu.edu/documents/1093/1993_005_001_16214.pdf)封面及物理页 10 说明 1.1 版报告日期与 1.0 版发布时间，排除 1994 年才共同开发的说法。[CMMI 报告](https://www.sei.cmu.edu/documents/669/2001_005_001_13913.pdf)前言第 v 页区分国防部、NDIA 系统工程委员会的支持与各方联合开发，限于 CMMI 项目。 |
+| ch5a-039 | 194 | [Paulk 的软件 CMM 论文](https://www.se.rit.edu/~swen-256/resources/cmm-small.pdf)物理页 3 明列 1.1 版的 18 个关键过程域、52 个目标和 316 项关键实践。前两项与本段一致，“3168种关键时间”按第三项恢复，数据不适用于后文的 CMMI。 |
+| ch6a-055 | 233 | [Childs 1968 年论文](https://archive.org/stream/DTIC_AD0677053/DTIC_AD0677053_djvu.txt)第 X 节 Examples，印刷页 31–32，说明在 IBM 7090 上运行两个例子。只恢复实例运行环境，不推定完整系统的实现范围。 |
+| ch9r2a-022 | 318 | [ESA PSS-01-21 第 2 版](https://ecss.nl/wp-content/uploads/2019/04/ESA-PSS-01-21_Issue2(April1991).pdf)（1991 年 4 月）附录 A 印刷页 22 的 OPERATIONAL PROFILE 条目以时间分布或可能输入范围内的概率分布描述使用条件。两种口径均保留。 |
+| s02-A35 | 387 | [Breiman 与 Cutler 的随机森林说明](https://www.stat.berkeley.edu/~breiman/RandomForests/cc_home.htm)在 Unsupervised learning 节说明如何扩展到无标记数据。保留无监督聚类用法，避免将随机森林整体列为无监督算法。 |
+| s03-08 | 389 | [Rodney Brooks 的回顾](https://rodneybrooks.com/the-origin-of-robot-arm-programming-languages/1000/)将后来称为 PUMA 的机械臂转让给 Unimation 的时间定为 1978 年。[Hokuyo 工业机器人史](https://hokuyo-usa.com/application/files/4417/2667/9375/Hokuyo_2024_-_Whitepaper_-_History_of_Robotics_in_Industrial_Automation_-_Final_2.pdf)物理页 6–7 区分早期 Unimate 和 1978 年推出的 PUMA。按型号修正年代。 |
+| s06-D11 | 406 | [牛津大学 Strachey 纪念展目录](https://www.cs.ox.ac.uk/strachey100/Strachey_booklet_slim.pdf)物理页 7 第 8 项列出作者、1959 年论文题名及分时、多道程序设计主题。月份与教材不一致，只记年份。作者自述不足以支持“首次提出虚拟化”。 |
+| s06-D12 | 406 | [Springer 论文参考文献](https://link.springer.com/chapter/10.1007/978-3-642-30359-3_10)与[白皮书书目](https://scirp.org/reference/referencespapers?referenceid=418650)一致列出 Software & Information Industry Association、题名及 2001 年。机构简写按 SIIA，书目不能证明首次使用该术语的月份。 |
+| s06-D14 | 407 | [金蝶国际 2008 年度业绩公告](https://investor.kingdee.com/static//notice/en/ltn20090325296.pdf)物理页 18 明列 Kingdee 旗下友商网与 IBM 的 SaaS 合作，厂商名“金碟”改为“金蝶”。 |
+| ch14b-29 | 502 | [Fielding 博士论文第 5.1.5 节](https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_1_5)将 hypermedia as the engine of application state 列为统一接口约束。按完整术语恢复，去掉“后发式／启发式”的歧义。 |
+| ch15a-14 | 520 | [美国国会图书馆 SGML 格式说明](https://www.loc.gov/preservation/digital/formats/fdd/fdd000465.shtml)的 History 段和标准编号区分 20 世纪 60 年代 IBM 的 GML 与 1986 年的 ISO 8879，避免将前身年代直接用于 SGML。 |
+| ch16a-17 | 551 | [同期技术文章](https://www.ardent-tool.com/memory/pdf/sdramart.pdf)物理页 2 比较 BEDO 与 SDRAM 厂商支持情况，[RAM Guide](https://www.tomshardware.com/reviews/ram-guide,89-7.html)说明芯片组选择。两者均属 DRAM，正文只写厂商选择，不推断全面替代的时间。 |
+| ch18c-88 | 674 | [NIST 收录的 1998 年会议论文](https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/paperf9.pdf)首页列出 Wenliang Du、Aditya P. Mathur 及 Purdue University。物理页 7 的图 1 与本节生命周期表述相符，按论文发表时署名修正单位。 |
+
 ## 正文及表 15-1
 
 

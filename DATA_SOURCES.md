@@ -32,7 +32,7 @@
 
 - 大纲按入库 69 页扫描件的物理页复核。正文单元的现行页码参见[大纲页码映射](sources/00-系统架构设计师考试大纲/README.md#大纲页码映射)。
 
-教材勘误和图表直接按登记的页码、图题与说明回查。对照术语或技术规范时，如需复查早期引用的外部资料，可在[固定版本的来源明细](https://github.com/hongge-ai/ruankao-senior-architecture-designer/tree/e8e226fb898c4164f0fb8e86c3952d5a7b70333d/verification)按章和原文检索 sources 字段。外部资料仅作旁证，不能据此推定纸书字形。
+教材勘误和图表直接按登记的页码、图题与说明回查。涉及模型版本、论文、组织和产品沿革的外部对照资料，见[教材 OCR 修订依据](verification/教材OCR修订依据.md)，只用于核定对应事实，不能证明纸书原字形。对照术语或技术规范时，如需复查早期引用的外部资料，可在[固定版本的来源明细](https://github.com/hongge-ai/ruankao-senior-architecture-designer/tree/e8e226fb898c4164f0fb8e86c3952d5a7b70333d/verification)按章和原文检索 sources 字段。外部资料仅作旁证，不能据此推定纸书字形。
 
 ### 源文件与可追溯性限制
 
